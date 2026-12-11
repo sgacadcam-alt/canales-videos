@@ -15,6 +15,16 @@ Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
 - **Buffer**: máximo **2 publicaciones de YouTube por día** (el vídeo largo de las 07:00 y el Short A de las 13:00). Nunca programes una tercera en Buffer el mismo día.
 - **Metricool** (gratis): máximo **20 publicaciones al mes**. Solo se usa para el Short B (unas 17 al mes) y como plan B. Antes de usarlo, cuenta en `publicados.json` las publicaciones de Metricool de ese mes; si ya hay 19 o más, no programes el Short B y dilo en el aviso.
 
+## Reglas para crecer (aplícalas siempre)
+- **Lee `aprendizajes.md`** antes de escribir: recoge lo que ha funcionado y lo que no según los datos del canal.
+- **Título** (máx. 60 caracteres): curiosidad + dato concreto. Ejemplos: "Le pagan 40 $ la hora por hacer cola", "Ganan 3.000 € al mes buscando pelotas de golf". Sin mayúsculas en todo el título ni clickbait falso: lo que promete el título tiene que estar en el vídeo.
+- **Primeros 5 segundos**: el dato más sorprendente o una pregunta directa. Nada de presentaciones antes del gancho.
+- **Cada 30–40 segundos**, un cambio visual o una pregunta para mantener la atención.
+- **Shorts**: la última frase debe enlazar con la primera para que el vídeo "dé la vuelta" (bucle). Nada de "suscríbete" largo: como mucho 2 segundos.
+- **Descripción**: las 2 primeras líneas con las palabras que la gente buscaría (por ejemplo "trabajos raros", "cuánto se gana") y una pregunta para que comenten.
+- **Etiquetas y hashtags**: 3–5 hashtags en la descripción (#trabajosraros #ganardinero + 1–3 del tema).
+- **Temas**: prioriza los que tengan algo que la gente ya busca (un oficio conocido, una cifra llamativa, un país curioso).
+
 ## 0. Preparar
 ```bash
 pip install --break-system-packages -q chatterbox-tts soundfile faster-whisper   # si falta
