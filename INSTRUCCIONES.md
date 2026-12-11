@@ -5,7 +5,7 @@ Temática: trabajos y negocios raros, contados como reportaje: cómo funciona, c
 Este repositorio es público: no guardes aquí claves, contraseñas ni datos personales.
 
 Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
-- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Metricool** (4 por semana; el plan gratis de Metricool permite 20 publicaciones al mes: no lo superes).
+- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Buffer** (uno cada día). Metricool queda solo como plan B si Buffer falla (su plan gratis permite 20 publicaciones al mes).
 - **SHORT**: cada ejecución hace **2 Shorts** verticales de 35–55 segundos que se publican el día siguiente a las **13:00** y a las **20:00** con **Buffer** (dos cada día). Hazlos uno detrás de otro, cada uno en su propia carpeta de `trabajo/`, y con ángulos distintos.
 
 ## 0. Preparar
@@ -15,6 +15,7 @@ pip install --break-system-packages -q chatterbox-tts soundfile   # si falta
 La voz descarga sus modelos de huggingface.co / hf.co (permitidos en la cuenta).
 
 ## 1. Elegir tema
+- Si en `temas.md` quedan menos de 10 temas pendientes, añade 10 nuevos al final de "Pendientes" (trabajos o negocios raros reales, con datos verificables, sin repetir los hechos), y haz push junto con el resto.
 - LARGO: el primer tema de `temas.md` → "Pendientes" cuyo título no esté ya en `publicados.json`.
 - SHORT: el vídeo LARGO de `publicados.json` más antiguo con `"shorts"` < 3 (cada vídeo largo da para hasta 3 Shorts con ángulos distintos: el dato más llamativo, la historia del origen y "lo que nadie cuenta"). Reutiliza su guion (`guiones/`) y sus fuentes. Si no hay ninguno disponible, haz un Short independiente sobre el siguiente tema pendiente de `temas.md` con una investigación breve (3–5 búsquedas), sin moverlo a "Hechos".
 
@@ -77,7 +78,10 @@ Crea `<slug>.mp4`, `<slug>.srt`, `capitulos.txt` y `miniatura.jpg`. Saca 3 fotog
 - Borra de `espera/` los archivos de hace más de 4 días (ya publicados).
 - No subas la carpeta `trabajo/` (está en .gitignore), salvo el `guion.json`, que va a `guiones/<carpeta>.json`.
 
-## 8. Programar en Metricool
+## 8. Programar un LARGO
+Por defecto, con **Buffer** como en el apartado 8b, pero con `metadata.youtube.type` = "regularVideo", `dueAt` = día siguiente 07:00, `title` sin #shorts, `notifySubscribers` true y en `text` la descripción completa con capítulos y fuentes (máx. 5.000 caracteres). Buffer no sube miniatura personalizada.
+
+Plan B solo si Buffer da error: Metricool, así:
 Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - `date` y `publicationDate`: día siguiente a las 07:00 (LARGO) o 13:00 (SHORT), zona `Europe/Madrid`.
 - `info`: `{"text": descripción + "\n\nCapítulos:\n" + capitulos.txt (solo LARGO) + "\n\nFuentes:\n" + fuentes + "\n\nEste vídeo es informativo y de entretenimiento; no es asesoramiento financiero.", "providers": [{"network": "youtube"}], "media": [URL del mp4], "autoPublish": true, "youtubeData": {"title": título, "type": "video" | "short", "privacy": "public", "tags": etiquetas, "category": "ENTERTAINMENT", "madeForKids": false, "isAiGeneratedContent": true}, "videoThumbnailUrl": URL del jpg}`.
