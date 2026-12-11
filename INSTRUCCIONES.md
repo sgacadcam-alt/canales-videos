@@ -5,15 +5,12 @@ Temática: trabajos y negocios raros, contados como reportaje: cómo funciona, c
 Este repositorio es público: no guardes aquí claves, contraseñas ni datos personales.
 
 Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
-- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Buffer** (uno cada día). Metricool queda solo como plan B si Buffer falla (su plan gratis permite 20 publicaciones al mes).
-- **SHORT**: Shorts verticales de 35–55 segundos para el día siguiente:
-  - **Short A**, todos los días a las **13:00**, con **Buffer**.
-  - **Short B**, a las **20:00**, solo si el día siguiente es **lunes, miércoles, viernes o domingo**, con **Metricool** (no con Buffer).
-  - Hazlos uno detrás de otro, cada uno en su propia carpeta de `trabajo/`, y con ángulos distintos.
+- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Buffer** (uno cada día). Si Buffer falla, NO uses Metricool: avisa a Samuel.
+- **SHORT**: un Short vertical de 35–55 segundos que se publica el día siguiente a las **13:00** con **Buffer** en YouTube y como Reel de Instagram.
 
 **Límites que no se pueden pasar:**
 - **Buffer**: máximo **2 publicaciones de YouTube por día** (el vídeo largo de las 07:00 y el Short A de las 13:00). Nunca programes una tercera en Buffer el mismo día.
-- **Metricool** (gratis): máximo **20 publicaciones al mes**. Solo se usa para el Short B (unas 17 al mes) y como plan B. Antes de usarlo, cuenta en `publicados.json` las publicaciones de Metricool de ese mes; si ya hay 19 o más, no programes el Short B y dilo en el aviso.
+- **Metricool**: NO se usa para este canal. Está reservado al canal de mecanizado de Samuel.
 
 ## Reglas para crecer (aplícalas siempre)
 - **Lee `aprendizajes.md`** antes de escribir: recoge lo que ha funcionado y lo que no según los datos del canal.
@@ -99,7 +96,7 @@ Crea `<slug>.mp4`, `<slug>.srt`, `capitulos.txt` y `miniatura.jpg`. Saca 3 fotog
 ## 8. Programar un LARGO
 Por defecto, con **Buffer** como en el apartado 8b, pero con `metadata.youtube.type` = "regularVideo", `dueAt` = día siguiente 07:00, `title` sin #shorts, `notifySubscribers` true y en `text` la descripción completa con capítulos y fuentes (máx. 5.000 caracteres). Buffer no sube miniatura personalizada.
 
-Plan B solo si Buffer da error: Metricool, así:
+(Antiguo plan B con Metricool, ya NO se usa para este canal:)
 Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - `date` y `publicationDate`: día siguiente a las 07:00 (LARGO) o 13:00 (SHORT), zona `Europe/Madrid`.
 - `info`: `{"text": descripción + "\n\nCapítulos:\n" + capitulos.txt (solo LARGO) + "\n\nFuentes:\n" + fuentes + "\n\nEste vídeo es informativo y de entretenimiento; no es asesoramiento financiero.", "providers": [{"network": "youtube"}], "media": [URL del mp4], "autoPublish": true, "youtubeData": {"title": título, "type": "video" | "short", "privacy": "public", "tags": etiquetas, "category": "ENTERTAINMENT", "madeForKids": false, "isAiGeneratedContent": true}, "videoThumbnailUrl": URL del jpg}`.
@@ -108,14 +105,14 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - La URL pública del mp4 debe responder 200 antes de programar (`curl -sI`); si no, espera 1 minuto tras el push y vuelve a probar.
 - Guarda el `plannerUrl` de la respuesta.
 
-## 8b. Programar un SHORT A en Buffer (el Short B va por Metricool, apartado 8 plan B, con `youtubeData.type` = "short" y 20:00)
+## 8b. Programar un SHORT en Buffer
 - Organización `6b1c3fdd38776703a7608622`, canal de YouTube `6b1c40455ead0a865d9a0b80`.
 - `upload_asset` con `url` = URL pública del mp4 en `espera/` y `name` = nombre del archivo. Si el estado es "processing", espera con `list_assets` hasta "ready".
 - `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
 
 ## 8c. Cada Short también como Reel de Instagram (Buffer)
 - Canal de Instagram en Buffer: `6b1c61865ead0a865d9c6d38` (@y.eso.da.dinero, cuenta profesional). Instagram no cuenta para el límite de 2 publicaciones al día de YouTube.
-- Para CADA Short (A y B), crea además un post en ese canal con el mismo asset de vídeo (si el Short B fue por Metricool, súbelo también a Buffer con `upload_asset`) y a la misma hora: `metadata.instagram` = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}.
+- Para cada Short, crea además un post en ese canal con el mismo asset de vídeo y a la misma hora: `metadata.instagram` = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}.
 - Texto del Reel (distinto al de YouTube): gancho con 1 emoji, una pregunta para que comenten con 👇, "Vídeo completo en YouTube: ¿Y Eso Da Dinero? (enlace en la bio)", fuentes y 5 hashtags (#trabajosraros #ganardinero + 3 del tema).
 
 ## 9. Registrar y avisar
