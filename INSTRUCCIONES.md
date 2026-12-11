@@ -116,5 +116,5 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 ## 9. Registrar y avisar
 - Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "guion", "publicacion", "herramienta": "buffer" | "metricool", "enlace", "shorts": 0}` (en un SHORT, suma 1 a `"shorts"` del vídeo largo del que sale; los vídeos largos nuevos empiezan con `"shorts": 0`).
 - Mueve el tema a "Hechos" en `temas.md`. Commit y push.
-- Avisa a Samuel con SendUserMessage: título, día y hora de publicación, enlace de Metricool y que puede cancelarlo allí antes de esa hora si ve algo mal. Envía el mp4 con SendUserFile.
+- Avisa a Samuel con SendUserMessage: título, día y hora de publicación, enlace de Metricool y que puede cancelarlo allí antes de esa hora si ve algo mal. Envía el mp4 con SendUserFile y, en los vídeos LARGOS, también `miniatura.jpg` (Buffer no sube miniaturas: Samuel la pone a mano en YouTube Studio en 1 minuto).
 - Si algo falla y no se puede programar, avísale igualmente con el motivo y deja el vídeo en `espera/`.
