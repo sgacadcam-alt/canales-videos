@@ -1,0 +1,11 @@
+{"formato": "short", "titulo": "Le pagan 40 $ la hora por hacer cola #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "¿Pagarías a alguien para que hiciera cola por ti?", "v": {"t": "queue", "text": "¿PAGARÍAS POR NO HACER COLA?"}},
+  {"s": "a", "sub": "En Nueva York hay quien cobra hasta 40 dólares la hora por hacerlo.", "tts": "En Nueva York hay quien cobra hasta cuarenta dólares la hora por hacerlo.", "v": {"t": "num", "val": 40, "fmt": "{:.0f} $", "small": "por hora… solo por esperar"}},
+  {"s": "a", "sub": "Se llaman guardacolas: hacen fila para zapatillas, entradas o restaurantes de moda.", "v": {"t": "list", "title": "HACEN COLA PARA…", "items": ["Zapatillas", "Entradas", "Restaurantes"], "n": 3, "stagger": true}},
+  {"s": "b", "sub": "En Washington, hasta los lobistas pagan para que alguien les guarde el sitio en el Congreso.", "tts": "En Wáshinton, hasta los lobistas pagan para que alguien les guarde el sitio en el Congreso.", "v": {"t": "big", "text": "WASHINGTON", "small": "colas en el Congreso para los lobbies"}},
+  {"s": "b", "sub": "Pero ojo: el que espera cobra de media unos 19 dólares la hora.", "tts": "Pero ojo: el que espera cobra de media unos diecinueve dólares la hora.", "v": {"t": "compare", "title": "¿QUIÉN GANA MÁS?", "a": ["EL QUE ESPERA", "≈19 $", "por hora"], "b": ["LA EMPRESA", "hasta 40 $", "por hora"], "show": 2}},
+  {"s": "c", "sub": "Y tú, ¿cuánto cobrarías por pasar una noche en una cola?", "v": {"t": "big", "text": "¿CUÁNTO COBRARÍAS TÚ?"}},
+  {"s": "c", "sub": "Suscríbete: cada semana, un trabajo que no sabías que existía.", "v": {"t": "end"}}
+ ]}

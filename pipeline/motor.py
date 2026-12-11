@@ -254,7 +254,7 @@ class Video:
             if p.wait() == 0: os.replace(tmp, out); print("ok", out, flush=True)
             else: raise SystemExit("ffmpeg falló en " + out)
         lst = os.path.join(self.dir, "list.txt")
-        open(lst, "w").write("".join(f"file '{f}'\n" for f in files))
+        open(lst, "w").write("".join(f"file '{os.path.abspath(f)}'\n" for f in files))
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", os.path.join(self.dir, "video_mudo.mp4")], check=True)
 
 if __name__ == "__main__":
