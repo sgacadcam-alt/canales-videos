@@ -1,0 +1,11 @@
+{"formato": "short", "titulo": "Vendió su sitio en la cola por 100 dólares #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En 2012, un neoyorquino vendió su sitio en una cola por 100 dólares.", "tts": "En dos mil doce, un neoyorquino vendió su sitio en una cola por cien dólares.", "v": {"t": "big", "text": "VENDIÓ SU SITIO EN LA COLA", "small": "por 100 dólares"}},
+  {"s": "a", "sub": "Robert Samuel había puesto un anuncio: «Hago cola por ti para el nuevo iPhone».", "tts": "Róbert Sámuel había puesto un anuncio: hago cola por ti para el nuevo áifon.", "v": {"t": "big", "text": "«HAGO COLA POR TI»", "small": "su anuncio para el nuevo iPhone"}},
+  {"s": "a", "sub": "Un cliente le contrató tres horas… y luego le dijo que ya lo había pedido por internet.", "tts": "Un cliente le contrató tres horas... y luego le dijo que ya lo había pedido por internet.", "v": {"t": "big", "text": "3 HORAS…", "small": "y el cliente ya lo había pedido por internet"}},
+  {"s": "b", "sub": "Así que vendió su sitio, volvió a la fila, vendió otro… y acabó el día con 300 dólares.", "tts": "Así que vendió su sitio, volvió a la fila, vendió otro... y acabó el día con trescientos dólares.", "v": {"t": "num", "val": 300, "fmt": "{:.0f} $", "small": "en un solo día"}},
+  {"s": "b", "sub": "De ahí nació su empresa de guardacolas, que hoy tiene unos 45 empleados.", "tts": "De ahí nació su empresa de guardacolas, que hoy tiene unos cuarenta y cinco empleados.", "v": {"t": "num", "val": 45, "fmt": "{:.0f}", "small": "empleados hoy"}},
+  {"s": "c", "sub": "¿Tú harías cola por dinero? Te leo en los comentarios.", "v": {"t": "big", "text": "¿LO HARÍAS TÚ?"}},
+  {"s": "c", "sub": "Suscríbete: cada día, un negocio que no sabías que existía.", "v": {"t": "end", "small": "un negocio que no sabías que existía, cada día"}}
+ ]}

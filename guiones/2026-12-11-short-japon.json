@@ -1,0 +1,10 @@
+{"formato": "short", "titulo": "En Japón pagan por saltarse la cola #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En Japón, algunos restaurantes de moda tienen colas de más de dos horas.", "v": {"t": "queue", "text": "COLAS DE +2 HORAS"}},
+  {"s": "a", "sub": "¿La solución? Pagarle al propio restaurante un «pase rápido» para no esperar.", "tts": "¿La solución? Pagarle al propio restaurante un pase rápido para no esperar.", "v": {"t": "big", "text": "«PASE RÁPIDO»", "small": "pagas al restaurante y no esperas"}},
+  {"s": "a", "sub": "Cuesta entre 500 y 4.000 yenes: más o menos, de 3 a 25 euros.", "tts": "Cuesta entre quinientos y cuatro mil yenes. Más o menos, de tres a veinticinco euros.", "v": {"t": "big", "text": "500 – 4.000 ¥", "small": "más o menos, de 3 a 25 €"}},
+  {"s": "b", "sub": "Y casi la mitad de los veinteañeros encuestados ya ha pagado alguna vez por ahorrar tiempo.", "v": {"t": "num", "val": 47.5, "fmt": "{:.1f} %", "comma": true, "small": "de los veinteañeros encuestados ya lo ha hecho"}},
+  {"s": "c", "sub": "¿Tú pagarías por no esperar? Te leo en los comentarios.", "v": {"t": "big", "text": "¿PAGARÍAS TÚ?"}},
+  {"s": "c", "sub": "Suscríbete: cada día, un negocio que no sabías que existía.", "v": {"t": "end", "small": "un negocio que no sabías que existía, cada día"}}
+ ]}
