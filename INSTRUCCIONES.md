@@ -17,7 +17,7 @@ Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
 
 ## 0. Preparar
 ```bash
-pip install --break-system-packages -q chatterbox-tts soundfile   # si falta
+pip install --break-system-packages -q chatterbox-tts soundfile faster-whisper   # si falta
 ```
 La voz descarga sus modelos de huggingface.co / hf.co (permitidos en la cuenta).
 
@@ -72,6 +72,7 @@ Mira esas imágenes (herramienta Read). Si algo se sale o se solapa, acorta el t
 timeout 560 python3 pipeline/voz.py trabajo/<carpeta>
 ```
 Cada llamada dura como mucho ~9 minutos. Vuelve a lanzarla hasta ver `VOZ_COMPLETA`.
+La voz se comprueba sola: recorta silencios y sílabas sobrantes, iguala el volumen y transcribe cada frase con Whisper para repetirla si no dice lo que pone el guion. El resultado queda en `calidad.json`. Si alguna línea sale marcada `<-- REVISAR` (similitud < 0,75), reescribe esa frase más corta o más sencilla en el guion, borra su entrada de `timings.json` y relanza `voz.py`.
 
 ## 6. Montar
 ```bash

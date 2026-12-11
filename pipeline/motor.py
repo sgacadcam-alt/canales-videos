@@ -95,7 +95,7 @@ class Video:
         for i, l in enumerate(self.lines):
             if i > 0 and self.lines[i - 1]["s"] != l["s"]: t += 0.45
             d = tm.get(str(i), 0.065 * len(l.get("tts", l["sub"])) + 0.3)
-            out.append((t, d)); t += d + 0.25
+            out.append((t, d)); t += d + 0.32
         return out, t + 1.2
 
     def cached(self, key, fn):
