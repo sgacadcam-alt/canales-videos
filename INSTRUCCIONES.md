@@ -110,9 +110,10 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - `upload_asset` con `url` = URL pública del mp4 en `espera/` y `name` = nombre del archivo. Si el estado es "processing", espera con `list_assets` hasta "ready".
 - `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
 
-## 8c. Cada Short también como Reel de Instagram (Buffer)
+## 8c. Cada Short también como Reel de Instagram y como TikTok (Buffer)
 - Canal de Instagram en Buffer: `6b1c61865ead0a865d9c6d38` (@y.eso.da.dinero, cuenta profesional). Instagram no cuenta para el límite de 2 publicaciones al día de YouTube.
 - Para cada Short, crea además un post en ese canal con el mismo asset de vídeo y a la misma hora: `metadata.instagram` = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}.
+- Y además un post en el canal de **TikTok** de Buffer `6b1c6fbf5ead0a865d9d5139` (@y.eso.da.dinero) con el mismo asset y a la misma hora: `metadata.tiktok` = {"title": título corto sin #shorts, "isAiGenerated": true}. Texto: gancho + pregunta + 3–5 hashtags (#trabajosraros #ganardinero #curiosidades + del tema). Sin enlaces (TikTok no los convierte en clic).
 - Texto del Reel (distinto al de YouTube): gancho con 1 emoji, una pregunta para que comenten con 👇, "Vídeo completo en YouTube: ¿Y Eso Da Dinero? (enlace en la bio)", fuentes y 5 hashtags (#trabajosraros #ganardinero + 3 del tema).
 
 ## 9. Registrar y avisar
