@@ -113,6 +113,11 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - `upload_asset` con `url` = URL pública del mp4 en `espera/` y `name` = nombre del archivo. Si el estado es "processing", espera con `list_assets` hasta "ready".
 - `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
 
+## 8c. Cada Short también como Reel de Instagram (Buffer)
+- Canal de Instagram en Buffer: `6b1c61865ead0a865d9c6d38` (@y.eso.da.dinero, cuenta profesional). Instagram no cuenta para el límite de 2 publicaciones al día de YouTube.
+- Para CADA Short (A y B), crea además un post en ese canal con el mismo asset de vídeo (si el Short B fue por Metricool, súbelo también a Buffer con `upload_asset`) y a la misma hora: `metadata.instagram` = {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}.
+- Texto del Reel (distinto al de YouTube): gancho con 1 emoji, una pregunta para que comenten con 👇, "Vídeo completo en YouTube: ¿Y Eso Da Dinero? (enlace en la bio)", fuentes y 5 hashtags (#trabajosraros #ganardinero + 3 del tema).
+
 ## 9. Registrar y avisar
 - Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "guion", "publicacion", "herramienta": "buffer" | "metricool", "enlace", "shorts": 0}` (en un SHORT, suma 1 a `"shorts"` del vídeo largo del que sale; los vídeos largos nuevos empiezan con `"shorts": 0`).
 - Mueve el tema a "Hechos" en `temas.md`. Commit y push.
