@@ -82,6 +82,8 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - `date` y `publicationDate`: día siguiente a las 07:00 (LARGO) o 13:00 (SHORT), zona `Europe/Madrid`.
 - `info`: `{"text": descripción + "\n\nCapítulos:\n" + capitulos.txt (solo LARGO) + "\n\nFuentes:\n" + fuentes + "\n\nEste vídeo es informativo y de entretenimiento; no es asesoramiento financiero.", "providers": [{"network": "youtube"}], "media": [URL del mp4], "autoPublish": true, "youtubeData": {"title": título, "type": "video" | "short", "privacy": "public", "tags": etiquetas, "category": "ENTERTAINMENT", "madeForKids": false, "isAiGeneratedContent": true}, "videoThumbnailUrl": URL del jpg}`.
 - Si responde `VIDEO_THUMBNAIL_NOT_APPLICABLE`, repite sin `videoThumbnailUrl`.
+- Si, tras publicarse, Metricool marca "Could not upload video thumbnail", el vídeo SÍ se publicó: es que el canal aún no está verificado por teléfono en YouTube. Recuérdaselo a Samuel en el aviso (youtube.com/verify), sin más.
+- La URL pública del mp4 debe responder 200 antes de programar (`curl -sI`); si no, espera 1 minuto tras el push y vuelve a probar.
 - Guarda el `plannerUrl` de la respuesta.
 
 ## 9. Registrar y avisar
