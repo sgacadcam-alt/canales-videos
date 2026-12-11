@@ -1,0 +1,722 @@
+{
+ "formato": "largo",
+ "titulo": "Le pagan 40 $ la hora por hacer cola (y no es broma)",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "origen": {
+   "label": "01 · EL ORIGEN",
+   "fondo": "negro",
+   "capitulo": "Cómo nació el negocio"
+  },
+  "tarifas": {
+   "label": "02 · LAS TARIFAS",
+   "fondo": "amarillo",
+   "capitulo": "Las tarifas"
+  },
+  "para_que": {
+   "label": "03 · ¿PARA QUÉ?",
+   "fondo": "amarillo",
+   "capitulo": "¿Para qué se paga?"
+  },
+  "washington": {
+   "label": "04 · WASHINGTON",
+   "fondo": "negro",
+   "capitulo": "Las colas del Congreso"
+  },
+  "japon": {
+   "label": "05 · JAPÓN",
+   "fondo": "amarillo",
+   "capitulo": "Japón y los pases rápidos"
+  },
+  "cuanto": {
+   "label": "06 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Lo que cobra de verdad el que espera"
+  },
+  "espana": {
+   "label": "07 · ESPAÑA",
+   "fondo": "negro",
+   "capitulo": "¿Y en España?"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "¿Pagarías a alguien para que hiciera cola por ti?",
+   "v": {
+    "t": "queue",
+    "text": "¿PAGARÍAS POR NO HACER COLA?"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Parece una broma, pero en algunas ciudades es un trabajo de verdad.",
+   "v": {
+    "t": "queue",
+    "text": "ES UN TRABAJO DE VERDAD"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Y hay quien cobra hasta 40 dólares la hora… por esperar.",
+   "tts": "Y hay quien cobra hasta cuarenta dólares la hora... por esperar.",
+   "v": {
+    "t": "num",
+    "val": 40,
+    "fmt": "{:.0f} $",
+    "small": "por hora… solo por esperar"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy te cuento cómo funciona, cuánto se gana de verdad y qué pegas tiene.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Cómo funciona",
+     "Cuánto se gana de verdad",
+     "Qué pegas tiene"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "tts": "Esto es: ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Empecemos en Nueva York, en 2012.",
+   "tts": "Empecemos en Nueva York, en dos mil doce.",
+   "v": {
+    "t": "big",
+    "text": "NUEVA YORK",
+    "small": "2012"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Robert Samuel vendía teléfonos y acababa de quedarse sin una comisión.",
+   "tts": "Róbert Sámuel vendía teléfonos, y acababa de quedarse sin una comisión.",
+   "v": {
+    "t": "big",
+    "text": "ROBERT SAMUEL",
+    "small": "vendedor de teléfonos… sin su comisión"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Así que puso un anuncio: «Hago cola por ti para el nuevo iPhone».",
+   "tts": "Así que puso un anuncio: hago cola por ti para el nuevo áifon.",
+   "v": {
+    "t": "big",
+    "text": "«HAGO COLA POR TI»",
+    "small": "su anuncio para el nuevo iPhone"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Un cliente le contrató tres horas… y luego le dijo que ya lo había pedido por internet.",
+   "tts": "Un cliente le contrató tres horas... y luego le dijo que ya lo había pedido por internet.",
+   "v": {
+    "t": "big",
+    "text": "3 HORAS…",
+    "small": "y el cliente ya lo había pedido por internet"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Robert no se rindió: vendió su sitio en la cola por 100 dólares.",
+   "tts": "Róbert no se rindió: vendió su sitio en la cola por cien dólares.",
+   "v": {
+    "t": "num",
+    "val": 100,
+    "fmt": "{:.0f} $",
+    "small": "vende su sitio en la cola"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Volvió a la fila, vendió otro sitio… y acabó el día con 300 dólares.",
+   "tts": "Volvió a la fila, vendió otro sitio... y acabó el día con trescientos dólares.",
+   "v": {
+    "t": "num",
+    "val": 300,
+    "fmt": "{:.0f} $",
+    "small": "en un solo día"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Así nació su empresa de «guardacolas».",
+   "tts": "Así nació su empresa de guardacolas.",
+   "v": {
+    "t": "big",
+    "text": "NACE UNA EMPRESA DE GUARDACOLAS",
+    "small": "Same Ole Line Dudes · Nueva York"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Hoy tiene unos 45 empleados.",
+   "tts": "Hoy tiene unos cuarenta y cinco empleados.",
+   "v": {
+    "t": "num",
+    "val": 45,
+    "fmt": "{:.0f}",
+    "small": "empleados hoy"
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "¿Y cuánto cobran? El mínimo: 50 dólares por dos horas.",
+   "tts": "¿Y cuánto cobran? El mínimo: cincuenta dólares por dos horas.",
+   "v": {
+    "t": "table",
+    "n": 1,
+    "title": "LO QUE COBRA UNA EMPRESA DE GUARDACOLAS",
+    "rows": [
+     [
+      "Mínimo (2 horas)",
+      "50 $"
+     ],
+     [
+      "Cada hora extra",
+      "25 $"
+     ],
+     [
+      "Lluvia o frío",
+      "+3 $/h"
+     ],
+     [
+      "De madrugada",
+      "+15 $"
+     ],
+     [
+      "Lanzamientos y festivos",
+      "×1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Y 25 dólares por cada hora extra.",
+   "tts": "Y veinticinco dólares por cada hora extra.",
+   "v": {
+    "t": "table",
+    "n": 2,
+    "title": "LO QUE COBRA UNA EMPRESA DE GUARDACOLAS",
+    "rows": [
+     [
+      "Mínimo (2 horas)",
+      "50 $"
+     ],
+     [
+      "Cada hora extra",
+      "25 $"
+     ],
+     [
+      "Lluvia o frío",
+      "+3 $/h"
+     ],
+     [
+      "De madrugada",
+      "+15 $"
+     ],
+     [
+      "Lanzamientos y festivos",
+      "×1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Si llueve o hace un frío horrible, 3 dólares más por hora.",
+   "tts": "Si llueve o hace un frío horrible, tres dólares más por hora.",
+   "v": {
+    "t": "table",
+    "n": 3,
+    "title": "LO QUE COBRA UNA EMPRESA DE GUARDACOLAS",
+    "rows": [
+     [
+      "Mínimo (2 horas)",
+      "50 $"
+     ],
+     [
+      "Cada hora extra",
+      "25 $"
+     ],
+     [
+      "Lluvia o frío",
+      "+3 $/h"
+     ],
+     [
+      "De madrugada",
+      "+15 $"
+     ],
+     [
+      "Lanzamientos y festivos",
+      "×1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Si la cola es de madrugada, un suplemento de 15.",
+   "tts": "Si la cola es de madrugada, un suplemento de quince.",
+   "v": {
+    "t": "table",
+    "n": 4,
+    "title": "LO QUE COBRA UNA EMPRESA DE GUARDACOLAS",
+    "rows": [
+     [
+      "Mínimo (2 horas)",
+      "50 $"
+     ],
+     [
+      "Cada hora extra",
+      "25 $"
+     ],
+     [
+      "Lluvia o frío",
+      "+3 $/h"
+     ],
+     [
+      "De madrugada",
+      "+15 $"
+     ],
+     [
+      "Lanzamientos y festivos",
+      "×1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Y en lanzamientos de zapatillas o en festivos, la tarifa sube a una vez y media.",
+   "tts": "Y en lanzamientos de zapatillas o en festivos, la tarifa sube a una vez y media.",
+   "v": {
+    "t": "table",
+    "n": 5,
+    "title": "LO QUE COBRA UNA EMPRESA DE GUARDACOLAS",
+    "rows": [
+     [
+      "Mínimo (2 horas)",
+      "50 $"
+     ],
+     [
+      "Cada hora extra",
+      "25 $"
+     ],
+     [
+      "Lluvia o frío",
+      "+3 $/h"
+     ],
+     [
+      "De madrugada",
+      "+15 $"
+     ],
+     [
+      "Lanzamientos y festivos",
+      "×1,5"
+     ]
+    ]
+   }
+  },
+  {
+   "s": "para_que",
+   "sub": "¿Y para qué paga la gente? Para casi todo.",
+   "v": {
+    "t": "big",
+    "text": "¿PARA QUÉ PAGA LA GENTE?"
+   }
+  },
+  {
+   "s": "para_que",
+   "sub": "Zapatillas, entradas de Broadway, restaurantes de moda…",
+   "tts": "Zapatillas, entradas de Bródwei, restaurantes de moda...",
+   "v": {
+    "t": "list",
+    "title": "SE PAGA POR HACER COLA PARA…",
+    "items": [
+     "Zapatillas",
+     "Entradas de Broadway",
+     "Restaurantes de moda",
+     "Juicios famosos"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "para_que",
+   "sub": "Y hasta juicios famosos, donde los asientos para el público son limitados.",
+   "v": {
+    "t": "list",
+    "title": "SE PAGA POR HACER COLA PARA…",
+    "items": [
+     "Zapatillas",
+     "Entradas de Broadway",
+     "Restaurantes de moda",
+     "Juicios famosos"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Pero el caso más curioso está en Washington.",
+   "tts": "Pero el caso más curioso está en Wáshinton.",
+   "v": {
+    "t": "big",
+    "text": "WASHINGTON",
+    "small": "el Congreso de Estados Unidos"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Allí, desde hace décadas, hay empresas que hacen cola en el Congreso para los lobbies.",
+   "tts": "Allí, desde hace décadas, hay empresas que hacen cola en el Congreso para los lobis.",
+   "v": {
+    "t": "big",
+    "text": "COLAS PARA LOS LOBBIES",
+    "small": "desde hace décadas"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Cuando hay una audiencia importante, las plazas para el público son pocas.",
+   "v": {
+    "t": "queue",
+    "text": "POCAS PLAZAS PARA EL PÚBLICO"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Los lobistas pagan a alguien para que espere toda la noche…",
+   "tts": "Los lobistas pagan a alguien para que espere toda la noche...",
+   "v": {
+    "t": "queue",
+    "text": "TODA LA NOCHE ESPERANDO",
+    "night": true
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "…y ellos llegan por la mañana, con traje, a ocupar el asiento.",
+   "tts": "y ellos llegan por la mañana, con traje, a ocupar el asiento.",
+   "v": {
+    "t": "big",
+    "text": "…Y ELLOS LLEGAN CON TRAJE",
+    "small": "a ocupar el asiento"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Una de estas empresas cobra 60 dólares la hora, con un mínimo de tres horas.",
+   "tts": "Una de estas empresas cobra sesenta dólares la hora, con un mínimo de tres horas.",
+   "v": {
+    "t": "num",
+    "val": 60,
+    "fmt": "{:.0f} $",
+    "small": "por hora · mínimo 3 horas"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Y hay polémica: una senadora llegó a presentar una ley para prohibirlo.",
+   "tts": "Y hay polémica: una senadora llegó a presentar una ley para prohibirlo.",
+   "v": {
+    "t": "big",
+    "text": "¿PROHIBIRLO?",
+    "small": "una senadora presentó una ley"
+   }
+  },
+  {
+   "s": "washington",
+   "sub": "Decía que así se compra el acceso a algo que debería ser público.",
+   "v": {
+    "t": "big",
+    "text": "«SE COMPRA EL ACCESO A ALGO PÚBLICO»"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "En Japón, la cosa va por otro lado.",
+   "v": {
+    "t": "big",
+    "text": "JAPÓN",
+    "small": "el país de las colas"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "Allí, en algunos restaurantes de moda, la espera supera las dos horas.",
+   "v": {
+    "t": "big",
+    "text": "+2 HORAS",
+    "small": "de espera en restaurantes de moda"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "¿La solución? Pagarle al propio restaurante un «pase rápido».",
+   "tts": "¿La solución? Pagarle al propio restaurante un pase rápido.",
+   "v": {
+    "t": "big",
+    "text": "«PASE RÁPIDO»",
+    "small": "pagas al restaurante y te saltas la cola"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "Cuesta entre 500 y 4.000 yenes: más o menos, de 3 a 25 euros.",
+   "tts": "Cuesta entre quinientos y cuatro mil yenes. Más o menos, de tres a veinticinco euros.",
+   "v": {
+    "t": "big",
+    "text": "500 – 4.000 ¥",
+    "small": "más o menos, de 3 a 25 €"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "Y casi la mitad de los veinteañeros encuestados ya ha pagado alguna vez por ahorrar tiempo.",
+   "tts": "Y casi la mitad de los veinteañeros encuestados ya ha pagado alguna vez por ahorrar tiempo.",
+   "v": {
+    "t": "num",
+    "val": 47.5,
+    "fmt": "{:.1f} %",
+    "comma": true,
+    "small": "de los veinteañeros encuestados ya ha pagado por ahorrar tiempo"
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "Ahora, la parte que nadie te cuenta: ¿cuánto se lleva el que espera?",
+   "v": {
+    "t": "big",
+    "text": "LO QUE NADIE TE CUENTA"
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "Ojo: lo que paga el cliente no es lo que cobra el trabajador.",
+   "v": {
+    "t": "big",
+    "text": "LO QUE PAGA EL CLIENTE ≠ LO QUE COBRA EL TRABAJADOR"
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "En Estados Unidos, un guardacolas cobra de media unos 19 dólares la hora.",
+   "tts": "En Estados Unidos, un guardacolas cobra de media unos diecinueve dólares la hora.",
+   "v": {
+    "t": "num",
+    "val": 19,
+    "fmt": "≈{:.0f} $",
+    "small": "por hora · media en Estados Unidos"
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "En las colas del Congreso, los trabajadores cobraban entre 10 y 20 dólares la hora…",
+   "tts": "En las colas del Congreso, los trabajadores cobraban entre diez y veinte dólares la hora...",
+   "v": {
+    "t": "compare",
+    "title": "¿QUIÉN SE LLEVA EL DINERO?",
+    "a": [
+     "EL TRABAJADOR",
+     "10–20 $",
+     "por hora"
+    ],
+    "b": [
+     "LA EMPRESA",
+     "≈100 $",
+     "por cada 2 horas"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "…mientras la empresa facturaba unos 100 por cada dos horas.",
+   "tts": "mientras la empresa facturaba unos cien por cada dos horas.",
+   "v": {
+    "t": "compare",
+    "title": "¿QUIÉN SE LLEVA EL DINERO?",
+    "a": [
+     "EL TRABAJADOR",
+     "10–20 $",
+     "por hora"
+    ],
+    "b": [
+     "LA EMPRESA",
+     "≈100 $",
+     "por cada 2 horas"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "Y no es un trabajo estable: a veces son solo dos o tres horas seguidas.",
+   "v": {
+    "t": "big",
+    "text": "TRABAJO INESTABLE",
+    "small": "a veces, turnos de solo 2 o 3 horas"
+   }
+  },
+  {
+   "s": "cuanto",
+   "sub": "Depende de que haya eventos… y te comes el frío, la lluvia y la noche.",
+   "tts": "Depende de que haya eventos... y te comes el frío, la lluvia y la noche.",
+   "v": {
+    "t": "list",
+    "title": "Y ADEMÁS…",
+    "items": [
+     "Frío",
+     "Lluvia",
+     "Noche"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "¿Y en España? Aquí no es un oficio conocido.",
+   "v": {
+    "t": "big",
+    "text": "¿Y EN ESPAÑA?"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Lo más parecido es su versión oscura: mafias que acaparan citas de extranjería…",
+   "tts": "Lo más parecido es su versión oscura: mafias que acaparan citas de extranjería...",
+   "v": {
+    "t": "big",
+    "text": "LA VERSIÓN OSCURA",
+    "small": "mafias que acaparan citas de extranjería"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "…y las revenden por hasta 600 euros, según la agencia EFE.",
+   "tts": "y las revenden por hasta seiscientos euros, según la agencia EFE.",
+   "v": {
+    "t": "num",
+    "val": 600,
+    "fmt": "{:.0f} €",
+    "small": "por una cita · según la agencia EFE"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Eso no es un trabajo raro: es un abuso, y perjudica a quien más lo necesita.",
+   "v": {
+    "t": "big",
+    "text": "NO ES UN TRABAJO: ES UN ABUSO"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces… ¿hacer cola da dinero?",
+   "tts": "Entonces... ¿hacer cola da dinero?",
+   "v": {
+    "t": "big",
+    "text": "¿HACER COLA DA DINERO?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Sí, pero solo donde hay mucha gente con prisa, con dinero, y cosas que se agotan.",
+   "v": {
+    "t": "list",
+    "title": "SOLO DONDE HAY…",
+    "items": [
+     "Gente con prisa",
+     "Gente con dinero",
+     "Cosas que se agotan"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Es un negocio de grandes ciudades, de temporadas, y con más frío que glamour.",
+   "v": {
+    "t": "big",
+    "text": "MÁS FRÍO QUE GLAMOUR",
+    "small": "grandes ciudades · temporadas · noches en la calle"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Y tú, ¿cuánto tendrían que pagarte por pasar una noche entera en una cola?",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO TENDRÍAN QUE PAGARTE?",
+    "small": "por pasar una noche entera en una cola"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Te leo en los comentarios.",
+   "v": {
+    "t": "big",
+    "text": "TE LEO EN LOS COMENTARIOS"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Y si te ha gustado, suscríbete: cada semana, un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "LE PAGAN",
+  "titulo": "POR HACER COLA",
+  "pegatina": "40 $",
+  "pegatina_sub": "LA HORA"
+ },
+ "descripcion": "¿Pagarías a alguien para que hiciera cola por ti? En Nueva York, Washington o Tokio hay gente que vive de esperar… y otros que pagan por no hacerlo.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?",
+ "fuentes": [
+  "Fortune (2025): Same Ole Line Dudes, tarifas y origen",
+  "NBC News / Roll Call / The Hustle: colas en el Congreso de EE. UU.",
+  "ZipRecruiter (2026): salario medio de un line stander",
+  "Yomiuri / Asia News Network (2026): pases rápidos en Japón",
+  "EFE: reventa de citas de extranjería en España"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "hacer cola",
+  "guardacolas",
+  "negocios raros",
+  "curiosidades",
+  "economía"
+ ]
+}

@@ -1,0 +1,37 @@
+# Temas de ¿Y Eso Da Dinero?
+
+Cada ejecución toma el primer tema de "Pendientes" que no esté en publicados.json y, al terminar, lo mueve a "Hechos".
+Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
+
+## Pendientes
+- El negocio de las máquinas expendedoras en España: números reales
+- Cazadores de pelotas de golf: el trabajo bajo el agua
+- Amigos y familiares de alquiler en Japón
+- Palés de devoluciones de Amazon: ¿negocio o timo?
+- Los empujadores del metro de Tokio
+- Plañideras: gente que cobra por llorar en funerales
+- Truferos: cuánto vale encontrar una trufa negra
+- El mercado del pelo natural: cuánto pagan por tu melena
+- Recargadores de patinetes eléctricos: cobrar por enchufarlos de noche
+- Paseadores de perros en Nueva York: cuánto ganan
+- Compradores misteriosos: cobrar por ir de compras
+- Limpiacristales de rascacielos: riesgo y sueldo
+- Subastas de trasteros abandonados: lo que no sale en la tele
+- Recogedores de botellas en Alemania: el negocio del Pfand
+- ¿Quién se queda las monedas de la Fontana di Trevi?
+- Probadores de videojuegos: el trabajo soñado que no lo es tanto
+- Revendedores de zapatillas: cuánto se gana de verdad
+- Alquilar gallinas: el negocio más raro del huevo
+- Granjas de insectos para comer
+- Buscadores de meteoritos: piedras que valen más que el oro
+- Cuidadores de casas de lujo: vivir gratis en mansiones
+- Narices profesionales: oler cosas por dinero
+- Probadores de toboganes acuáticos
+- Cazadores de tormentas: tours para turistas
+- Dormir por dinero: probadores de colchones y estudios del sueño
+- Guardas de faros y de islas remotas
+- Catadores de comida para mascotas
+- Buscadores de tesoros con detector de metales: qué dice la ley en España
+
+## Hechos
+- Gente que cobra por hacer cola (piloto)

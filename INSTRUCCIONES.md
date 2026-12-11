@@ -1,0 +1,91 @@
+# Instrucciones para cada ejecución automática
+
+Canal: **¿Y Eso Da Dinero?** (YouTube, en español de España). Dueño: Samuel.
+Temática: trabajos y negocios raros, contados como reportaje: cómo funciona, cuánto se gana de verdad y qué pegas tiene.
+Este repositorio es público: no guardes aquí claves, contraseñas ni datos personales.
+
+Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
+- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid).
+- **SHORT**: un Short vertical de 35–55 segundos sacado del último vídeo largo publicado, que se publica el día siguiente a las 13:00.
+
+## 0. Preparar
+```bash
+pip install --break-system-packages -q chatterbox-tts soundfile   # si falta
+```
+La voz descarga sus modelos de huggingface.co / hf.co (permitidos en la cuenta).
+
+## 1. Elegir tema
+- LARGO: el primer tema de `temas.md` → "Pendientes" cuyo título no esté ya en `publicados.json`.
+- SHORT: el vídeo LARGO más reciente de `publicados.json` sin `"short": true`. Reutiliza su guion y sus fuentes: no hace falta investigar de nuevo.
+
+## 2. Investigar (solo LARGO)
+- 6–12 búsquedas web. Solo datos que aparezcan en fuentes fiables. Anota las fuentes (medio y año).
+- Si no hay datos suficientes y verificables, salta al siguiente tema y deja una nota en `temas.md`.
+- Nada de consejos de inversión, promesas de ganancias, criptomonedas milagro, multinivel ni actividades ilegales presentadas como oportunidad. Si el tema toca algo ilegal, se cuenta como advertencia.
+- Los datos de salud, legales o financieros se dan como información, nunca como recomendación.
+
+## 3. Escribir `trabajo/<AAAA-MM-DD>-<slug>/guion.json`
+Estructura (mira `ejemplos/largo/guion.json` y `ejemplos/short/guion.json`):
+```json
+{"formato": "largo" | "short",
+ "titulo": "título para YouTube (máx. 70 caracteres; en Shorts termina en #shorts)",
+ "secciones": {"<id>": {"label": "01 · EL ORIGEN", "fondo": "amarillo" | "negro", "capitulo": "Cómo nació el negocio"}},
+ "lineas": [{"s": "<id sección>", "sub": "subtítulo en pantalla", "tts": "texto para la voz (opcional)", "v": {<visual>}}],
+ "miniatura": {"arriba": "LE PAGAN", "titulo": "POR HACER COLA", "pegatina": "40 $", "pegatina_sub": "LA HORA"},
+ "descripcion": "texto de la descripción sin capítulos",
+ "fuentes": ["Medio (año): qué dato"],
+ "etiquetas": ["...", "..."]}
+```
+Reglas del guion:
+- LARGO: 45–60 líneas; secciones: gancho (sin label), 5–7 bloques numerados, conclusión. Alterna fondos amarillo/negro entre secciones.
+- SHORT: 6–9 líneas, todas cortas; gancho en la primera línea; la última con `{"t": "end", "small": "..."}`.
+- Cada línea es UNA frase de 6–25 palabras. Frases cortas y con ritmo.
+- `tts`: escribe los números con letras ("cuarenta dólares"), los nombres extranjeros como se pronuncian ("Wáshinton", "áifon") y quita comillas y símbolos. Usa "..." para pausas.
+- La primera línea es una pregunta o dato sorprendente. La penúltima pregunta algo a la audiencia. La última pide suscribirse (`"v": {"t": "end"}` en LARGO).
+- No inventes cifras. Todo número del guion debe estar en las fuentes.
+
+Visuales disponibles (`v`):
+- `{"t": "big", "text": "MAYÚSCULAS CORTAS", "small": "opcional"}`: titular (máx. ~8 palabras).
+- `{"t": "num", "val": 40, "fmt": "{:.0f} $", "small": "...", "comma": true}`: cifra animada (`comma` para decimales con coma).
+- `{"t": "list", "title": "...", "items": ["...", "..."], "n": 3, "stagger": true}`: lista (máx. 4 elementos y ~22 caracteres cada uno). Repite la línea con n creciente para ir añadiendo elementos.
+- `{"t": "table", "title": "...", "rows": [["concepto", "valor"], ...], "n": 1}`: tabla de hasta 5 filas; sube `n` en líneas seguidas.
+- `{"t": "queue", "text": "...", "night": false}`: fila de personas animada (es el icono del canal; úsala 1–3 veces por vídeo).
+- `{"t": "compare", "title": "...", "a": ["ETIQUETA", "valor", "detalle"], "b": [...], "show": 1|2}`: dos cajas comparadas.
+- `{"t": "logo"}` (presentación del canal en el gancho) y `{"t": "end"}`.
+
+## 4. Comprobar el diseño antes de la voz
+```bash
+python3 pipeline/motor.py trabajo/<carpeta> stills <4-6 índices con más texto>
+```
+Mira esas imágenes (herramienta Read). Si algo se sale o se solapa, acorta el texto y repite.
+
+## 5. Voz (repite hasta que imprima VOZ_COMPLETA)
+```bash
+timeout 560 python3 pipeline/voz.py trabajo/<carpeta>
+```
+Cada llamada dura como mucho ~9 minutos. Vuelve a lanzarla hasta ver `VOZ_COMPLETA`.
+
+## 6. Montar
+```bash
+python3 pipeline/montar.py trabajo/<carpeta> <slug>
+```
+Crea `<slug>.mp4`, `<slug>.srt`, `capitulos.txt` y `miniatura.jpg`. Saca 3 fotogramas del vídeo final con ffmpeg y míralos.
+
+## 7. Dejar el vídeo en la sala de espera
+- Copia `<slug>.mp4` y `miniatura.jpg` a `espera/<AAAA-MM-DD>-<slug>.mp4` / `.jpg`.
+- Commit y push a `main`. URL pública: `https://raw.githubusercontent.com/<usuario>/canales-videos/main/espera/<archivo>`.
+- Borra de `espera/` los archivos de hace más de 4 días (ya publicados).
+- No subas la carpeta `trabajo/` (está en .gitignore), salvo el `guion.json`, que va a `guiones/<carpeta>.json`.
+
+## 8. Programar en Metricool
+Herramienta `createScheduledPost`, `blogId` = `8777377`.
+- `date` y `publicationDate`: día siguiente a las 07:00 (LARGO) o 13:00 (SHORT), zona `Europe/Madrid`.
+- `info`: `{"text": descripción + "\n\nCapítulos:\n" + capitulos.txt (solo LARGO) + "\n\nFuentes:\n" + fuentes + "\n\nEste vídeo es informativo y de entretenimiento; no es asesoramiento financiero.", "providers": [{"network": "youtube"}], "media": [URL del mp4], "autoPublish": true, "youtubeData": {"title": título, "type": "video" | "short", "privacy": "public", "tags": etiquetas, "category": "ENTERTAINMENT", "madeForKids": false, "isAiGeneratedContent": true}, "videoThumbnailUrl": URL del jpg}`.
+- Si responde `VIDEO_THUMBNAIL_NOT_APPLICABLE`, repite sin `videoThumbnailUrl`.
+- Guarda el `plannerUrl` de la respuesta.
+
+## 9. Registrar y avisar
+- Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "publicacion", "plannerUrl", "short": false}` (en un SHORT marca `"short": true` en el vídeo largo del que sale).
+- Mueve el tema a "Hechos" en `temas.md`. Commit y push.
+- Avisa a Samuel con SendUserMessage: título, día y hora de publicación, enlace de Metricool y que puede cancelarlo allí antes de esa hora si ve algo mal. Envía el mp4 con SendUserFile.
+- Si algo falla y no se puede programar, avísale igualmente con el motivo y deja el vídeo en `espera/`.
