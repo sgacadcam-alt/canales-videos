@@ -7,8 +7,9 @@
   "archivo": "espera/2026-12-11-gente-que-cobra-por-hacer-cola.mp4",
   "publicacion": "2026-12-11T19:40 público",
   "youtube": "https://www.youtube.com/watch?v=BUj2h-TjhKE",
-  "shorts": 1,
-  "guion": "ejemplos/largo/guion.json"
+  "shorts": 3,
+  "guion": "ejemplos/largo/guion.json",
+  "herramienta": "metricool"
  },
  {
   "fecha": "2026-12-11",
@@ -18,6 +19,29 @@
   "archivo": "espera/2026-12-12-short-colas.mp4",
   "guion": "guiones/2026-12-12-short-colas.json",
   "publicacion": "2026-12-12T13:00 Buffer",
-  "enlace": "buffer post 6b1c41c0b64bd9c0f1dd9377"
+  "enlace": "buffer post 6b1c41c0b64bd9c0f1dd9377",
+  "herramienta": "buffer"
+ },
+ {
+  "fecha": "2026-12-11",
+  "tipo": "short",
+  "titulo": "En Japón pagan por saltarse la cola #shorts",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-11-short-japon.mp4",
+  "guion": "guiones/2026-12-11-short-japon.json",
+  "publicacion": "2026-12-11T20:03 público",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b1c48e3a005c256b609d9fd"
+ },
+ {
+  "fecha": "2026-12-11",
+  "tipo": "short",
+  "titulo": "Vendió su sitio en la cola por 100 dólares #shorts",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-11-short-origen.mp4",
+  "guion": "guiones/2026-12-11-short-origen.json",
+  "publicacion": "2026-12-11T20:07 público",
+  "herramienta": "metricool",
+  "enlace": "metricool -3548056146467077379"
  }
 ]

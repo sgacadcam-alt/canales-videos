@@ -6,7 +6,14 @@ Este repositorio es público: no guardes aquí claves, contraseñas ni datos per
 
 Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
 - **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Buffer** (uno cada día). Metricool queda solo como plan B si Buffer falla (su plan gratis permite 20 publicaciones al mes).
-- **SHORT**: cada ejecución hace **2 Shorts** verticales de 35–55 segundos que se publican el día siguiente a las **13:00** y a las **20:00** con **Buffer** (dos cada día). Hazlos uno detrás de otro, cada uno en su propia carpeta de `trabajo/`, y con ángulos distintos.
+- **SHORT**: Shorts verticales de 35–55 segundos para el día siguiente:
+  - **Short A**, todos los días a las **13:00**, con **Buffer**.
+  - **Short B**, a las **20:00**, solo si el día siguiente es **lunes, miércoles, viernes o domingo**, con **Metricool** (no con Buffer).
+  - Hazlos uno detrás de otro, cada uno en su propia carpeta de `trabajo/`, y con ángulos distintos.
+
+**Límites que no se pueden pasar:**
+- **Buffer**: máximo **2 publicaciones de YouTube por día** (el vídeo largo de las 07:00 y el Short A de las 13:00). Nunca programes una tercera en Buffer el mismo día.
+- **Metricool** (gratis): máximo **20 publicaciones al mes**. Solo se usa para el Short B (unas 17 al mes) y como plan B. Antes de usarlo, cuenta en `publicados.json` las publicaciones de Metricool de ese mes; si ya hay 19 o más, no programes el Short B y dilo en el aviso.
 
 ## 0. Preparar
 ```bash
@@ -90,13 +97,13 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - La URL pública del mp4 debe responder 200 antes de programar (`curl -sI`); si no, espera 1 minuto tras el push y vuelve a probar.
 - Guarda el `plannerUrl` de la respuesta.
 
-## 8b. Programar un SHORT en Buffer (no en Metricool)
+## 8b. Programar un SHORT A en Buffer (el Short B va por Metricool, apartado 8 plan B, con `youtubeData.type` = "short" y 20:00)
 - Organización `6b1c3fdd38776703a7608622`, canal de YouTube `6b1c40455ead0a865d9a0b80`.
 - `upload_asset` con `url` = URL pública del mp4 en `espera/` y `name` = nombre del archivo. Si el estado es "processing", espera con `list_assets` hasta "ready".
-- `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 (primer Short) o 20:00 (segundo) con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
+- `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
 
 ## 9. Registrar y avisar
-- Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "guion", "publicacion", "enlace", "shorts": 0}` (en un SHORT, suma 1 a `"shorts"` del vídeo largo del que sale; los vídeos largos nuevos empiezan con `"shorts": 0`).
+- Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "guion", "publicacion", "herramienta": "buffer" | "metricool", "enlace", "shorts": 0}` (en un SHORT, suma 1 a `"shorts"` del vídeo largo del que sale; los vídeos largos nuevos empiezan con `"shorts": 0`).
 - Mueve el tema a "Hechos" en `temas.md`. Commit y push.
 - Avisa a Samuel con SendUserMessage: título, día y hora de publicación, enlace de Metricool y que puede cancelarlo allí antes de esa hora si ve algo mal. Envía el mp4 con SendUserFile.
 - Si algo falla y no se puede programar, avísale igualmente con el motivo y deja el vídeo en `espera/`.
