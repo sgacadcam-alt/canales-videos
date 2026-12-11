@@ -7,6 +7,17 @@
   "archivo": "espera/2026-12-11-gente-que-cobra-por-hacer-cola.mp4",
   "publicacion": "2026-12-11T18:55 privado (prueba)",
   "youtube": "https://www.youtube.com/watch?v=AkkmoQcqT9M",
-  "short": false
+  "shorts": 1,
+  "guion": "ejemplos/largo/guion.json"
+ },
+ {
+  "fecha": "2026-12-11",
+  "tipo": "short",
+  "titulo": "Le pagan 40 $ la hora por hacer cola #shorts",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-12-short-colas.mp4",
+  "guion": "guiones/2026-12-12-short-colas.json",
+  "publicacion": "2026-12-12T13:00 Buffer",
+  "enlace": "buffer post 6b1c41c0b64bd9c0f1dd9377"
  }
 ]

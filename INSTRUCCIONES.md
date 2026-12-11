@@ -5,8 +5,8 @@ Temática: trabajos y negocios raros, contados como reportaje: cómo funciona, c
 Este repositorio es público: no guardes aquí claves, contraseñas ni datos personales.
 
 Hay dos tipos de ejecución, y el mensaje de la tarea dice cuál toca:
-- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid).
-- **SHORT**: un Short vertical de 35–55 segundos sacado del último vídeo largo publicado, que se publica el día siguiente a las 13:00.
+- **LARGO**: un vídeo de 3,5–5 minutos que se publica el día siguiente a las 07:00 (Europe/Madrid) con **Metricool** (4 por semana; el plan gratis de Metricool permite 20 publicaciones al mes: no lo superes).
+- **SHORT**: un Short vertical de 35–55 segundos que se publica el día siguiente a las 13:00 con **Buffer** (uno cada día).
 
 ## 0. Preparar
 ```bash
@@ -16,7 +16,7 @@ La voz descarga sus modelos de huggingface.co / hf.co (permitidos en la cuenta).
 
 ## 1. Elegir tema
 - LARGO: el primer tema de `temas.md` → "Pendientes" cuyo título no esté ya en `publicados.json`.
-- SHORT: el vídeo LARGO más reciente de `publicados.json` sin `"short": true`. Reutiliza su guion y sus fuentes: no hace falta investigar de nuevo.
+- SHORT: el vídeo LARGO de `publicados.json` más antiguo con `"shorts"` < 2 (cada vídeo largo da para 2 Shorts con ángulos distintos: el primero con el dato más llamativo, el segundo con otra parte del vídeo). Reutiliza su guion (`guiones/`) y sus fuentes. Si no hay ninguno disponible, haz un Short independiente sobre el siguiente tema pendiente de `temas.md` con una investigación breve (3–5 búsquedas), sin moverlo a "Hechos".
 
 ## 2. Investigar (solo LARGO)
 - 6–12 búsquedas web. Solo datos que aparezcan en fuentes fiables. Anota las fuentes (medio y año).
@@ -86,8 +86,13 @@ Herramienta `createScheduledPost`, `blogId` = `8777377`.
 - La URL pública del mp4 debe responder 200 antes de programar (`curl -sI`); si no, espera 1 minuto tras el push y vuelve a probar.
 - Guarda el `plannerUrl` de la respuesta.
 
+## 8b. Programar un SHORT en Buffer (no en Metricool)
+- Organización `6b1c3fdd38776703a7608622`, canal de YouTube `6b1c40455ead0a865d9a0b80`.
+- `upload_asset` con `url` = URL pública del mp4 en `espera/` y `name` = nombre del archivo. Si el estado es "processing", espera con `list_assets` hasta "ready".
+- `create_post`: `schedulingType` "automatic", `mode` "customScheduled", `dueAt` = día siguiente 13:00 con su desfase (+01:00 en invierno, +02:00 en verano; compruébalo con `get_account`), `text` = descripción corta + fuentes + "Contenido informativo y de entretenimiento." + hashtags (#shorts y 2–3 más), `assets` = [{"video": {"id": ..., "metadata": {"title": título}}}], `metadata.youtube` = {"type": "short", "title": título (máx. 100 caracteres, termina en #shorts), "categoryId": "24", "privacy": "public", "madeForKids": false, "isAiGenerated": true}.
+
 ## 9. Registrar y avisar
-- Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "publicacion", "plannerUrl", "short": false}` (en un SHORT marca `"short": true` en el vídeo largo del que sale).
+- Añade a `publicados.json`: `{"fecha", "tipo", "titulo", "tema", "archivo", "guion", "publicacion", "enlace", "shorts": 0}` (en un SHORT, suma 1 a `"shorts"` del vídeo largo del que sale; los vídeos largos nuevos empiezan con `"shorts": 0`).
 - Mueve el tema a "Hechos" en `temas.md`. Commit y push.
 - Avisa a Samuel con SendUserMessage: título, día y hora de publicación, enlace de Metricool y que puede cancelarlo allí antes de esa hora si ve algo mal. Envía el mp4 con SendUserFile.
 - Si algo falla y no se puede programar, avísale igualmente con el motivo y deja el vídeo en `espera/`.
