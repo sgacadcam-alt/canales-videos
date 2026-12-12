@@ -1,0 +1,91 @@
+{
+ "formato": "short",
+ "titulo": "Les pagan por dormir en la cola del Congreso #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En Washington hay gente que cobra por hacer cola… en el Congreso.",
+   "v": {
+    "t": "queue",
+    "text": "COLA EN EL CONGRESO",
+    "night": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Cuando hay una audiencia importante, las plazas para el público son pocas.",
+   "v": {
+    "t": "big",
+    "text": "POCAS PLAZAS",
+    "small": "en las audiencias importantes"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Así que los lobistas le pagan a alguien para que espere toda la noche.",
+   "v": {
+    "t": "big",
+    "text": "TODA LA NOCHE",
+    "small": "esperando por otro"
+   },
+   "tts": "Así que los lobistas le pagan a alguien para que espere toda la noche."
+  },
+  {
+   "s": "a",
+   "sub": "Y luego ellos llegan por la mañana, con traje, a ocupar el asiento.",
+   "tts": "Y luego ellos llegan por la mañana, con traje, a ocupar el asiento.",
+   "v": {
+    "t": "big",
+    "text": "CAMBIO DE SITIO",
+    "small": "a primera hora, con traje"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una de estas empresas cobra 60 dólares la hora, con un mínimo de tres horas.",
+   "tts": "Una de estas empresas cobra sesenta dólares la hora, con un mínimo de tres horas.",
+   "v": {
+    "t": "num",
+    "val": 60,
+    "fmt": "{:.0f} $/h",
+    "small": "mínimo, tres horas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y una senadora llegó a presentar una ley para prohibirlo.",
+   "v": {
+    "t": "big",
+    "text": "¿PROHIBIRLO?",
+    "small": "una senadora propuso una ley"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te parece un trabajo listo o una trampa? Te leo en los comentarios.",
+   "v": {
+    "t": "big",
+    "text": "¿LISTO O TRAMPA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete: cada día, un negocio que no sabías que existía.",
+   "v": {
+    "t": "end",
+    "small": "un negocio que no sabías que existía, cada día"
+   }
+  }
+ ]
+}
