@@ -43,5 +43,16 @@
   "publicacion": "2026-12-11T20:07 público",
   "herramienta": "metricool",
   "enlace": "metricool -3548056146467077379"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "short",
+  "titulo": "La máquina de 6.000 € que dicen que se paga sola #shorts",
+  "tema": "El negocio de las máquinas expendedoras en España: números reales (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-13-short-vending.mp4",
+  "guion": "guiones/2026-12-13-short-vending.json",
+  "publicacion": "2026-12-13T13:00 Buffer (YouTube + Reel Instagram + TikTok)",
+  "herramienta": "buffer",
+  "enlace": "buffer posts YT 6b1d244ee4127730e156043b, IG 6b1d244eeb81417f370245b0, TikTok 6b1d244f6424bceeb20f4389"
  }
 ]
