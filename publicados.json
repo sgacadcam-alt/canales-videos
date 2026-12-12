@@ -87,5 +87,17 @@
   "publicacion": "2026-12-12T20:00 YouTube",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1d25faeb81417f37029ff4"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "largo",
+  "titulo": "Una máquina expendedora cuesta 6.000 €: ¿cuánto deja?",
+  "tema": "El negocio de las máquinas expendedoras en España: números reales",
+  "archivo": "espera/2026-12-12-maquinas-expendedoras.mp4",
+  "guion": "guiones/2026-12-12-maquinas-expendedoras.json",
+  "publicacion": "2026-12-13T07:00 público (Buffer)",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b1d2b69e4127730e158153c",
+  "shorts": 0
  }
 ]
