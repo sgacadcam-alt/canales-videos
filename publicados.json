@@ -54,5 +54,38 @@
   "publicacion": "2026-12-13T13:00 Buffer (YouTube + Reel Instagram + TikTok)",
   "herramienta": "buffer",
   "enlace": "buffer posts YT 6b1d244ee4127730e156043b, IG 6b1d244eeb81417f370245b0, TikTok 6b1d244f6424bceeb20f4389"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "short",
+  "titulo": "En Japón pagan por saltarse la cola (voz corregida)",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-12-short-japon-v2.mp4",
+  "guion": "guiones/2026-12-11-short-japon.json",
+  "publicacion": "2026-12-12T11:31 Reel Instagram",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b1d2238eb81417f3701c4c2"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "short",
+  "titulo": "Vendió su sitio en la cola por 100 dólares (voz corregida)",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-12-short-origen-v2.mp4",
+  "guion": "guiones/2026-12-11-short-origen.json",
+  "publicacion": "2026-12-12T20:00 TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b1d23646424bceeb20f1721"
+ },
+ {
+  "fecha": "2026-12-12",
+  "tipo": "short",
+  "titulo": "Les pagan por dormir en la cola del Congreso #shorts",
+  "tema": "Gente que cobra por hacer cola (piloto)",
+  "archivo": "espera/2026-12-12-short-congreso.mp4",
+  "guion": "guiones/2026-12-12-short-congreso.json",
+  "publicacion": "2026-12-12T20:00 YouTube",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b1d25faeb81417f37029ff4"
  }
 ]
