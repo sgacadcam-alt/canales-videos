@@ -1,0 +1,822 @@
+{
+ "formato": "largo",
+ "titulo": "Una máquina expendedora cuesta 6.000 €: ¿cuánto deja?",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "negocio": {
+   "label": "01 · EL NEGOCIO",
+   "fondo": "negro",
+   "capitulo": "Un negocio de 2.775 millones"
+  },
+  "maquina": {
+   "label": "02 · LA MÁQUINA",
+   "fondo": "amarillo",
+   "capitulo": "Cuánto cuesta una máquina"
+  },
+  "ventas": {
+   "label": "03 · LAS VENTAS",
+   "fondo": "negro",
+   "capitulo": "Cuánto tiene que vender"
+  },
+  "reparto": {
+   "label": "04 · EL REPARTO",
+   "fondo": "amarillo",
+   "capitulo": "Quién se lleva cada euro"
+  },
+  "nadie": {
+   "label": "05 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Lo que nadie cuenta"
+  },
+  "papeleo": {
+   "label": "06 · EL PAPELEO",
+   "fondo": "amarillo",
+   "capitulo": "El papeleo y el tabaco"
+  },
+  "japon": {
+   "label": "07 · JAPÓN",
+   "fondo": "negro",
+   "capitulo": "Japón, el país de las máquinas"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "En España hay unas 380.000 máquinas expendedoras funcionando ahora mismo.",
+   "v": {
+    "t": "big",
+    "text": "380.000 MÁQUINAS",
+    "small": "expendedoras en España · según la patronal ANEDA"
+   },
+   "tts": "En España hay unas trescientas ochenta mil máquinas expendedoras funcionando ahora mismo."
+  },
+  {
+   "s": "gancho",
+   "sub": "Venden día y noche, sin dependiente… pero ¿cuánto dinero dejan de verdad?",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO DEJAN DE VERDAD?",
+    "small": "24 horas · sin dependiente"
+   },
+   "tts": "Venden día y noche, sin dependiente... pero, ¿cuánto dinero dejan de verdad?"
+  },
+  {
+   "s": "gancho",
+   "sub": "Una cuesta unos 6.000 euros, y de lo que mete la gente, solo una parte es para el dueño.",
+   "v": {
+    "t": "big",
+    "text": "6.000 €",
+    "small": "lo que cuesta una máquina nueva"
+   },
+   "tts": "Una cuesta unos seis mil euros. Y de lo que mete la gente, solo una parte es para el dueño."
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy te cuento cuánto cuesta, cuánto vende y quién se lleva cada euro.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Cuánto cuesta",
+     "Cuánto vende",
+     "Quién se lleva qué"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es: ¿Y eso da dinero?"
+  },
+  {
+   "s": "negocio",
+   "sub": "Primero, veamos el tamaño real de este negocio.",
+   "v": {
+    "t": "big",
+    "text": "EL TAMAÑO DEL NEGOCIO"
+   }
+  },
+  {
+   "s": "negocio",
+   "sub": "En 2024, el vending facturó 2.775 millones de euros en España y Portugal, según DBK.",
+   "v": {
+    "t": "big",
+    "text": "2.775 MILLONES €",
+    "small": "facturación del vending en 2024 · España y Portugal (DBK)"
+   },
+   "tts": "En dos mil veinticuatro, el vending facturó dos mil setecientos setenta y cinco millones de euros en España y Portugal, según DBK."
+  },
+  {
+   "s": "negocio",
+   "sub": "Y creció un 6,1 % en un solo año.",
+   "v": {
+    "t": "num",
+    "val": 6.1,
+    "fmt": "+{:.1f} %",
+    "comma": true,
+    "small": "en un año"
+   },
+   "tts": "Y creció un seis coma uno por ciento en un solo año."
+  },
+  {
+   "s": "negocio",
+   "sub": "Las máquinas de comida y bebida facturan 1.375 millones…",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE FACTURA EL VENDING",
+    "a": [
+     "COMIDA Y BEBIDA",
+     "1.375 M€",
+     "más de 390.000 máquinas"
+    ],
+    "b": [
+     "TABACO",
+     "1.400 M€",
+     "unas 115.000 máquinas"
+    ],
+    "show": 1
+   },
+   "tts": "Las máquinas de comida y bebida facturan mil trescientos setenta y cinco millones..."
+  },
+  {
+   "s": "negocio",
+   "sub": "…y las de tabaco, 1.400 millones, con muchas menos máquinas.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE FACTURA EL VENDING",
+    "a": [
+     "COMIDA Y BEBIDA",
+     "1.375 M€",
+     "más de 390.000 máquinas"
+    ],
+    "b": [
+     "TABACO",
+     "1.400 M€",
+     "unas 115.000 máquinas"
+    ],
+    "show": 2
+   },
+   "tts": "y las de tabaco, mil cuatrocientos millones, con muchas menos máquinas."
+  },
+  {
+   "s": "negocio",
+   "sub": "Cuidado: en el tabaco, gran parte de lo que pagas son impuestos.",
+   "v": {
+    "t": "big",
+    "text": "OJO CON EL TABACO",
+    "small": "buena parte del precio son impuestos"
+   }
+  },
+  {
+   "s": "negocio",
+   "sub": "Y es un mercado muy repartido: las cinco mayores empresas apenas suman el 12 %.",
+   "v": {
+    "t": "num",
+    "val": 12,
+    "fmt": "{:.0f} %",
+    "small": "de cuota entre las 5 mayores empresas"
+   },
+   "tts": "Y es un mercado muy repartido: las cinco mayores empresas apenas suman el doce por ciento."
+  },
+  {
+   "s": "negocio",
+   "sub": "El resto son pequeños operadores locales, muchas veces familiares.",
+   "v": {
+    "t": "big",
+    "text": "NEGOCIOS PEQUEÑOS",
+    "small": "locales y, muchas veces, familiares"
+   }
+  },
+  {
+   "s": "maquina",
+   "sub": "¿Y cuánto cuesta montar una? Una nueva de snacks o refrescos, de 3.000 a 6.000 euros.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE CUESTA EMPEZAR",
+    "rows": [
+     [
+      "Nueva (snacks)",
+      "3.000–6.000 €"
+     ],
+     [
+      "Nueva (café)",
+      "6.000–10.000 €"
+     ],
+     [
+      "De segunda mano",
+      "500–3.000 €"
+     ],
+     [
+      "Pago con tarjeta",
+      "150–500 €"
+     ],
+     [
+      "Primer stock",
+      "200–500 €"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "¿Y cuánto cuesta montar una? Una nueva de snacks o refrescos, de tres mil a seis mil euros."
+  },
+  {
+   "s": "maquina",
+   "sub": "Si es de café, de 6.000 a 10.000 o más.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE CUESTA EMPEZAR",
+    "rows": [
+     [
+      "Nueva (snacks)",
+      "3.000–6.000 €"
+     ],
+     [
+      "Nueva (café)",
+      "6.000–10.000 €"
+     ],
+     [
+      "De segunda mano",
+      "500–3.000 €"
+     ],
+     [
+      "Pago con tarjeta",
+      "150–500 €"
+     ],
+     [
+      "Primer stock",
+      "200–500 €"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "Si es de café, de seis mil a diez mil, o más."
+  },
+  {
+   "s": "maquina",
+   "sub": "De segunda mano, en buen estado, se encuentran entre 500 y 3.000.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE CUESTA EMPEZAR",
+    "rows": [
+     [
+      "Nueva (snacks)",
+      "3.000–6.000 €"
+     ],
+     [
+      "Nueva (café)",
+      "6.000–10.000 €"
+     ],
+     [
+      "De segunda mano",
+      "500–3.000 €"
+     ],
+     [
+      "Pago con tarjeta",
+      "150–500 €"
+     ],
+     [
+      "Primer stock",
+      "200–500 €"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "De segunda mano, en buen estado, se encuentran entre quinientos y tres mil."
+  },
+  {
+   "s": "maquina",
+   "sub": "Y súmale el lector de tarjetas y el primer stock de producto.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE CUESTA EMPEZAR",
+    "rows": [
+     [
+      "Nueva (snacks)",
+      "3.000–6.000 €"
+     ],
+     [
+      "Nueva (café)",
+      "6.000–10.000 €"
+     ],
+     [
+      "De segunda mano",
+      "500–3.000 €"
+     ],
+     [
+      "Pago con tarjeta",
+      "150–500 €"
+     ],
+     [
+      "Primer stock",
+      "200–500 €"
+     ]
+    ],
+    "n": 5
+   }
+  },
+  {
+   "s": "maquina",
+   "sub": "Un empresario del sector habla de 6.000 a 7.000 euros por máquina, sin impuestos.",
+   "v": {
+    "t": "big",
+    "text": "6.000–7.000 €",
+    "small": "por máquina, sin impuestos · según un empresario del sector"
+   },
+   "tts": "Un empresario del sector habla de seis mil a siete mil euros por máquina, sin impuestos."
+  },
+  {
+   "s": "maquina",
+   "sub": "Eso sí, dice que una máquina dura unos 12 años.",
+   "v": {
+    "t": "num",
+    "val": 12,
+    "fmt": "{:.0f} años",
+    "small": "de vida útil"
+   },
+   "tts": "Eso sí, dice que una máquina dura unos doce años."
+  },
+  {
+   "s": "ventas",
+   "sub": "Ahora, lo importante: ¿cuánto tiene que vender para dar dinero?",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO TIENE QUE VENDER?"
+   }
+  },
+  {
+   "s": "ventas",
+   "sub": "Según ese empresario, con 10 o 15 productos al día, la máquina se paga sola.",
+   "v": {
+    "t": "big",
+    "text": "10–15 PRODUCTOS AL DÍA",
+    "small": "para que la máquina «se pague sola»"
+   },
+   "tts": "Según ese empresario, con diez o quince productos al día, la máquina se paga sola."
+  },
+  {
+   "s": "ventas",
+   "sub": "Haz la cuenta: 30 ventas al día a 1,50 euros son unos 1.350 euros al mes.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE ENTRA EN LA MÁQUINA (A 1,50 €)",
+    "a": [
+     "30 VENTAS AL DÍA",
+     "≈1.350 €",
+     "al mes"
+    ],
+    "b": [
+     "80 VENTAS AL DÍA",
+     "≈3.600 €",
+     "al mes"
+    ],
+    "show": 1
+   },
+   "tts": "Haz la cuenta: treinta ventas al día, a uno cincuenta, son unos mil trescientos cincuenta euros al mes."
+  },
+  {
+   "s": "ventas",
+   "sub": "Y si vende 80 al día, unos 3.600.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE ENTRA EN LA MÁQUINA (A 1,50 €)",
+    "a": [
+     "30 VENTAS AL DÍA",
+     "≈1.350 €",
+     "al mes"
+    ],
+    "b": [
+     "80 VENTAS AL DÍA",
+     "≈3.600 €",
+     "al mes"
+    ],
+    "show": 2
+   },
+   "tts": "Y si vende ochenta al día, unos tres mil seiscientos."
+  },
+  {
+   "s": "ventas",
+   "sub": "Pero cuidado: eso es lo que entra en la máquina, no lo que te queda.",
+   "v": {
+    "t": "big",
+    "text": "FACTURAR ≠ GANAR"
+   }
+  },
+  {
+   "s": "ventas",
+   "sub": "Por eso el sitio lo es todo: necesitas gente pasando delante a todas horas.",
+   "v": {
+    "t": "queue",
+    "text": "SIN GENTE, NO HAY NEGOCIO"
+   }
+  },
+  {
+   "s": "reparto",
+   "sub": "¿Y a dónde va ese dinero? Un director comercial del sector lo explicaba así.",
+   "v": {
+    "t": "big",
+    "text": "¿A DÓNDE VA EL DINERO?"
+   }
+  },
+  {
+   "s": "reparto",
+   "sub": "De cada 1.500 euros que factura, unos 500 se van en pagar el producto.",
+   "v": {
+    "t": "list",
+    "title": "DE CADA 1.500 € QUE FACTURA…",
+    "items": [
+     "500 € · el producto",
+     "500 € · el local",
+     "500 € · el operador"
+    ],
+    "n": 1
+   },
+   "tts": "De cada mil quinientos euros que factura, unos quinientos se van en pagar el producto."
+  },
+  {
+   "s": "reparto",
+   "sub": "Otros 500 son para el local donde está la máquina: su comisión ronda el 30 %.",
+   "v": {
+    "t": "list",
+    "title": "DE CADA 1.500 € QUE FACTURA…",
+    "items": [
+     "500 € · el producto",
+     "500 € · el local",
+     "500 € · el operador"
+    ],
+    "n": 2
+   },
+   "tts": "Otros quinientos son para el local donde está la máquina: su comisión ronda el treinta por ciento."
+  },
+  {
+   "s": "reparto",
+   "sub": "Y los últimos 500, para quien la pone, la llena y la arregla.",
+   "v": {
+    "t": "list",
+    "title": "DE CADA 1.500 € QUE FACTURA…",
+    "items": [
+     "500 € · el producto",
+     "500 € · el local",
+     "500 € · el operador"
+    ],
+    "n": 3
+   },
+   "tts": "Y los últimos quinientos, para quien la pone, la llena y la arregla."
+  },
+  {
+   "s": "reparto",
+   "sub": "Y de esa parte todavía salen la gasolina, las averías, el seguro y tu tiempo.",
+   "v": {
+    "t": "list",
+    "title": "Y DE AHÍ SALEN…",
+    "items": [
+     "Gasolina",
+     "Averías",
+     "Seguro",
+     "Tu tiempo"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "reparto",
+   "sub": "Otro empresario calculaba unos 500 o 600 euros netos al mes por máquina…",
+   "v": {
+    "t": "big",
+    "text": "500–600 € NETOS",
+    "small": "al mes por máquina · según un empresario (Infobae, 2025)"
+   },
+   "tts": "Otro empresario calculaba unos quinientos o seiscientos euros netos al mes por máquina..."
+  },
+  {
+   "s": "reparto",
+   "sub": "…pero eso depende del sitio, del precio y de lo que vendas.",
+   "v": {
+    "t": "list",
+    "title": "DEPENDE DE…",
+    "items": [
+     "El sitio",
+     "El precio",
+     "Lo que vendas"
+    ],
+    "n": 3,
+    "stagger": true
+   },
+   "tts": "pero eso depende del sitio, del precio, y de lo que vendas."
+  },
+  {
+   "s": "nadie",
+   "sub": "Y ahora, lo que no sale en los vídeos que prometen hacerte rico.",
+   "v": {
+    "t": "big",
+    "text": "LO QUE NADIE TE CUENTA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Una sola máquina no es un negocio: él hablaba de 10 a 15 máquinas para empezar a ganar.",
+   "v": {
+    "t": "big",
+    "text": "10–15 MÁQUINAS",
+    "small": "para que empiece a salir a cuenta"
+   },
+   "tts": "Una sola máquina no es un negocio: él hablaba de diez a quince máquinas para empezar a ganar."
+  },
+  {
+   "s": "nadie",
+   "sub": "Eso supone invertir entre 60.000 y 90.000 euros.",
+   "v": {
+    "t": "big",
+    "text": "60.000–90.000 €",
+    "small": "de inversión inicial"
+   },
+   "tts": "Eso supone invertir entre sesenta mil y noventa mil euros."
+  },
+  {
+   "s": "nadie",
+   "sub": "Y calculaba un año y medio para recuperarla.",
+   "v": {
+    "t": "big",
+    "text": "≈18 MESES",
+    "small": "para recuperar la inversión"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Los buenos sitios no te esperan: hay que llamar a muchas puertas.",
+   "v": {
+    "t": "big",
+    "text": "LLAMAR A MUCHAS PUERTAS"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Su sitio favorito son los hoteles, con la máquina junto al ascensor.",
+   "v": {
+    "t": "big",
+    "text": "HOTELES",
+    "small": "junto al ascensor o la escalera"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "La máquina vende las 24 horas… pero reponer y arreglar averías también es cosa tuya.",
+   "v": {
+    "t": "queue",
+    "text": "ABIERTA 24 HORAS",
+    "night": true
+   },
+   "tts": "La máquina vende las veinticuatro horas... pero reponer y arreglar averías también es cosa tuya."
+  },
+  {
+   "s": "nadie",
+   "sub": "Y el error más común, según él: creer que basta con poner la máquina y esperar.",
+   "v": {
+    "t": "big",
+    "text": "«PONES LA MÁQUINA Y YA»",
+    "small": "el error más común"
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "Y luego está el papeleo, que también cuenta.",
+   "v": {
+    "t": "big",
+    "text": "EL PAPELEO"
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "Tienes que darte de alta en Hacienda y, si vas por tu cuenta, como autónomo.",
+   "v": {
+    "t": "list",
+    "title": "PARA EMPEZAR NECESITAS…",
+    "items": [
+     "Alta en Hacienda",
+     "Alta de autónomo",
+     "Higiene alimentaria",
+     "Permiso del sitio"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "Y cumplir las normas de higiene y tener permiso del sitio donde la pones.",
+   "v": {
+    "t": "list",
+    "title": "PARA EMPEZAR NECESITAS…",
+    "items": [
+     "Alta en Hacienda",
+     "Alta de autónomo",
+     "Higiene alimentaria",
+     "Permiso del sitio"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "La máquina debe decir quién la explota y dar un teléfono de contacto.",
+   "v": {
+    "t": "big",
+    "text": "¿DE QUIÉN ES?",
+    "small": "debe indicar el operador y un teléfono"
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "Y si se queda tu dinero sin darte el producto, tiene que devolvértelo.",
+   "v": {
+    "t": "big",
+    "text": "TE DEVUELVE EL DINERO",
+    "small": "si no te da el producto"
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "¿Y el tabaco? Hace falta autorización del Comisionado para el Mercado de Tabacos.",
+   "v": {
+    "t": "big",
+    "text": "TABACO: CON AUTORIZACIÓN",
+    "small": "del Comisionado para el Mercado de Tabacos"
+   }
+  },
+  {
+   "s": "papeleo",
+   "sub": "Y la máquina tiene que estar en un local autorizado, vigilada y con control para menores.",
+   "v": {
+    "t": "big",
+    "text": "VIGILADA Y SIN MENORES"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "¿Te parecen muchas máquinas? Mira Japón.",
+   "v": {
+    "t": "big",
+    "text": "JAPÓN",
+    "small": "el país de las máquinas"
+   }
+  },
+  {
+   "s": "japon",
+   "sub": "En el año 2000 llegó a tener 5,6 millones: una por cada 23 habitantes.",
+   "v": {
+    "t": "num",
+    "val": 5.6,
+    "fmt": "{:.1f} M",
+    "comma": true,
+    "small": "máquinas en el año 2000 · una por cada 23 habitantes"
+   },
+   "tts": "En el año dos mil llegó a tener cinco coma seis millones: una por cada veintitrés habitantes."
+  },
+  {
+   "s": "japon",
+   "sub": "A finales de 2022 quedaban unos 3,9 millones.",
+   "v": {
+    "t": "num",
+    "val": 3.9,
+    "fmt": "{:.1f} M",
+    "comma": true,
+    "small": "máquinas a finales de 2022"
+   },
+   "tts": "A finales de dos mil veintidós quedaban unos tres coma nueve millones."
+  },
+  {
+   "s": "japon",
+   "sub": "Allí venden de todo: ramen congelado, sushi, carne wagyu… y hasta carne de ballena.",
+   "v": {
+    "t": "list",
+    "title": "EN JAPÓN VENDEN…",
+    "items": [
+     "Ramen congelado",
+     "Sushi",
+     "Carne wagyu",
+     "Carne de ballena"
+    ],
+    "n": 4,
+    "stagger": true
+   },
+   "tts": "Allí venden de todo: ramen congelado, sushi, carne wagiu... y hasta carne de ballena."
+  },
+  {
+   "s": "japon",
+   "sub": "Y aun así, el negocio encoge: hay menos población y más compras por internet.",
+   "v": {
+    "t": "big",
+    "text": "AUN ASÍ, ENCOGE",
+    "small": "menos población · más compras por internet"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces… ¿las máquinas expendedoras dan dinero?",
+   "v": {
+    "t": "big",
+    "text": "¿DAN DINERO?"
+   },
+   "tts": "Entonces... ¿las máquinas expendedoras dan dinero?"
+  },
+  {
+   "s": "cierre",
+   "sub": "Sí, pero no como en los vídeos: hacen falta muchas máquinas, buenos sitios y muchas horas.",
+   "v": {
+    "t": "list",
+    "title": "SOLO SI TIENES…",
+    "items": [
+     "Muchas máquinas",
+     "Buenos sitios",
+     "Muchas horas"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Una sola, en un mal sitio, es sobre todo un trasto caro.",
+   "v": {
+    "t": "big",
+    "text": "UNA SOLA, EN UN MAL SITIO…",
+    "small": "es sobre todo un trasto caro"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Y recuerda: esto es información, no un consejo de inversión.",
+   "v": {
+    "t": "big",
+    "text": "INFORMACIÓN, NO CONSEJO"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Y tú, ¿dónde pondrías una máquina para que no parara de vender?",
+   "v": {
+    "t": "big",
+    "text": "¿DÓNDE LA PONDRÍAS TÚ?",
+    "small": "para que no parara de vender"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Te leo abajo, en los comentarios.",
+   "v": {
+    "t": "big",
+    "text": "TE LEO EN LOS COMENTARIOS"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Y si te ha gustado, suscríbete: cada semana, un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "CUESTA 6.000 €",
+  "titulo": "¿CUÁNTO DEJA?",
+  "pegatina": "1/3",
+  "pegatina_sub": "PARA TI"
+ },
+ "descripcion": "¿Cuánto gana de verdad una máquina expendedora en España? Negocio del vending con números reales: cuánto cuesta una máquina, cuánto tiene que vender y quién se lleva cada euro.\n\n¿Dónde pondrías tú una máquina para que no parara de vender? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?\n\n#trabajosraros #ganardinero #vending #maquinasexpendedoras #negocios",
+ "fuentes": [
+  "Observatorio Sectorial DBK de Informa, vía Forbes España (2025): facturación del vending en 2024, máquinas y cuotas",
+  "ANEDA, vía Interempresas (2023): 380.000 máquinas en España y facturación de 2022",
+  "myPOS (2026): precios de máquinas, gastos y requisitos legales en España",
+  "El Español (2026): coste, vida útil, reparto de lo facturado y comisión del local, según empresarios del sector",
+  "Infobae (2025): inversión, amortización y beneficio neto por máquina, según un empresario del sector",
+  "Comunidad de Madrid, Consumo: derechos en la venta automática",
+  "Ministerio de Hacienda (2025): circular sobre máquinas expendedoras de tabaco y Ley 28/2005",
+  "Reason Why (2023), con datos de la asociación japonesa de fabricantes: máquinas en Japón"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "máquinas expendedoras",
+  "vending",
+  "negocio vending",
+  "cuánto se gana",
+  "negocios rentables",
+  "emprender",
+  "curiosidades",
+  "economía"
+ ]
+}
