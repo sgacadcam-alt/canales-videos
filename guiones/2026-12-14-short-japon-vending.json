@@ -1,0 +1,16 @@
+{"formato": "short", "titulo": "Japón tuvo una máquina expendedora por cada 23 personas #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En Japón llegó a haber una máquina expendedora por cada 23 personas.", "tts": "En Japón llegó a haber una máquina expendedora por cada veintitrés personas.", "v": {"t": "big", "text": "1 MÁQUINA CADA 23 PERSONAS", "small": "Japón, año 2000"}},
+  {"s": "a", "sub": "En el año 2000 tenían 5,6 millones, repartidas por todo el país.", "tts": "En el año dos mil tenían cinco coma seis millones... repartidas por todo el país.", "v": {"t": "num", "val": 5.6, "fmt": "{:.1f} M", "comma": true, "small": "máquinas expendedoras en Japón en el año 2000"}},
+  {"s": "a", "sub": "Y no venden solo refrescos: ramen congelado, sushi, carne wagyu… y hasta carne de ballena.", "tts": "Y no venden solo refrescos: ramen congelado, sushi, carne wagiu... y hasta carne de ballena.", "v": {"t": "list", "title": "EN JAPÓN VENDEN…", "items": ["Ramen congelado", "Sushi", "Carne wagyu", "Carne de ballena"], "n": 4, "stagger": true}},
+  {"s": "b", "sub": "Para que te hagas una idea, en toda España hay unas 380.000.", "tts": "Para que te hagas una idea, en toda España hay unas trescientas ochenta mil.", "v": {"t": "compare", "title": "¿CUÁNTAS HAY?", "a": ["JAPÓN (2000)", "5,6 M", "una cada 23 personas"], "b": ["ESPAÑA", "380.000", "según ANEDA"], "show": 2}},
+  {"s": "b", "sub": "Pero allí el negocio encoge: a finales de 2022 quedaban unos 3,9 millones.", "tts": "Pero allí el negocio encoge: a finales de dos mil veintidós quedaban unos tres coma nueve millones.", "v": {"t": "num", "val": 3.9, "fmt": "{:.1f} M", "comma": true, "small": "máquinas a finales de 2022"}},
+  {"s": "b", "sub": "Cada vez hay menos población y se compra más por internet.", "v": {"t": "big", "text": "EL NEGOCIO ENCOGE", "small": "menos población · más compras por internet"}},
+  {"s": "c", "sub": "Y tú, ¿qué comprarías en una máquina si pudiera vender cualquier cosa?", "v": {"t": "big", "text": "¿QUÉ COMPRARÍAS TÚ?"}},
+  {"s": "c", "sub": "Suscríbete, y vuelve a mirar la cifra, porque…", "tts": "Suscríbete... y vuelve a mirar la cifra, porque...", "v": {"t": "end", "small": "un negocio raro con sus números reales"}}
+ ],
+ "descripcion": "Japón llegó a tener una máquina expendedora por cada 23 personas: máquinas de vending que venden ramen, sushi y hasta carne de ballena. Curiosidades, trabajos raros y negocios con sus números reales.\n¿Qué comprarías tú en una máquina si pudiera vender cualquier cosa? Te leo en comentarios.",
+ "fuentes": ["Reason Why (2023), con datos de la asociación japonesa de fabricantes (JVMA): 5,6 millones de máquinas en 2000, una por cada 23 habitantes; unos 3,9 millones a finales de 2022; productos y motivos del descenso", "ANEDA, vía Interempresas (2023): unas 380.000 máquinas en España"],
+ "etiquetas": ["máquinas expendedoras", "vending", "Japón", "curiosidades de Japón", "trabajos raros", "ganar dinero", "negocios raros", "curiosidades"],
+ "origen": "guiones/2026-12-12-maquinas-expendedoras.json"}
