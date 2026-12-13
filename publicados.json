@@ -98,6 +98,19 @@
   "publicacion": "2026-12-13T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1d2b69e4127730e158153c",
+  "shorts": 1,
+  "youtube": "https://www.youtube.com/watch?v=hTF6_uLwn24"
+ },
+ {
+  "fecha": "2026-12-13",
+  "tipo": "short",
+  "titulo": "Japón tuvo una máquina expendedora por cada 23 personas #shorts",
+  "tema": "El negocio de las máquinas expendedoras en España: números reales",
+  "archivo": "espera/2026-12-14-short-japon-vending.mp4",
+  "guion": "guiones/2026-12-14-short-japon-vending.json",
+  "publicacion": "2026-12-14T13:00 Buffer (YouTube + Reel Instagram + TikTok)",
+  "herramienta": "buffer",
+  "enlace": "buffer posts YT 6b1e747f4e5641fbccb671b0, IG 6b1e748574fb13340946b50b, TikTok 6b1e7486bee0e9daaed3dd2e",
   "shorts": 0
  }
 ]
