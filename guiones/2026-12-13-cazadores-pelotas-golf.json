@@ -1,0 +1,722 @@
+{
+ "formato": "largo",
+ "titulo": "Ganan hasta 100.000 $ al año buscando pelotas de golf",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "mina": {
+   "label": "01 · LA MINA DEL LAGO",
+   "fondo": "negro",
+   "capitulo": "Una mina de pelotas perdidas"
+  },
+  "trabajo": {
+   "label": "02 · EL TRABAJO",
+   "fondo": "amarillo",
+   "capitulo": "Cómo es el trabajo"
+  },
+  "cuentas": {
+   "label": "03 · LAS CUENTAS",
+   "fondo": "negro",
+   "capitulo": "Cuánto se gana de verdad"
+  },
+  "negocio": {
+   "label": "04 · EL NEGOCIO",
+   "fondo": "amarillo",
+   "capitulo": "Adónde van las pelotas"
+  },
+  "nadie": {
+   "label": "05 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Caimanes, sedal y furtivos"
+  },
+  "mar": {
+   "label": "06 · EL MAR",
+   "fondo": "amarillo",
+   "capitulo": "Las pelotas que nadie recoge"
+  },
+  "europa": {
+   "label": "07 · ¿Y EN EUROPA?",
+   "fondo": "negro",
+   "capitulo": "¿Y en Europa?"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "¿Sabías que hay buzos que ganan hasta 100.000 dólares al año sacando pelotas de golf del agua?",
+   "v": {
+    "t": "big",
+    "text": "HASTA 100.000 $ AL AÑO",
+    "small": "sacando pelotas de golf del agua"
+   },
+   "tts": "¿Sabías que hay buzos que ganan hasta cien mil dólares al año sacando pelotas de golf del agua?"
+  },
+  {
+   "s": "gancho",
+   "sub": "Bucean a ciegas, en lagos llenos de barro… y a veces, con caimanes.",
+   "v": {
+    "t": "big",
+    "text": "A CIEGAS Y CON CAIMANES"
+   },
+   "tts": "Bucean a ciegas, en lagos llenos de barro... y a veces, con caimanes."
+  },
+  {
+   "s": "gancho",
+   "sub": "Y les pagan unos diez centavos por cada pelota que sacan.",
+   "v": {
+    "t": "num",
+    "val": 0.1,
+    "fmt": "{:.2f} $",
+    "comma": true,
+    "small": "por cada pelota"
+   },
+   "tts": "Y les pagan unos diez centavos de dólar por cada pelota que sacan."
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy te cuento cómo funciona, cuánto se gana de verdad y qué pegas tiene.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Cómo funciona",
+     "Cuánto se gana de verdad",
+     "Qué pegas tiene"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es: ¿Y eso da dinero?"
+  },
+  {
+   "s": "mina",
+   "sub": "Todo empieza con un mal golpe… y una pelota que acaba en el agua.",
+   "v": {
+    "t": "big",
+    "text": "¡PLOF!",
+    "small": "otra pelota al lago"
+   },
+   "tts": "Todo empieza con un mal golpe... y una pelota que acaba en el agua."
+  },
+  {
+   "s": "mina",
+   "sub": "Un golfista pierde, de media, entre cuatro y cinco pelotas por partido.",
+   "v": {
+    "t": "big",
+    "text": "4 O 5 PELOTAS",
+    "small": "perdidas por partido, de media"
+   }
+  },
+  {
+   "s": "mina",
+   "sub": "Solo en Estados Unidos se pierden unos 300 millones de pelotas al año, según una estimación.",
+   "v": {
+    "t": "num",
+    "val": 300,
+    "fmt": "{:.0f} MILLONES",
+    "small": "de pelotas perdidas al año en EE. UU."
+   },
+   "tts": "Solo en Estados Unidos se pierden unos trescientos millones de pelotas al año, según una estimación."
+  },
+  {
+   "s": "mina",
+   "sub": "Y un campo típico tiene entre cuatro y doce lagos donde acaban muchas de ellas.",
+   "v": {
+    "t": "big",
+    "text": "DE 4 A 12 LAGOS",
+    "small": "en un campo de golf típico"
+   }
+  },
+  {
+   "s": "mina",
+   "sub": "Para estos buzos, cada lago es una pequeña mina de oro blanco.",
+   "v": {
+    "t": "big",
+    "text": "ORO BLANCO",
+    "small": "así llaman a las pelotas perdidas"
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "¿Y cómo se sacan? Metiéndose dentro, con traje y botella de buceo.",
+   "v": {
+    "t": "big",
+    "text": "TRAJE Y BOTELLA",
+    "small": "se sacan buceando"
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "El agua suele estar tan turbia que no se ve nada: trabajan a tientas.",
+   "v": {
+    "t": "big",
+    "text": "VISIBILIDAD: CERO",
+    "small": "buscan las pelotas con las manos"
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Van de rodillas por el barro, palpando el fondo y llenando cestas.",
+   "v": {
+    "t": "big",
+    "text": "DE RODILLAS EN EL BARRO"
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Las jornadas son de ocho a diez horas, y un campo puede llevar varios días.",
+   "v": {
+    "t": "table",
+    "title": "UN DÍA DE TRABAJO",
+    "rows": [
+     [
+      "Jornada",
+      "8–10 h"
+     ],
+     [
+      "Equipo",
+      "3 personas"
+     ],
+     [
+      "Título",
+      "buceo comercial"
+     ]
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Suelen ir tres: dos buzos en el agua y uno en la orilla, vigilando.",
+   "v": {
+    "t": "table",
+    "title": "UN DÍA DE TRABAJO",
+    "rows": [
+     [
+      "Jornada",
+      "8–10 h"
+     ],
+     [
+      "Equipo",
+      "3 personas"
+     ],
+     [
+      "Título",
+      "buceo comercial"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Y en Estados Unidos se pide un título de buceo comercial, además de primeros auxilios.",
+   "v": {
+    "t": "table",
+    "title": "UN DÍA DE TRABAJO",
+    "rows": [
+     [
+      "Jornada",
+      "8–10 h"
+     ],
+     [
+      "Equipo",
+      "3 personas"
+     ],
+     [
+      "Título",
+      "buceo comercial"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Hay un método más rápido: un rodillo de discos que se arrastra desde la orilla.",
+   "v": {
+    "t": "big",
+    "text": "EL RODILLO",
+    "small": "discos metálicos arrastrados con un cable"
+   }
+  },
+  {
+   "s": "trabajo",
+   "sub": "Pero se atasca en el barro y en las piedras, y no sirve para lagos grandes.",
+   "v": {
+    "t": "big",
+    "text": "SE ATASCA",
+    "small": "no sirve para lagos grandes"
+   }
+  },
+  {
+   "s": "cuentas",
+   "sub": "Vamos al dinero. ¿Cuánto vale una pelota mojada?",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO VALE UNA PELOTA MOJADA?"
+   }
+  },
+  {
+   "s": "cuentas",
+   "sub": "Según varias empresas del sector, se paga entre ocho y doce centavos por pelota.",
+   "v": {
+    "t": "big",
+    "text": "8–12 CENTAVOS",
+    "small": "por cada pelota recuperada"
+   }
+  },
+  {
+   "s": "cuentas",
+   "sub": "Parece poco, pero en una inmersión de dos minutos se pueden sacar unas 300 pelotas.",
+   "v": {
+    "t": "num",
+    "val": 300,
+    "fmt": "{:.0f}",
+    "small": "pelotas en una inmersión de 2 minutos"
+   },
+   "tts": "Parece poco, pero en una inmersión de dos minutos se pueden sacar unas trescientas pelotas."
+  },
+  {
+   "s": "cuentas",
+   "sub": "En un buen día, un buzo puede sacar unas 7.000 pelotas.",
+   "v": {
+    "t": "compare",
+    "title": "UN BUEN DÍA",
+    "a": [
+     "PELOTAS",
+     "7.000",
+     "sacadas del agua"
+    ],
+    "b": [
+     "DINERO",
+     "800 $",
+     "para el buzo"
+    ],
+    "show": 1
+   },
+   "tts": "En un buen día, un buzo puede sacar unas siete mil pelotas."
+  },
+  {
+   "s": "cuentas",
+   "sub": "Y eso son unos 800 dólares para él en una sola jornada.",
+   "v": {
+    "t": "compare",
+    "title": "UN BUEN DÍA",
+    "a": [
+     "PELOTAS",
+     "7.000",
+     "sacadas del agua"
+    ],
+    "b": [
+     "DINERO",
+     "800 $",
+     "para el buzo"
+    ],
+    "show": 2
+   },
+   "tts": "Y eso son unos ochocientos dólares para él en una sola jornada."
+  },
+  {
+   "s": "cuentas",
+   "sub": "Un buzo de California, Sean Broderick, saca alrededor de un millón de pelotas al año.",
+   "v": {
+    "t": "big",
+    "text": "1.000.000",
+    "small": "de pelotas al año · un buzo de California"
+   },
+   "tts": "Un buzo de California, Shon Bróderick, saca alrededor de un millón de pelotas al año."
+  },
+  {
+   "s": "cuentas",
+   "sub": "A diez centavos cada una, eso le da un sueldo de seis cifras.",
+   "v": {
+    "t": "big",
+    "text": "SUELDO DE 6 CIFRAS",
+    "small": "a 10 centavos la pelota"
+   },
+   "tts": "A diez centavos cada una, eso le da un sueldo de seis cifras."
+  },
+  {
+   "s": "cuentas",
+   "sub": "Los que trabajan a tope pueden ganar entre 50.000 y 100.000 dólares al año.",
+   "v": {
+    "t": "big",
+    "text": "50.000–100.000 $",
+    "small": "al año, los que trabajan a tope"
+   },
+   "tts": "Los que trabajan a tope pueden ganar entre cincuenta mil y cien mil dólares al año."
+  },
+  {
+   "s": "cuentas",
+   "sub": "Pero ojo, porque eso no es lo normal para todo el mundo.",
+   "v": {
+    "t": "big",
+    "text": "PERO OJO…"
+   }
+  },
+  {
+   "s": "cuentas",
+   "sub": "Según el Departamento de Trabajo de Estados Unidos, muchos ganan unos 200 dólares al día.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f} $",
+    "small": "al día · Departamento de Trabajo de EE. UU."
+   },
+   "tts": "Según el Departamento de Trabajo de Estados Unidos, muchos ganan unos doscientos dólares al día."
+  },
+  {
+   "s": "cuentas",
+   "sub": "Y como son autónomos, de ahí tienen que pagar sus impuestos y su seguro.",
+   "v": {
+    "t": "big",
+    "text": "SON AUTÓNOMOS",
+    "small": "impuestos y seguro, de su bolsillo"
+   }
+  },
+  {
+   "s": "cuentas",
+   "sub": "Además, el campo de golf también cobra: se queda dinero, pelotas o las dos cosas.",
+   "v": {
+    "t": "big",
+    "text": "EL CAMPO COBRA SU PARTE",
+    "small": "en dinero, en pelotas o en las dos cosas"
+   }
+  },
+  {
+   "s": "negocio",
+   "sub": "¿Y qué pasa después con todas esas pelotas?",
+   "v": {
+    "t": "big",
+    "text": "¿Y DESPUÉS?"
+   }
+  },
+  {
+   "s": "negocio",
+   "sub": "Una empresa de Florida, BallHawker, tiene contrato con unos 70 campos de golf.",
+   "v": {
+    "t": "big",
+    "text": "70 CAMPOS",
+    "small": "con contrato · BallHawker, Florida"
+   },
+   "tts": "Una empresa de Florida, Bol Jóquer, tiene contrato con unos setenta campos de golf."
+  },
+  {
+   "s": "negocio",
+   "sub": "Y en cada visita a un campo saca entre 20.000 y 40.000 pelotas.",
+   "v": {
+    "t": "big",
+    "text": "20.000–40.000",
+    "small": "pelotas en cada visita"
+   },
+   "tts": "Y en cada visita a un campo saca entre veinte mil y cuarenta mil pelotas."
+  },
+  {
+   "s": "negocio",
+   "sub": "Una pelota nueva de gama alta cuesta unos cuatro o cinco dólares…",
+   "v": {
+    "t": "compare",
+    "title": "UNA PELOTA DE GAMA ALTA",
+    "a": [
+     "NUEVA",
+     "4–5 $",
+     "en la tienda"
+    ],
+    "b": [
+     "RECUPERADA",
+     "2 $",
+     "sacada del lago"
+    ],
+    "show": 1
+   },
+   "tts": "Una pelota nueva de gama alta cuesta unos cuatro o cinco dólares..."
+  },
+  {
+   "s": "negocio",
+   "sub": "…y la misma, recuperada del lago, se vende por unos dos dólares.",
+   "v": {
+    "t": "compare",
+    "title": "UNA PELOTA DE GAMA ALTA",
+    "a": [
+     "NUEVA",
+     "4–5 $",
+     "en la tienda"
+    ],
+    "b": [
+     "RECUPERADA",
+     "2 $",
+     "sacada del lago"
+    ],
+    "show": 2
+   },
+   "tts": "Y la misma, recuperada del lago, se vende por unos dos dólares."
+  },
+  {
+   "s": "negocio",
+   "sub": "Eso sí: solo una de cada cinco sale del agua en perfecto estado.",
+   "v": {
+    "t": "big",
+    "text": "1 DE CADA 5",
+    "small": "sale del agua en perfecto estado"
+   }
+  },
+  {
+   "s": "negocio",
+   "sub": "La mayor tienda de pelotas usadas vende unos 50 millones de pelotas al año.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "{:.0f} MILLONES",
+    "small": "de pelotas usadas al año · PG Golf"
+   },
+   "tts": "La mayor tienda de pelotas usadas vende unos cincuenta millones de pelotas al año."
+  },
+  {
+   "s": "negocio",
+   "sub": "Y su dueño es el mismo grupo que el de Titleist, una de las marcas más famosas.",
+   "v": {
+    "t": "big",
+    "text": "MISMO DUEÑO QUE TITLEIST"
+   },
+   "tts": "Y su dueño es el mismo grupo que el de Táitlist, una de las marcas más famosas."
+  },
+  {
+   "s": "negocio",
+   "sub": "En total, el negocio de las pelotas usadas se estima en unos 200 millones de dólares.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f} MILLONES $",
+    "small": "el negocio de las pelotas usadas"
+   },
+   "tts": "En total, el negocio de las pelotas usadas se estima en unos doscientos millones de dólares."
+  },
+  {
+   "s": "nadie",
+   "sub": "Ahora, lo que nadie cuenta: los peligros de bajar ahí.",
+   "v": {
+    "t": "big",
+    "text": "LO QUE NADIE CUENTA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En Florida, en 2017, un caimán de más de tres metros atacó al buzo Scott Lahodik.",
+   "v": {
+    "t": "big",
+    "text": "CAIMÁN DE 3 METROS",
+    "small": "Florida, 2017"
+   },
+   "tts": "En Florida, en dos mil diecisiete, un caimán de más de tres metros atacó al buzo Escot Lajódik."
+  },
+  {
+   "s": "nadie",
+   "sub": "Le agarró del brazo y le hizo girar, hasta que él le golpeó cerca del ojo.",
+   "v": {
+    "t": "big",
+    "text": "LE AGARRÓ DEL BRAZO",
+    "small": "lo soltó tras un golpe cerca del ojo"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Necesitó más de 400 grapas y puntos.",
+   "v": {
+    "t": "num",
+    "val": 400,
+    "fmt": "+{:.0f}",
+    "small": "grapas y puntos"
+   },
+   "tts": "Necesitó más de cuatrocientas grapas y puntos."
+  },
+  {
+   "s": "nadie",
+   "sub": "Y hay un peligro menos conocido: enredarse en hilo de pesca y no poder salir.",
+   "v": {
+    "t": "big",
+    "text": "HILO DE PESCA",
+    "small": "puede atrapar al buzo bajo el agua"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En los últimos años han muerto al menos media docena de buzos de pelotas.",
+   "v": {
+    "t": "big",
+    "text": "AL MENOS 6 MUERTOS",
+    "small": "en los últimos años"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En 2021, uno se ahogó en Florida, y su empresa fue multada con 56.000 dólares.",
+   "v": {
+    "t": "num",
+    "val": 56,
+    "fmt": "{:.0f}.000 $",
+    "small": "de multa a la empresa · Florida, 2021"
+   },
+   "tts": "En dos mil veintiuno, uno se ahogó en Florida, y su empresa fue multada con cincuenta y seis mil dólares."
+  },
+  {
+   "s": "nadie",
+   "sub": "Y luego están los furtivos: gente que entra de noche a robar pelotas de los lagos.",
+   "v": {
+    "t": "big",
+    "text": "LOS FURTIVOS",
+    "small": "sacan pelotas de noche, sin permiso"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En Reino Unido, uno acabó condenado a seis meses por llevarse 1.158 pelotas.",
+   "v": {
+    "t": "big",
+    "text": "6 MESES DE CONDENA",
+    "small": "por 1.158 pelotas · Reino Unido, 2001"
+   },
+   "tts": "En Reino Unido, uno acabó condenado a seis meses por llevarse mil ciento cincuenta y ocho pelotas."
+  },
+  {
+   "s": "mar",
+   "sub": "¿Y las pelotas que nadie recoge? Algunas acaban en el mar.",
+   "v": {
+    "t": "big",
+    "text": "¿Y LAS QUE NADIE RECOGE?"
+   }
+  },
+  {
+   "s": "mar",
+   "sub": "En California, una chica de 16 años, Alex Weber, empezó a bucear frente a Pebble Beach.",
+   "v": {
+    "t": "big",
+    "text": "ALEX WEBER, 16 AÑOS",
+    "small": "buceando frente a Pebble Beach"
+   },
+   "tts": "En California, una chica de dieciséis años, Álex Wéber, empezó a bucear frente a Pébol Bich."
+  },
+  {
+   "s": "mar",
+   "sub": "En dos años, ella y su padre sacaron más de 50.000 pelotas del fondo del mar.",
+   "v": {
+    "t": "big",
+    "text": "+50.000 PELOTAS",
+    "small": "en dos años, del fondo del mar"
+   },
+   "tts": "En dos años, ella y su padre sacaron más de cincuenta mil pelotas del fondo del mar."
+  },
+  {
+   "s": "mar",
+   "sub": "Y con un científico de Stanford publicó un estudio: las pelotas se desgastan y sueltan microplásticos.",
+   "v": {
+    "t": "big",
+    "text": "MICROPLÁSTICOS",
+    "small": "estudio publicado con un científico de Stanford"
+   },
+   "tts": "Y con un científico de Estánford publicó un estudio: las pelotas se desgastan y sueltan microplásticos."
+  },
+  {
+   "s": "europa",
+   "sub": "¿Y en Europa? Aquí también hay lagos llenos de pelotas.",
+   "v": {
+    "t": "big",
+    "text": "¿Y EN EUROPA?"
+   }
+  },
+  {
+   "s": "europa",
+   "sub": "En Irlanda, una empresa de pelotas recuperadas buscaba en 2014 un buzo para sus campos.",
+   "v": {
+    "t": "big",
+    "text": "SE BUSCA BUZO",
+    "small": "Irlanda, 2014"
+   },
+   "tts": "En Irlanda, una empresa de pelotas recuperadas buscaba en dos mil catorce un buzo para sus campos."
+  },
+  {
+   "s": "europa",
+   "sub": "Y en España se venden pelotas recuperadas por más o menos la mitad que las nuevas.",
+   "v": {
+    "t": "big",
+    "text": "LA MITAD DE PRECIO",
+    "small": "pelotas recuperadas en tiendas de España"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿da dinero? Sí, pero a base de miles de pelotas, barro y riesgo.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "Sí, a miles de pelotas",
+     "A ciegas y en el barro",
+     "Con riesgo real"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Te meterías tú en un lago con caimanes por diez centavos la pelota?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE METERÍAS EN EL LAGO?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "PELOTAS DE GOLF",
+  "titulo": "BUCEAN A CIEGAS",
+  "pegatina": "0,10 $",
+  "pegatina_sub": "LA PELOTA"
+ },
+ "descripcion": "Cazadores de pelotas de golf: buzos que sacan pelotas de los lagos de los campos de golf. Un trabajo raro: cuánto se gana de verdad, cómo es por dentro y qué peligros tiene.\n\n¿Te meterías tú en un lago con caimanes por diez centavos la pelota? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?\n\n#trabajosraros #ganardinero #golf #buceo #pelotasdegolf",
+ "fuentes": [
+  "Freakonomics Radio, episodio «Used Golf Balls» (2024): 300 millones de pelotas perdidas al año en EE. UU., 4–5 por partido, 10–12 centavos por pelota, 7.000 pelotas y 800 $ en un buen día, 300 pelotas en 2 minutos, BallHawker (70 campos, 20.000–40.000 por visita), precios de 2 $ frente a 4–5 $, 1 de cada 5 perfecta, PG Golf (50 millones al año, mismo grupo que Titleist), negocio de 200 millones de $, muertes y multa de 56.000 $ (2021)",
+  "Departamento de Trabajo de EE. UU., BLS Career Outlook (2014): 4–12 lagos por campo, jornadas de 8–10 h, equipos de 3, rodillo, requisitos, unos 200 $ al día, autónomos y lo que cobra el campo",
+  "Scuba Diving (2006): 8–10 centavos por pelota, 50.000–100.000 $ al año, furtivos y condena de 6 meses en Reino Unido",
+  "CBS 8 San Diego: Sean Broderick, un millón de pelotas al año a 10 centavos",
+  "The Daily Record (2006): las pelotas como «oro blanco»",
+  "WSVN (2017): ataque de caimán a Scott Lahodik en Florida",
+  "NPR / KUOW (2019): Alex Weber, más de 50.000 pelotas en Pebble Beach y estudio en Marine Pollution Bulletin",
+  "Afloat.ie (2014): empresa irlandesa busca buzo para recuperar pelotas",
+  "The Golf Square: pelotas recuperadas en España a la mitad de precio"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "pelotas de golf",
+  "buzo pelotas de golf",
+  "golf",
+  "buceo",
+  "cuánto se gana",
+  "trabajos peligrosos",
+  "curiosidades",
+  "negocios raros"
+ ]
+}
