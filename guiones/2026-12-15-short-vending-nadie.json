@@ -1,0 +1,17 @@
+{"formato": "short", "titulo": "Con una máquina expendedora no basta: hacen falta 10 #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "Para ganar dinero con el vending, un empresario dice que necesitas entre 10 y 15 máquinas.", "tts": "Para ganar dinero con el vending, un empresario dice que necesitas entre diez y quince máquinas.", "v": {"t": "big", "text": "10–15 MÁQUINAS", "small": "para tener ganancias, según un empresario del sector"}},
+  {"s": "a", "sub": "A unos 6.000 euros cada una, eso son entre 60.000 y 90.000 euros.", "tts": "A unos seis mil euros cada una... eso son entre sesenta mil y noventa mil euros.", "v": {"t": "big", "text": "60.000–90.000 €", "small": "de inversión inicial"}},
+  {"s": "a", "sub": "Y cada máquina tarda en pagarse un año y medio, si vende bien.", "v": {"t": "big", "text": "≈18 MESES", "small": "para amortizar cada máquina, si vende 10–15 productos al día"}},
+  {"s": "b", "sub": "Otro empresario lo tiene claro: los buenos sitios se consiguen llamando a muchas puertas.", "v": {"t": "queue", "text": "SIN GENTE, NO HAY NEGOCIO"}},
+  {"s": "b", "sub": "Su sitio favorito son los hoteles, con la máquina junto al ascensor.", "v": {"t": "big", "text": "HOTELES", "small": "junto al ascensor o la escalera"}},
+  {"s": "b", "sub": "Y reponer producto y atender cada avería también es cosa tuya.", "v": {"t": "list", "title": "TAMBIÉN TE TOCA…", "items": ["Llamar a puertas", "Reponer producto", "Atender averías"], "n": 3, "stagger": true}},
+  {"s": "b", "sub": "Mucha gente cree que es poner una máquina y hacer dinero, y requiere mucho esfuerzo.", "v": {"t": "big", "text": "«PONES LA MÁQUINA Y YA»", "small": "lo que cree mucha gente"}},
+  {"s": "c", "sub": "Y tú, ¿dónde pondrías la primera de tus diez máquinas?", "v": {"t": "big", "text": "¿DÓNDE LA PONDRÍAS?"}},
+  {"s": "c", "sub": "Suscríbete, y recuerda: con una sola máquina no basta, porque…", "tts": "Suscríbete... y recuerda: con una sola máquina no basta, porque...", "v": {"t": "end", "small": "un negocio raro con sus números reales"}}
+ ],
+ "descripcion": "¿Cuántas máquinas expendedoras hacen falta para ganar dinero con el vending? Negocio de vending, trabajos raros y cuánto se gana de verdad: lo que nadie cuenta.\n¿Dónde pondrías tú la primera de tus diez máquinas? Te leo en comentarios.",
+ "fuentes": ["Infobae (2025): un empresario del sector: 10-15 máquinas para tener ganancias, unos 6.000 euros por máquina (60.000-90.000 euros de inversión) y amortización en año y medio vendiendo 10-15 productos al día", "El Español (2026): otro empresario consigue sitios llamando a muchas puertas, prefiere hoteles junto al ascensor o la escalera, se ocupa de reponer e incidencias y avisa de que no es poner una máquina y hacer dinero"],
+ "etiquetas": ["máquinas expendedoras", "vending", "negocio vending", "trabajos raros", "cuánto se gana", "ganar dinero", "negocios", "España"],
+ "origen": "guiones/2026-12-12-maquinas-expendedoras.json"}
