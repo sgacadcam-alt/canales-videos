@@ -1,0 +1,708 @@
+{
+ "formato": "largo",
+ "titulo": "Alquilar un padre en Japón cuesta 130 $ la hora",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "catalogo": {
+   "label": "01 · QUÉ SE ALQUILA",
+   "fondo": "negro",
+   "capitulo": "Qué se puede alquilar"
+  },
+  "boda": {
+   "label": "02 · LA BODA FALSA",
+   "fondo": "amarillo",
+   "capitulo": "Bodas con invitados falsos"
+  },
+  "tarifas": {
+   "label": "03 · LAS TARIFAS",
+   "fondo": "negro",
+   "capitulo": "Cuánto cuesta de verdad"
+  },
+  "nada": {
+   "label": "04 · EL QUE NO HACE NADA",
+   "fondo": "amarillo",
+   "capitulo": "El hombre que cobra por no hacer nada"
+  },
+  "porque": {
+   "label": "05 · POR QUÉ FUNCIONA",
+   "fondo": "negro",
+   "capitulo": "Por qué la gente paga"
+  },
+  "nadie": {
+   "label": "06 · LO QUE NADIE CUENTA",
+   "fondo": "amarillo",
+   "capitulo": "Lo que nadie cuenta"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "negro",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "En Japón puedes alquilar un padre por unos 130 dólares la hora.",
+   "v": {
+    "t": "big",
+    "text": "UN PADRE: 130 $ LA HORA",
+    "small": "precio de una agencia de Tokio"
+   },
+   "tts": "En Japón puedes alquilar un padre por unos ciento treinta dólares la hora."
+  },
+  {
+   "s": "gancho",
+   "sub": "También un marido, un jefe… o los 30 invitados de tu boda.",
+   "v": {
+    "t": "big",
+    "text": "MARIDO, JEFE, INVITADOS…"
+   },
+   "tts": "También un marido, un jefe... o los treinta invitados de tu boda."
+  },
+  {
+   "s": "gancho",
+   "sub": "Y hay una agencia que lleva casi 20 años haciéndolo y dice que nunca la han pillado.",
+   "v": {
+    "t": "big",
+    "text": "CASI 20 AÑOS",
+    "small": "y dice que nunca la han pillado"
+   },
+   "tts": "Y hay una agencia que lleva casi veinte años haciéndolo y dice que nunca la han pillado."
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy te cuento cómo funciona, cuánto cuesta de verdad y qué pegas tiene.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Cómo funciona",
+     "Cuánto cuesta de verdad",
+     "Qué pegas tiene"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es: ¿Y eso da dinero?"
+  },
+  {
+   "s": "catalogo",
+   "sub": "Se llaman familias de alquiler, y una directora de cine encontró cientos de agencias así en Japón.",
+   "v": {
+    "t": "big",
+    "text": "CIENTOS DE AGENCIAS",
+    "small": "según la directora Hikari (AP, 2025)"
+   }
+  },
+  {
+   "s": "catalogo",
+   "sub": "Esa directora, Hikari, llevó el tema al cine en 2025 con Brendan Fraser.",
+   "v": {
+    "t": "big",
+    "text": "RENTAL FAMILY",
+    "small": "película de 2025 con Brendan Fraser"
+   },
+   "tts": "Esa directora, Hikari, llevó el tema al cine en dos mil veinticinco con Brendan Fréiser."
+  },
+  {
+   "s": "catalogo",
+   "sub": "El catálogo es amplio: padres, madres, maridos y novios.",
+   "v": {
+    "t": "list",
+    "title": "SE ALQUILA",
+    "items": [
+     "Padres y madres",
+     "Maridos y novios",
+     "Jefes y compañeros",
+     "Invitados de boda"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "catalogo",
+   "sub": "También jefes y compañeros de trabajo de mentira.",
+   "v": {
+    "t": "list",
+    "title": "SE ALQUILA",
+    "items": [
+     "Padres y madres",
+     "Maridos y novios",
+     "Jefes y compañeros",
+     "Invitados de boda"
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "catalogo",
+   "sub": "Y, sobre todo, invitados para bodas.",
+   "v": {
+    "t": "list",
+    "title": "SE ALQUILA",
+    "items": [
+     "Padres y madres",
+     "Maridos y novios",
+     "Jefes y compañeros",
+     "Invitados de boda"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "catalogo",
+   "sub": "Una de las más conocidas es Family Romance, fundada en 2009 por Yuichi Ishii.",
+   "v": {
+    "t": "big",
+    "text": "FAMILY ROMANCE",
+    "small": "fundada en 2009 por Yuichi Ishii"
+   },
+   "tts": "Una de las más conocidas es Fámili Románs, fundada en dos mil nueve por Yuichi Ishii."
+  },
+  {
+   "s": "catalogo",
+   "sub": "En 2017 decía tener unas 800 personas trabajando para ella.",
+   "v": {
+    "t": "num",
+    "val": 800,
+    "fmt": "{:.0f}",
+    "small": "personas en la agencia (2017)"
+   },
+   "tts": "En dos mil diecisiete decía tener unas ochocientas personas trabajando para ella."
+  },
+  {
+   "s": "catalogo",
+   "sub": "Y el propio Ishii llevaba años haciendo de padre de una niña.",
+   "v": {
+    "t": "big",
+    "text": "PADRE DE ALQUILER",
+    "small": "el propio fundador"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "¿Por qué alquilaría alguien invitados para su propia boda?",
+   "v": {
+    "t": "big",
+    "text": "¿INVITADOS FALSOS?"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "En una boda organizada por una agencia de Tokio, los 30 invitados del novio eran actores.",
+   "v": {
+    "t": "num",
+    "val": 30,
+    "fmt": "{:.0f}",
+    "small": "invitados del novio, todos actores"
+   },
+   "tts": "En una boda organizada por una agencia de Tokio, los treinta invitados del novio eran actores."
+  },
+  {
+   "s": "boda",
+   "sub": "Familia, amigos y compañeros de trabajo: ninguno era real.",
+   "v": {
+    "t": "queue",
+    "text": "NINGUNO ERA REAL"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "Esa agencia, Office Agents, tenía unos mil actores disponibles.",
+   "v": {
+    "t": "big",
+    "text": "1.000 ACTORES",
+    "small": "disponibles · Office Agents"
+   },
+   "tts": "Esa agencia, Ófis Éiyents, tenía unos mil actores disponibles."
+  },
+  {
+   "s": "boda",
+   "sub": "Y recibía unas cien peticiones de boda al año.",
+   "v": {
+    "t": "big",
+    "text": "100 BODAS AL AÑO",
+    "small": "peticiones a una sola agencia"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "Los actores estudian antes la vida de los novios para hablar con soltura.",
+   "v": {
+    "t": "big",
+    "text": "SE ESTUDIAN EL PAPEL",
+    "small": "la vida de los novios, al detalle"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "Y tienen trucos: escribirse los nombres en la mano o escaparse al baño.",
+   "v": {
+    "t": "big",
+    "text": "NOMBRES EN LA MANO",
+    "small": "el truco para no fallar"
+   }
+  },
+  {
+   "s": "boda",
+   "sub": "Ryuichi Ichinokawa, de otra agencia, tiene una regla: cada papel se hace una sola vez.",
+   "v": {
+    "t": "big",
+    "text": "CADA PAPEL, UNA VEZ",
+    "small": "Ryuichi Ichinokawa · Heart Project"
+   },
+   "tts": "Riuichi Ichinocaua, de otra agencia, tiene una regla: cada papel se hace una sola vez."
+  },
+  {
+   "s": "boda",
+   "sub": "Y asegura que nunca le han descubierto.",
+   "v": {
+    "t": "big",
+    "text": "NUNCA DESCUBIERTO",
+    "small": "según él"
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Vamos al dinero. ¿Cuánto cuesta una familia de mentira?",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO CUESTA?"
+   }
+  },
+  {
+   "s": "tarifas",
+   "sub": "Un invitado de boda costaba unos 20.000 yenes, unos 200 dólares de entonces.",
+   "v": {
+    "t": "table",
+    "title": "BODA FALSA (2009)",
+    "rows": [
+     [
+      "Invitado de boda",
+      "20.000 ¥"
+     ],
+     [
+      "Si canta o baila",
+      "+5.000 ¥"
+     ],
+     [
+      "Si da un discurso",
+      "+10.000 ¥"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "Un invitado de boda costaba unos veinte mil yenes, unos doscientos dólares de entonces."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Si además canta o baila, 5.000 yenes más.",
+   "v": {
+    "t": "table",
+    "title": "BODA FALSA (2009)",
+    "rows": [
+     [
+      "Invitado de boda",
+      "20.000 ¥"
+     ],
+     [
+      "Si canta o baila",
+      "+5.000 ¥"
+     ],
+     [
+      "Si da un discurso",
+      "+10.000 ¥"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "Si además canta o baila, cinco mil yenes más."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Y si da un discurso emocionado, otros 10.000.",
+   "v": {
+    "t": "table",
+    "title": "BODA FALSA (2009)",
+    "rows": [
+     [
+      "Invitado de boda",
+      "20.000 ¥"
+     ],
+     [
+      "Si canta o baila",
+      "+5.000 ¥"
+     ],
+     [
+      "Si da un discurso",
+      "+10.000 ¥"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "Y si da un discurso emocionado, otros diez mil."
+  },
+  {
+   "s": "tarifas",
+   "sub": "En Family Romance, un pariente o un compañero falso salía por unos 88 dólares la hora.",
+   "v": {
+    "t": "compare",
+    "title": "FAMILY ROMANCE (2017)",
+    "a": [
+     "PARIENTE",
+     "88 $",
+     "por hora"
+    ],
+    "b": [
+     "PADRE O MADRE",
+     "132 $",
+     "por hora"
+    ],
+    "show": 1
+   },
+   "tts": "En Fámili Románs, un pariente o un compañero falso salía por unos ochenta y ocho dólares la hora."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Y un padre o una madre, unos 132.",
+   "v": {
+    "t": "compare",
+    "title": "FAMILY ROMANCE (2017)",
+    "a": [
+     "PARIENTE",
+     "88 $",
+     "por hora"
+    ],
+    "b": [
+     "PADRE O MADRE",
+     "132 $",
+     "por hora"
+    ],
+    "show": 2
+   },
+   "tts": "Y un padre o una madre, unos ciento treinta y dos."
+  },
+  {
+   "s": "tarifas",
+   "sub": "En 2025, en Heart Project, un papel sencillo cuesta 9.800 yenes por un par de horas.",
+   "v": {
+    "t": "big",
+    "text": "9.800 ¥",
+    "small": "papel sencillo, un par de horas (2025)"
+   },
+   "tts": "En dos mil veinticinco, en Jart Próyect, un papel sencillo cuesta nueve mil ochocientos yenes por un par de horas."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Y uno complicado, de 20.000 a 30.000 yenes por persona.",
+   "v": {
+    "t": "big",
+    "text": "20.000–30.000 ¥",
+    "small": "papel complicado, por persona"
+   },
+   "tts": "Y uno complicado, de veinte mil a treinta mil yenes por persona."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Al cambio, entre unos 130 y 190 dólares.",
+   "v": {
+    "t": "big",
+    "text": "130–190 $",
+    "small": "al cambio, por persona"
+   },
+   "tts": "Al cambio, entre unos ciento treinta y ciento noventa dólares."
+  },
+  {
+   "s": "tarifas",
+   "sub": "Lo que las agencias no suelen publicar es cuánto se lleva el actor.",
+   "v": {
+    "t": "big",
+    "text": "¿Y EL ACTOR?",
+    "small": "las agencias no lo publican"
+   }
+  },
+  {
+   "s": "nada",
+   "sub": "Y luego está el caso más raro: un hombre que se alquila para no hacer nada.",
+   "v": {
+    "t": "big",
+    "text": "SE ALQUILA PARA NO HACER NADA"
+   }
+  },
+  {
+   "s": "nada",
+   "sub": "Se llama Shoji Morimoto y empezó en 2018.",
+   "v": {
+    "t": "big",
+    "text": "SHOJI MORIMOTO",
+    "small": "«persona de alquiler» desde 2018"
+   },
+   "tts": "Se llama Shoyi Morimoto y empezó en dos mil dieciocho."
+  },
+  {
+   "s": "nada",
+   "sub": "No hace recados ni da consejos: acompaña y contesta lo justo.",
+   "v": {
+    "t": "big",
+    "text": "SOLO ESTÁ AHÍ",
+    "small": "ni recados ni consejos"
+   }
+  },
+  {
+   "s": "nada",
+   "sub": "Le han pedido subir a un balancín o despedir a un desconocido que se iba en tren.",
+   "v": {
+    "t": "list",
+    "title": "ENCARGOS REALES",
+    "items": [
+     "Subir a un balancín",
+     "Despedir a alguien",
+     "NO: mover una nevera",
+     "NO: ir a Camboya"
+    ],
+    "n": 2,
+    "stagger": true
+   },
+   "tts": "Le han pedido subir a un balancín... o despedir a un desconocido que se iba en tren."
+  },
+  {
+   "s": "nada",
+   "sub": "Eso sí, mover una nevera o viajar a Camboya, no: lo rechazó.",
+   "v": {
+    "t": "list",
+    "title": "ENCARGOS REALES",
+    "items": [
+     "Subir a un balancín",
+     "Despedir a alguien",
+     "NO: mover una nevera",
+     "NO: ir a Camboya"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "nada",
+   "sub": "Cobraba 10.000 yenes por encargo, unos 70 dólares.",
+   "v": {
+    "t": "big",
+    "text": "10.000 ¥",
+    "small": "por encargo · unos 70 $ (2022)"
+   },
+   "tts": "Cobraba diez mil yenes por encargo, unos setenta dólares."
+  },
+  {
+   "s": "nada",
+   "sub": "Y en cuatro años sumó unos 4.000 encargos.",
+   "v": {
+    "t": "num",
+    "val": 4000,
+    "fmt": "{:.0f}",
+    "small": "encargos en cuatro años"
+   },
+   "tts": "Y en cuatro años sumó unos cuatro mil encargos."
+  },
+  {
+   "s": "nada",
+   "sub": "Pero desde septiembre de 2023 ya no cobra: solo le pagan los gastos.",
+   "v": {
+    "t": "big",
+    "text": "AHORA, GRATIS",
+    "small": "solo transporte y comida"
+   },
+   "tts": "Pero desde septiembre de dos mil veintitrés ya no cobra: solo le pagan los gastos."
+  },
+  {
+   "s": "porque",
+   "sub": "¿Y por qué paga alguien por esto? Una palabra: soledad.",
+   "v": {
+    "t": "big",
+    "text": "SOLEDAD"
+   }
+  },
+  {
+   "s": "porque",
+   "sub": "En 2021, Japón nombró un ministro encargado de la soledad.",
+   "v": {
+    "t": "big",
+    "text": "MINISTRO DE LA SOLEDAD",
+    "small": "Japón, 2021"
+   },
+   "tts": "En dos mil veintiuno, Japón nombró un ministro encargado de la soledad."
+  },
+  {
+   "s": "porque",
+   "sub": "En una encuesta del Gobierno, el 36,4 % dijo sentirse solo, al menos de vez en cuando.",
+   "v": {
+    "t": "num",
+    "val": 36.4,
+    "fmt": "{:.1f} %",
+    "comma": true,
+    "small": "se siente solo, al menos a veces"
+   },
+   "tts": "En una encuesta del Gobierno, el treinta y seis coma cuatro por ciento dijo sentirse solo, al menos de vez en cuando."
+  },
+  {
+   "s": "porque",
+   "sub": "Una mujer embarazada contrató un padre falso porque el suyo no aprobaba su boda.",
+   "v": {
+    "t": "big",
+    "text": "UN PADRE PARA LA BODA"
+   }
+  },
+  {
+   "s": "porque",
+   "sub": "Otra pidió un marido de alquiler para que la acompañara al hospital.",
+   "v": {
+    "t": "big",
+    "text": "UN MARIDO PARA EL HOSPITAL"
+   }
+  },
+  {
+   "s": "porque",
+   "sub": "Y otros solo quieren que alguien los escuche: hay quien cobra 10 dólares la hora por eso.",
+   "v": {
+    "t": "big",
+    "text": "10 $ LA HORA",
+    "small": "por escuchar y aconsejar (2017)"
+   },
+   "tts": "Y otros solo quieren que alguien los escuche: hay quien cobra diez dólares la hora por eso."
+  },
+  {
+   "s": "nadie",
+   "sub": "Ahora, lo que nadie cuenta: aquí, a veces, el engañado es el periodista.",
+   "v": {
+    "t": "big",
+    "text": "EL ENGAÑO, AL REVÉS"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En 2018, la revista The New Yorker publicó un gran reportaje sobre Family Romance.",
+   "v": {
+    "t": "big",
+    "text": "THE NEW YORKER",
+    "small": "reportaje de 2018"
+   },
+   "tts": "En dos mil dieciocho, la revista el Niú Yórker publicó un gran reportaje sobre Fámili Románs."
+  },
+  {
+   "s": "nadie",
+   "sub": "En 2020 añadió una nota: tres protagonistas habían mentido sobre su vida.",
+   "v": {
+    "t": "big",
+    "text": "3 PROTAGONISTAS MINTIERON",
+    "small": "nota de la revista, 2020"
+   },
+   "tts": "En dos mil veinte añadió una nota: tres protagonistas habían mentido sobre su vida."
+  },
+  {
+   "s": "nadie",
+   "sub": "La supuesta clienta era, en realidad, la esposa del propio Ishii.",
+   "v": {
+    "t": "big",
+    "text": "ERA SU ESPOSA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y la televisión pública japonesa reconoció que un empleado se hizo pasar por cliente.",
+   "v": {
+    "t": "big",
+    "text": "LA TELE TAMBIÉN CAYÓ",
+    "small": "NHK · un empleado hizo de cliente"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Así que ojo: muchas cifras de este negocio las da la propia agencia.",
+   "v": {
+    "t": "big",
+    "text": "OJO CON LAS CIFRAS",
+    "small": "muchas las da la propia agencia"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y en una encuesta, el motivo principal para no usarlo era no querer mentir.",
+   "v": {
+    "t": "big",
+    "text": "«NO QUIERO MENTIR»",
+    "small": "motivo n.º 1 para no usarlo (2019)"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿da dinero? A las agencias, sí: cobran por hora y por papel.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "A las agencias, sí",
+     "Por hora y por papel",
+     "El actor: sin datos"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Alquilarías tú a alguien para que hiciera de tu familia, aunque fuera un día?",
+   "v": {
+    "t": "queue",
+    "text": "¿ALQUILARÍAS UNA FAMILIA?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "EN JAPÓN",
+  "titulo": "SE ALQUILA UN PADRE",
+  "pegatina": "130 $",
+  "pegatina_sub": "LA HORA"
+ },
+ "descripcion": "Familias de alquiler en Japón: agencias que alquilan padres, maridos, amigos e invitados de boda. Un negocio raro: cuánto cuesta de verdad, cómo funciona y qué pegas tiene.\n\n¿Alquilarías tú a alguien para que hiciera de tu familia, aunque fuera un día? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?\n\n#trabajosraros #ganardinero #japon #familiadealquiler #curiosidades",
+ "fuentes": [
+  "Business Insider (2017): Family Romance, fundada en 2009 por Yuichi Ishii, unas 800 personas, 88 $/h por invitado, compañero o pariente falso y 132 $/h por un padre falso; Ishii hace de padre de una niña",
+  "AP (2025): Heart Project (Ryuichi Ichinokawa), casi 20 años, 9.800 ¥ por un papel sencillo y 20.000–30.000 ¥ (130–190 $) por uno complicado, cada papel una sola vez, nombres en la mano, marido de alquiler en el hospital; la directora Hikari encontró cientos de agencias; película Rental Family (2025)",
+  "Reuters vía Today.com (2009): Office Agents (Tokio), 20.000 ¥ por invitado de boda, +5.000 ¥ por cantar o bailar, +10.000 ¥ por discurso, boda con los 30 invitados del novio falsos, unas 100 bodas al año y unos 1.000 actores",
+  "Foreign Policy (2009): los actores de Office Agents estudian la vida de los novios",
+  "CBS News (2017): Ichinokawa nunca descubierto, padre falso para una embarazada cuyo padre no aprobaba la boda, Takanobu Nishimoto cobra 10 $/h por escuchar",
+  "South China Morning Post (2022): Shoji Morimoto, 10.000 ¥ por encargo, unos 4.000 encargos en cuatro años, encargos del balancín y el tren, rechazó mover una nevera e ir a Camboya",
+  "Business Insider (2024): Morimoto empezó en 2018 y desde septiembre de 2023 no cobra, solo gastos",
+  "The Japan Times (2021): Japón nombra un ministro encargado de la soledad",
+  "Nippon.com (2022): encuesta del Gobierno, 36,4 % se siente solo al menos a veces",
+  "The New Republic (2020): nota de The New Yorker sobre su reportaje de 2018 (tres protagonistas mintieron, la clienta era la esposa de Ishii) y reconocimiento de la NHK",
+  "Unseen Japan (2022): encuesta de Insight Tech Lab (2019), «no quiero mentir» como motivo principal para no usar el servicio"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "familia de alquiler",
+  "Japón",
+  "alquilar amigos",
+  "negocios raros",
+  "cuánto se gana",
+  "Rental Family",
+  "curiosidades de Japón",
+  "soledad en Japón"
+ ]
+}
