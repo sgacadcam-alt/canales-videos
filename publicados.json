@@ -98,7 +98,7 @@
   "publicacion": "2026-12-13T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1d2b69e4127730e158153c",
-  "shorts": 1,
+  "shorts": 2,
   "youtube": "https://www.youtube.com/watch?v=hTF6_uLwn24"
  },
  {
@@ -123,6 +123,18 @@
   "publicacion": "2026-12-14T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1e78babee0e9daaed4e038",
+  "shorts": 0
+ },
+ {
+  "fecha": "2026-12-14",
+  "tipo": "short",
+  "titulo": "Con una máquina expendedora no basta: hacen falta 10 #shorts",
+  "tema": "El negocio de las máquinas expendedoras en España: números reales",
+  "archivo": "espera/2026-12-15-short-vending-nadie.mp4",
+  "guion": "guiones/2026-12-15-short-vending-nadie.json",
+  "publicacion": "2026-12-15T13:00 Buffer (YouTube + Reel Instagram + TikTok)",
+  "herramienta": "buffer",
+  "enlace": "buffer posts YT 6b1fc658a7d3caaf47fcee16, IG 6b1fc659d821f912bce9c740, TikTok 6b1fc65a8ea0c7b844fe68fa",
   "shorts": 0
  }
 ]
