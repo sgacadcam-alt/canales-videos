@@ -1,0 +1,6 @@
+{
+ "t0": "2026-12-15T07:00:00",
+ "paso_min": 721,
+ "ciclo": ["L", "S", "S", "S", "S"],
+ "nota": "Hueco 0 = vídeo largo del 15/12 a las 07:00. Ver pipeline/calendario.py para el reajuste."
+}
