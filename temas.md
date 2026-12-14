@@ -4,7 +4,6 @@ Cada ejecución toma el primer tema de "Pendientes" que no esté en publicados.j
 Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 
 ## Pendientes
-- Amigos y familiares de alquiler en Japón
 - Palés de devoluciones de Amazon: ¿negocio o timo?
 - Los empujadores del metro de Tokio
 - Plañideras: gente que cobra por llorar en funerales
@@ -35,3 +34,4 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Gente que cobra por hacer cola (piloto)
 - El negocio de las máquinas expendedoras en España: números reales
 - Cazadores de pelotas de golf: el trabajo bajo el agua
+- Amigos y familiares de alquiler en Japón
