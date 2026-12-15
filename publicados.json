@@ -110,7 +110,7 @@
   "publicacion": "2026-12-13T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1d2b69e4127730e158153c",
-  "shorts": 2,
+  "shorts": 3,
   "youtube": "2026-12-13T07:00 buffer"
  },
  {
@@ -136,7 +136,7 @@
   "publicacion": "2026-12-14T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1e78babee0e9daaed4e038",
-  "shorts": 0,
+  "shorts": 1,
   "youtube": "2026-12-14T07:00 buffer"
  },
  {
@@ -163,8 +163,51 @@
   "publicacion": "2026-12-15T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1fca56c2c4ade105466012",
-  "shorts": 0,
+  "shorts": 1,
   "youtube": "2026-12-15T07:00 buffer (hueco 0)",
-  "asset": "6b1fca4629c03210ff740c08"
+  "asset": "6b1fca4629c03210ff740c08",
+  "nota": "NO se publicó: Buffer dio error el 15/12 a las 07:00 (límite diario de YouTube). Vídeo y asset siguen disponibles; pendiente de que Samuel decida."
+ },
+ {
+  "fecha": "2026-12-15",
+  "tipo": "short",
+  "titulo": "800 $ en un día sacando pelotas de golf de un lago #shorts",
+  "tema": "Cazadores de pelotas de golf: el trabajo bajo el agua",
+  "archivo": "espera/2026-12-16-short-golf.mp4",
+  "guion": "guiones/2026-12-16-short-golf.json",
+  "asset": "6b211ca1001b326e1c9f5ef4",
+  "publicacion": "2026-12-16T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b211cbbba898fe7ad5838cf, TikTok 6b211cbc4186152184b63fbb",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-15",
+  "tipo": "short",
+  "titulo": "Los 30 invitados del novio eran actores de alquiler #shorts",
+  "tema": "Amigos y familiares de alquiler en Japón",
+  "archivo": "espera/2026-12-16-short-boda-japon.mp4",
+  "guion": "guiones/2026-12-16-short-boda-japon.json",
+  "asset": "6b211ca35b7b30ba4dbeb8c3",
+  "publicacion": "2026-12-16T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b211cbce773efa2260da77c, TikTok 6b211cbd4186152184b63fbd",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-15",
+  "tipo": "short",
+  "titulo": "¿La máquina se traga tu dinero? La ley está contigo #shorts",
+  "tema": "El negocio de las máquinas expendedoras en España: números reales",
+  "archivo": "espera/2026-12-16-short-vending-dinero.mp4",
+  "guion": "guiones/2026-12-16-short-vending-dinero.json",
+  "asset": "6b211ca4059cddc3bbb59797",
+  "publicacion": "2026-12-16T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b211cbd996b3ffcc03a0f17, TikTok 6b211cbe7e5f754cd63c776f",
+  "shorts": 0,
+  "youtube": null
  }
 ]
