@@ -1,0 +1,130 @@
+{
+ "formato": "short",
+ "titulo": "¿La máquina se traga tu dinero? La ley está contigo #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Si una máquina expendedora se traga tu dinero, la ley dice que tiene que devolvértelo.",
+   "v": {
+    "t": "big",
+    "text": "SE TRAGÓ TU DINERO",
+    "small": "y tiene que devolvértelo"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y tiene que hacerlo de forma automática, sin que tengas que pedirlo.",
+   "v": {
+    "t": "big",
+    "text": "DEVOLUCIÓN AUTOMÁTICA",
+    "small": "lo dice la ley del comercio en España"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En España hay unas 380.000 máquinas, así que te puede pasar cualquier día.",
+   "tts": "En España hay unas trescientas ochenta mil máquinas, así que te puede pasar cualquier día.",
+   "v": {
+    "t": "big",
+    "text": "380.000 MÁQUINAS",
+    "small": "funcionando en España"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿No te lo devuelve? Busca la pegatina: debe decir quién es el dueño y un teléfono.",
+   "v": {
+    "t": "list",
+    "title": "BUSCA LA PEGATINA",
+    "items": [
+     "Nombre del dueño",
+     "Dirección",
+     "Teléfono"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y si está dentro de un bar o de un hotel, el dueño del local también responde.",
+   "v": {
+    "t": "big",
+    "text": "EL LOCAL TAMBIÉN RESPONDE"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y si la máquina es tuya? Pues las averías y las quejas también son cosa tuya.",
+   "v": {
+    "t": "big",
+    "text": "¿Y SI ES TUYA?",
+    "small": "averías y quejas, para ti"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "De cada 1.500 euros que vende, te quedan unos 500, y de ahí pagas las averías.",
+   "tts": "De cada mil quinientos euros que vende, te quedan unos quinientos, y de ahí pagas las averías.",
+   "v": {
+    "t": "compare",
+    "title": "DE CADA 1.500 €…",
+    "a": [
+     "LOCAL Y PRODUCTO",
+     "1.000 €",
+     "entre los dos"
+    ],
+    "b": [
+     "PARA TI",
+     "≈500 €",
+     "antes de gastos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Y a ti, ¿cuánto dinero se te ha tragado una máquina?",
+   "v": {
+    "t": "queue",
+    "text": "¿CUÁNTO SE HA TRAGADO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete y guarda este vídeo, porque…",
+   "tts": "Suscríbete y guarda este vídeo, porque...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Máquina expendedora que se traga el dinero: qué dice la ley en España y qué le toca al dueño del negocio de vending.\n¿Cuánto dinero se te ha tragado a ti una máquina? Te leo en comentarios.",
+ "fuentes": [
+  "Ley 7/1996 de Ordenación del Comercio Minorista, arts. 49-52, y Comunidad de Madrid, Consumo: devolución automática del importe, datos del empresario y teléfono en la máquina, responsabilidad del titular del local",
+  "ANEDA, vía Interempresas (2023): unas 380.000 máquinas en España",
+  "El Español (2026): reparto de cada 1.500 euros: producto, local y operador"
+ ],
+ "etiquetas": [
+  "máquina expendedora",
+  "vending",
+  "derechos del consumidor",
+  "trabajos raros",
+  "negocio vending",
+  "ganar dinero",
+  "España"
+ ],
+ "origen": "guiones/2026-12-12-maquinas-expendedoras.json"
+}

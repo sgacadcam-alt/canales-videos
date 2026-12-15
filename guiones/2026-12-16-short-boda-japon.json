@@ -1,0 +1,153 @@
+{
+ "formato": "short",
+ "titulo": "Los 30 invitados del novio eran actores de alquiler #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En una boda de Japón, los 30 invitados del novio eran actores de alquiler.",
+   "tts": "En una boda de Japón, los treinta invitados del novio eran actores de alquiler.",
+   "v": {
+    "t": "num",
+    "val": 30,
+    "fmt": "{:.0f}",
+    "small": "invitados… y todos falsos"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La familia, los amigos y los compañeros de trabajo: ninguno era real.",
+   "v": {
+    "t": "list",
+    "title": "TODOS DE MENTIRA",
+    "items": [
+     "La familia",
+     "Los amigos",
+     "Los compañeros"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Los puso una agencia de Tokio, que cobraba unos 200 dólares por invitado.",
+   "tts": "Los puso una agencia de Tokio, que cobraba unos doscientos dólares por invitado.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f} $",
+    "small": "por invitado (20.000 yenes, en 2009)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Quieres que además cante o baile? Eso son 5.000 yenes más.",
+   "tts": "¿Quieres que además cante o baile? Eso son cinco mil yenes más.",
+   "v": {
+    "t": "table",
+    "title": "LA TARIFA",
+    "rows": [
+     [
+      "Invitado",
+      "20.000 yenes"
+     ],
+     [
+      "Canta o baila",
+      "+5.000"
+     ],
+     [
+      "Da un discurso",
+      "+10.000"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y un discurso emocionado? Otros 10.000.",
+   "tts": "¿Y un discurso emocionado? Otros diez mil yenes.",
+   "v": {
+    "t": "table",
+    "title": "LA TARIFA",
+    "rows": [
+     [
+      "Invitado",
+      "20.000 yenes"
+     ],
+     [
+      "Canta o baila",
+      "+5.000"
+     ],
+     [
+      "Da un discurso",
+      "+10.000"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Antes de la boda, los actores se estudian la vida de los novios para no meter la pata.",
+   "v": {
+    "t": "big",
+    "text": "SE ESTUDIAN TU VIDA",
+    "small": "antes de la boda"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en otra agencia llevan los nombres apuntados en la mano, por si acaso.",
+   "v": {
+    "t": "big",
+    "text": "LA CHULETA",
+    "small": "los nombres, escritos en la mano"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Contratarías tú invitados falsos para quedar bien en tu boda?",
+   "v": {
+    "t": "queue",
+    "text": "¿LOS CONTRATARÍAS TÚ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y en la próxima boda fíjate bien en los invitados, porque…",
+   "tts": "Suscríbete... y en la próxima boda fíjate bien en los invitados, porque...",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Invitados de boda de alquiler en Japón: un trabajo raro y cuánto cuesta cada actor.\n¿Contratarías tú invitados falsos para tu boda? Te leo en comentarios.",
+ "fuentes": [
+  "Reuters vía Today.com (2009): Office Agents (Tokio), boda con los 30 invitados del novio falsos, 20.000 yenes por invitado (unos 200 $ de entonces), +5.000 por cantar o bailar, +10.000 por discurso",
+  "Foreign Policy (2009): los actores estudian la vida de los novios",
+  "AP (2025): en Heart Project se apuntan los nombres en la mano"
+ ],
+ "etiquetas": [
+  "Japón",
+  "boda",
+  "invitados de alquiler",
+  "trabajos raros",
+  "familia de alquiler",
+  "cuánto cuesta",
+  "curiosidades"
+ ],
+ "origen": "guiones/2026-12-14-familias-alquiler-japon.json"
+}

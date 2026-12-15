@@ -1,0 +1,127 @@
+{
+ "formato": "short",
+ "titulo": "800 $ en un día sacando pelotas de golf de un lago #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Un buzo puede ganar 800 dólares en un día sacando pelotas de golf de un lago.",
+   "tts": "Un buzo puede ganar ochocientos dólares en un día sacando pelotas de golf de un lago.",
+   "v": {
+    "t": "num",
+    "val": 800,
+    "fmt": "{:.0f} $",
+    "small": "en un buen día, sacando pelotas de golf"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Le pagan solo unos diez centavos por pelota, así que tiene que sacar unas 7.000.",
+   "tts": "Le pagan solo unos diez centavos por pelota, así que tiene que sacar unas siete mil.",
+   "v": {
+    "t": "big",
+    "text": "7.000 PELOTAS",
+    "small": "a unos 10 centavos cada una"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En una sola inmersión de dos minutos puede sacar 300.",
+   "tts": "En una sola inmersión de dos minutos puede sacar trescientas.",
+   "v": {
+    "t": "num",
+    "val": 300,
+    "fmt": "{:.0f}",
+    "small": "pelotas en dos minutos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿La pega? Trabaja a ciegas, de rodillas en el barro, entre ocho y diez horas.",
+   "v": {
+    "t": "list",
+    "title": "LA PEGA",
+    "items": [
+     "Agua turbia",
+     "De rodillas en el barro",
+     "8–10 horas al día"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y a veces no está solo: en Florida, un caimán de tres metros atacó a un buzo.",
+   "v": {
+    "t": "big",
+    "text": "UN CAIMÁN DE 3 METROS",
+    "small": "Florida, 2017"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Además, lo normal es ganar bastante menos: muchos sacan unos 200 dólares al día.",
+   "tts": "Además, lo normal es ganar bastante menos: muchos sacan unos doscientos dólares al día.",
+   "v": {
+    "t": "compare",
+    "title": "¿CUÁNTO SE GANA AL DÍA?",
+    "a": [
+     "MUCHOS",
+     "≈200 $",
+     "al día"
+    ],
+    "b": [
+     "UN BUEN DÍA",
+     "800 $",
+     "al día"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te meterías tú en un lago con caimanes por diez centavos la pelota?",
+   "v": {
+    "t": "big",
+    "text": "¿TE METERÍAS TÚ?",
+    "small": "10 centavos por pelota"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que una pelota caiga al agua, recuerda que…",
+   "tts": "Suscríbete... y la próxima vez que una pelota caiga al agua, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Buzos que sacan pelotas de golf de los lagos: un trabajo raro y cuánto se gana de verdad.\n¿Te meterías tú en un lago con caimanes por diez centavos la pelota? Te leo en comentarios.",
+ "fuentes": [
+  "Freakonomics Radio, «Used Golf Balls» (2024): 10-12 centavos por pelota, unas 7.000 pelotas y 800 $ en un buen día, 300 pelotas en 2 minutos",
+  "Departamento de Trabajo de EE. UU., BLS Career Outlook (2014): jornadas de 8-10 horas, a ciegas y de rodillas, unos 200 $ al día",
+  "WSVN (2017): ataque de un caimán de más de tres metros a un buzo en Florida"
+ ],
+ "etiquetas": [
+  "pelotas de golf",
+  "buzo",
+  "trabajos raros",
+  "cuánto se gana",
+  "golf",
+  "ganar dinero",
+  "buceo"
+ ],
+ "origen": "guiones/2026-12-13-cazadores-pelotas-golf.json"
+}
