@@ -21,8 +21,9 @@
   "publicacion": "2026-12-12T13:00 Buffer",
   "enlace": "buffer post 6b1c41c0b64bd9c0f1dd9377",
   "herramienta": "buffer",
-  "youtube": "2026-12-16T07:02 buffer 6b1c41c0b64bd9c0f1dd9377",
-  "asset": "6b1c5ebada0a39739a5149b6"
+  "youtube": "2026-12-17T07:04 buffer 6b1c41c0b64bd9c0f1dd9377",
+  "asset": "6b1c5ebada0a39739a5149b6",
+  "nota": "El 16/12 a las 07:02 Buffer dio error por el límite diario de YouTube; reprogramado al hueco k=4."
  },
  {
   "fecha": "2026-12-11",
@@ -136,8 +137,9 @@
   "publicacion": "2026-12-14T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1e78babee0e9daaed4e038",
-  "shorts": 1,
-  "youtube": "2026-12-14T07:00 buffer"
+  "shorts": 2,
+  "youtube": "2026-12-14T07:00 buffer",
+  "nota": "Dato incompleto en el vídeo: la condena de 6 meses (Reino Unido, 1.158 pelotas) fue en 2002, no en 2001, y la cárcel se anuló en apelación tras 9 días (CBS News e Irish Times, 2002)."
  },
  {
   "fecha": "2026-12-14",
@@ -163,7 +165,7 @@
   "publicacion": "2026-12-15T07:00 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b1fca56c2c4ade105466012",
-  "shorts": 1,
+  "shorts": 2,
   "youtube": "2026-12-15T07:00 buffer (hueco 0)",
   "asset": "6b1fca4629c03210ff740c08",
   "nota": "NO se publicó: Buffer dio error el 15/12 a las 07:00 (límite diario de YouTube). Vídeo y asset siguen disponibles; pendiente de que Samuel decida."
@@ -207,6 +209,48 @@
   "publicacion": "2026-12-16T21:00 Instagram + TikTok",
   "herramienta": "buffer",
   "enlace": "buffer posts IG 6b211cbd996b3ffcc03a0f17, TikTok 6b211cbe7e5f754cd63c776f",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-16",
+  "tipo": "short",
+  "titulo": "6 meses de cárcel por sacar pelotas de golf de un lago #shorts",
+  "tema": "Cazadores de pelotas de golf: el trabajo bajo el agua",
+  "archivo": "espera/2026-12-17-short-golf-carcel.mp4",
+  "guion": "guiones/2026-12-17-short-golf-carcel.json",
+  "asset": "6b226d359672e3dd30525cdb",
+  "publicacion": "2026-12-17T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b226d52afdfbdae21acc97b, TikTok 6b226d53afdfbdae21acc97c",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-16",
+  "tipo": "short",
+  "titulo": "Ganó 80.000 $ en un año por no hacer nada #shorts",
+  "tema": "Amigos y familiares de alquiler en Japón",
+  "archivo": "espera/2026-12-17-short-no-hacer-nada.mp4",
+  "guion": "guiones/2026-12-17-short-no-hacer-nada.json",
+  "asset": "6b226d361a12cf77411ec9ed",
+  "publicacion": "2026-12-17T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b226d5352fdc184d008d872, TikTok 6b226d547c08fc1f6310d69e",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-16",
+  "tipo": "short",
+  "titulo": "Fontana di Trevi: ¿quién se queda 1,86 millones? #shorts",
+  "tema": "¿Quién se queda las monedas de la Fontana di Trevi? (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-17-short-fontana-trevi.mp4",
+  "guion": "guiones/2026-12-17-short-fontana-trevi.json",
+  "asset": "6b226d375e93792054b93060",
+  "publicacion": "2026-12-17T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "buffer posts IG 6b226d548c4d6b35f80ff19c, TikTok 6b226d555ad244f848ad2845",
   "shorts": 0,
   "youtube": null
  }
