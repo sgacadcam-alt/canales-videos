@@ -1,0 +1,884 @@
+{
+ "formato": "largo",
+ "titulo": "Pagaron 525 $ por un palé de Amazon y sacaron 1.880 $",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "origen": {
+   "label": "01 · DE DÓNDE SALEN",
+   "fondo": "negro",
+   "capitulo": "De dónde salen los palés"
+  },
+  "precio": {
+   "label": "02 · CUÁNTO CUESTAN",
+   "fondo": "amarillo",
+   "capitulo": "Cuánto cuesta un palé de verdad"
+  },
+  "dentro": {
+   "label": "03 · QUÉ HAY DENTRO",
+   "fondo": "negro",
+   "capitulo": "Qué hay dentro"
+  },
+  "ganan": {
+   "label": "04 · CUÁNTO SE GANA",
+   "fondo": "amarillo",
+   "capitulo": "Cuánto se gana revendiendo"
+  },
+  "timo": {
+   "label": "05 · EL TIMO",
+   "fondo": "negro",
+   "capitulo": "El timo de los 9,99 €"
+  },
+  "peso": {
+   "label": "06 · AL PESO",
+   "fondo": "amarillo",
+   "capitulo": "Paquetes sorpresa al peso"
+  },
+  "nadie": {
+   "label": "07 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Lo que nadie cuenta"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "Una pareja pagó 525 dólares por un palé de devoluciones de Amazon… y sacó 1.880.",
+   "v": {
+    "t": "compare",
+    "title": "UN PALÉ DE AMAZON",
+    "a": [
+     "PAGARON",
+     "525 $",
+     "por el palé"
+    ],
+    "b": [
+     "VENDIERON",
+     "1.880 $",
+     "25 artículos"
+    ],
+    "show": 2
+   },
+   "tts": "Una pareja pagó quinientos veinticinco dólares por un palé de devoluciones de Ámazon... y sacó mil ochocientos ochenta."
+  },
+  {
+   "s": "gancho",
+   "sub": "Un periodista pidió una caja parecida por 195 euros… y le llegó una caja de zapatos.",
+   "v": {
+    "t": "big",
+    "text": "UNA CAJA DE ZAPATOS",
+    "small": "por 195 €"
+   },
+   "tts": "Un periodista pidió una caja parecida por ciento noventa y cinco euros... y le llegó una caja de zapatos."
+  },
+  {
+   "s": "gancho",
+   "sub": "¿Es un negocio o es un timo?",
+   "v": {
+    "t": "big",
+    "text": "¿NEGOCIO O TIMO?"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy vas a ver cuánto cuestan, cuánto se gana y cómo te la pueden colar.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Cuánto cuestan",
+     "Cuánto se gana",
+     "Cómo te la cuelan"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es... ¿Y eso da dinero?"
+  },
+  {
+   "s": "origen",
+   "sub": "En Estados Unidos se devuelve casi uno de cada cinco dólares vendidos por internet.",
+   "v": {
+    "t": "num",
+    "val": 19.3,
+    "fmt": "{:.1f} %",
+    "small": "de las ventas por internet se devuelve (EE. UU., 2025)",
+    "comma": true
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Amazon revisa cada devolución: si está como nueva, se vuelve a vender.",
+   "v": {
+    "t": "big",
+    "text": "SE REVISA TODO",
+    "small": "y si está nuevo, vuelve a la venta"
+   },
+   "tts": "Ámazon revisa cada devolución: si está como nueva, se vuelve a vender."
+  },
+  {
+   "s": "origen",
+   "sub": "El resto se vende como segunda mano, se dona o se liquida.",
+   "v": {
+    "t": "list",
+    "title": "Y SI NO ESTÁ NUEVO…",
+    "items": [
+     "Segunda mano",
+     "Se dona",
+     "Se liquida"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "¿Por qué no lo arreglan todo? Porque sale carísimo.",
+   "v": {
+    "t": "big",
+    "text": "¿POR QUÉ NO ARREGLARLO?"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Tramitar una devolución puede costar hasta el 66 % del precio original.",
+   "v": {
+    "t": "num",
+    "val": 66,
+    "fmt": "{:.0f} %",
+    "small": "del precio original, como máximo (Optoro)"
+   },
+   "tts": "Tramitar una devolución puede costar hasta el sesenta y seis por ciento del precio original."
+  },
+  {
+   "s": "origen",
+   "sub": "Por eso se juntan en palés y se venden en subastas por internet.",
+   "v": {
+    "t": "big",
+    "text": "PALÉS A SUBASTA"
+   }
+  },
+  {
+   "s": "precio",
+   "sub": "Vamos a una subasta real de Amazon en España, en octubre de 2026.",
+   "v": {
+    "t": "big",
+    "text": "UNA SUBASTA REAL",
+    "small": "España · octubre de 2026"
+   },
+   "tts": "Vamos a una subasta real de Ámazon en España, en octubre de dos mil veintiséis."
+  },
+  {
+   "s": "precio",
+   "sub": "Eran cuatro palés con 383 artículos para el coche.",
+   "v": {
+    "t": "table",
+    "title": "ARTÍCULOS DE COCHE",
+    "rows": [
+     [
+      "4 palés",
+      "383 piezas"
+     ],
+     [
+      "Valor en tienda",
+      "16.245 €"
+     ],
+     [
+      "Puja final",
+      "2.135 €"
+     ],
+     [
+      "Con comisión",
+      "2.242 €"
+     ],
+     [
+      "Por palé",
+      "560 €"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "Eran cuatro palés con trescientos ochenta y tres artículos para el coche."
+  },
+  {
+   "s": "precio",
+   "sub": "En tienda, todo aquello valía 16.245 euros.",
+   "v": {
+    "t": "table",
+    "title": "ARTÍCULOS DE COCHE",
+    "rows": [
+     [
+      "4 palés",
+      "383 piezas"
+     ],
+     [
+      "Valor en tienda",
+      "16.245 €"
+     ],
+     [
+      "Puja final",
+      "2.135 €"
+     ],
+     [
+      "Con comisión",
+      "2.242 €"
+     ],
+     [
+      "Por palé",
+      "560 €"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "En tienda, todo aquello valía dieciséis mil doscientos cuarenta y cinco euros."
+  },
+  {
+   "s": "precio",
+   "sub": "Se vendió por 2.135: un 13 % de ese valor.",
+   "v": {
+    "t": "table",
+    "title": "ARTÍCULOS DE COCHE",
+    "rows": [
+     [
+      "4 palés",
+      "383 piezas"
+     ],
+     [
+      "Valor en tienda",
+      "16.245 €"
+     ],
+     [
+      "Puja final",
+      "2.135 €"
+     ],
+     [
+      "Con comisión",
+      "2.242 €"
+     ],
+     [
+      "Por palé",
+      "560 €"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "Se vendió por dos mil ciento treinta y cinco: un trece por ciento de ese valor."
+  },
+  {
+   "s": "precio",
+   "sub": "Con la comisión, sale a unos 560 euros por palé.",
+   "v": {
+    "t": "table",
+    "title": "ARTÍCULOS DE COCHE",
+    "rows": [
+     [
+      "4 palés",
+      "383 piezas"
+     ],
+     [
+      "Valor en tienda",
+      "16.245 €"
+     ],
+     [
+      "Puja final",
+      "2.135 €"
+     ],
+     [
+      "Con comisión",
+      "2.242 €"
+     ],
+     [
+      "Por palé",
+      "560 €"
+     ]
+    ],
+    "n": 5
+   },
+   "tts": "Con la comisión, sale a unos quinientos sesenta euros por palé."
+  },
+  {
+   "s": "precio",
+   "sub": "Suena bien, pero falta sumar el transporte y el IVA.",
+   "v": {
+    "t": "big",
+    "text": "Y FALTA SUMAR…",
+    "small": "el transporte y el IVA"
+   }
+  },
+  {
+   "s": "precio",
+   "sub": "Y no puja cualquiera: necesitas un número de IVA de empresa.",
+   "v": {
+    "t": "list",
+    "title": "PARA PUJAR EN ESPAÑA",
+    "items": [
+     "NIF-IVA de empresa",
+     "Pagar en 2 días",
+     "Muelle o carretilla",
+     "Nada de domicilios"
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "precio",
+   "sub": "Además, no entregan en casas particulares.",
+   "v": {
+    "t": "list",
+    "title": "PARA PUJAR EN ESPAÑA",
+    "items": [
+     "NIF-IVA de empresa",
+     "Pagar en 2 días",
+     "Muelle o carretilla",
+     "Nada de domicilios"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "dentro",
+   "sub": "¿Y qué hay dentro? Una periodista de Yahoo Finance compró un lote para descubrirlo.",
+   "v": {
+    "t": "big",
+    "text": "¿QUÉ HAY DENTRO?",
+    "small": "la prueba de Yahoo Finance"
+   },
+   "tts": "¿Y qué hay dentro? Una periodista de Yahú Fáinans compró un lote para descubrirlo."
+  },
+  {
+   "s": "dentro",
+   "sub": "Le prometían productos por valor de 1.516 dólares.",
+   "v": {
+    "t": "compare",
+    "title": "EL LOTE DE LA PERIODISTA",
+    "a": [
+     "VALOR ANUNCIADO",
+     "1.516 $",
+     "en tienda"
+    ],
+    "b": [
+     "SU PUJA",
+     "170 $",
+     "sin el envío"
+    ],
+    "show": 1
+   },
+   "tts": "Le prometían productos por valor de mil quinientos dieciséis dólares."
+  },
+  {
+   "s": "dentro",
+   "sub": "Ganó la subasta con solo 170.",
+   "v": {
+    "t": "compare",
+    "title": "EL LOTE DE LA PERIODISTA",
+    "a": [
+     "VALOR ANUNCIADO",
+     "1.516 $",
+     "en tienda"
+    ],
+    "b": [
+     "SU PUJA",
+     "170 $",
+     "sin el envío"
+    ],
+    "show": 2
+   },
+   "tts": "Ganó la subasta con solo ciento setenta."
+  },
+  {
+   "s": "dentro",
+   "sub": "Pero el envío costó más que el propio lote: al menos 220 dólares.",
+   "v": {
+    "t": "num",
+    "val": 220,
+    "fmt": "{:.0f} $",
+    "small": "solo de envío"
+   },
+   "tts": "Pero el envío costó más que el propio lote: al menos doscientos veinte dólares."
+  },
+  {
+   "s": "dentro",
+   "sub": "Dentro había cosas buenas: una cafetera, una gofrera y un robot aspirador.",
+   "v": {
+    "t": "list",
+    "title": "59 ARTÍCULOS",
+    "items": [
+     "Cafetera y gofrera",
+     "Robot aspirador",
+     "Manta con manchas",
+     "680 bolsas de plástico"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "dentro",
+   "sub": "Pero también una manta usada, con manchas.",
+   "v": {
+    "t": "list",
+    "title": "59 ARTÍCULOS",
+    "items": [
+     "Cafetera y gofrera",
+     "Robot aspirador",
+     "Manta con manchas",
+     "680 bolsas de plástico"
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "dentro",
+   "sub": "Y 680 bolsas de plástico negras.",
+   "v": {
+    "t": "list",
+    "title": "59 ARTÍCULOS",
+    "items": [
+     "Cafetera y gofrera",
+     "Robot aspirador",
+     "Manta con manchas",
+     "680 bolsas de plástico"
+    ],
+    "n": 4
+   },
+   "tts": "Y seiscientas ochenta bolsas de plástico negras."
+  },
+  {
+   "s": "dentro",
+   "sub": "Tras una semana vendiendo, seguía muy lejos de recuperar su dinero.",
+   "v": {
+    "t": "big",
+    "text": "UNA SEMANA DESPUÉS",
+    "small": "lejos de recuperar el dinero"
+   }
+  },
+  {
+   "s": "ganan",
+   "sub": "Entonces, ¿quién gana dinero con esto?",
+   "v": {
+    "t": "queue",
+    "text": "¿QUIÉN GANA DINERO?"
+   }
+  },
+  {
+   "s": "ganan",
+   "sub": "Volvamos a la pareja del principio, los McCauley, de Michigan.",
+   "v": {
+    "t": "big",
+    "text": "LOS McCAULEY",
+    "small": "Michigan · compran palés desde 2020"
+   },
+   "tts": "Volvamos a la pareja del principio... los Macóley, de Míchigan."
+  },
+  {
+   "s": "ganan",
+   "sub": "De aquel palé vendieron 25 artículos por 1.880 dólares.",
+   "v": {
+    "t": "table",
+    "title": "UN PALÉ DE AMAZON",
+    "rows": [
+     [
+      "Pagaron",
+      "525 $"
+     ],
+     [
+      "Vendieron 25 cosas",
+      "1.880 $"
+     ],
+     [
+      "Sin vender",
+      "19 cosas"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "De aquel palé vendieron veinticinco artículos por mil ochocientos ochenta dólares."
+  },
+  {
+   "s": "ganan",
+   "sub": "Pero otros 19 seguían sin vender, algunos demasiado rotos.",
+   "v": {
+    "t": "table",
+    "title": "UN PALÉ DE AMAZON",
+    "rows": [
+     [
+      "Pagaron",
+      "525 $"
+     ],
+     [
+      "Vendieron 25 cosas",
+      "1.880 $"
+     ],
+     [
+      "Sin vender",
+      "19 cosas"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "Pero otros diecinueve seguían sin vender, algunos demasiado rotos."
+  },
+  {
+   "s": "ganan",
+   "sub": "Y ese reportaje no cuenta los envíos, las comisiones ni las horas de trabajo.",
+   "v": {
+    "t": "big",
+    "text": "¿Y LOS GASTOS?",
+    "small": "envíos, comisiones y horas, sin contar"
+   }
+  },
+  {
+   "s": "ganan",
+   "sub": "Otro revendedor, en Nueva York, daba números más modestos.",
+   "v": {
+    "t": "big",
+    "text": "NÚMEROS MÁS MODESTOS",
+    "small": "Naveed Ahmed · Nueva York, 2019"
+   }
+  },
+  {
+   "s": "ganan",
+   "sub": "Ganaba entre 150 y 200 dólares por palé.",
+   "v": {
+    "t": "big",
+    "text": "150–200 $",
+    "small": "de beneficio por palé"
+   },
+   "tts": "Ganaba entre ciento cincuenta y doscientos dólares por palé."
+  },
+  {
+   "s": "ganan",
+   "sub": "Y pagaba 900 dólares al mes por un trastero para guardarlos.",
+   "v": {
+    "t": "num",
+    "val": 900,
+    "fmt": "{:.0f} $",
+    "small": "al mes de trastero"
+   },
+   "tts": "Y pagaba novecientos dólares al mes por un trastero para guardarlos."
+  },
+  {
+   "s": "ganan",
+   "sub": "Haz la cuenta: son cinco o seis palés al mes solo para cubrir el trastero.",
+   "v": {
+    "t": "big",
+    "text": "5 O 6 PALÉS AL MES",
+    "small": "solo para el trastero · cálculo propio"
+   }
+  },
+  {
+   "s": "timo",
+   "sub": "Y ahora, la parte fea: los palés que no existen.",
+   "v": {
+    "t": "big",
+    "text": "PALÉS QUE NO EXISTEN"
+   }
+  },
+  {
+   "s": "timo",
+   "sub": "En 2024, en Facebook, se anunciaban palés de Amazon por 9,99 euros.",
+   "v": {
+    "t": "num",
+    "val": 9.99,
+    "fmt": "{:.2f} €",
+    "small": "el anuncio falso de Facebook (2024)",
+    "comma": true
+   },
+   "tts": "En dos mil veinticuatro, en Féisbuk, se anunciaban palés de Ámazon por nueve con noventa y nueve euros."
+  },
+  {
+   "s": "timo",
+   "sub": "La web imitaba a Amazon, pero solo quería los datos de tu tarjeta.",
+   "v": {
+    "t": "big",
+    "text": "QUERÍAN TU TARJETA",
+    "small": "aviso de Maldita.es"
+   },
+   "tts": "La web imitaba a Ámazon, pero solo quería los datos de tu tarjeta."
+  },
+  {
+   "s": "timo",
+   "sub": "¿Y el periodista de la caja de zapatos? Le habían prometido 40 productos de tecnología.",
+   "v": {
+    "t": "big",
+    "text": "40 PRODUCTOS",
+    "small": "de tecnología, prometía la web"
+   },
+   "tts": "¿Y el periodista de la caja de zapatos? Le habían prometido cuarenta productos de tecnología."
+  },
+  {
+   "s": "timo",
+   "sub": "Valorados, según la web, en 1.178 euros.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE PROMETÍAN",
+    "a": [
+     "PRECIO",
+     "195 €",
+     "40 productos"
+    ],
+    "b": [
+     "VALOR",
+     "1.178 €",
+     "según la web"
+    ],
+    "show": 2
+   },
+   "tts": "Valorados, según la web, en mil ciento setenta y ocho euros."
+  },
+  {
+   "s": "timo",
+   "sub": "Por suerte, era contra reembolso: devolvió el paquete y no pagó nada.",
+   "v": {
+    "t": "big",
+    "text": "NO PAGÓ NADA",
+    "small": "era contra reembolso"
+   }
+  },
+  {
+   "s": "timo",
+   "sub": "Desconfía si el precio es de risa o si te llega por un anuncio en redes sociales.",
+   "v": {
+    "t": "list",
+    "title": "SEÑALES DE TIMO",
+    "items": [
+     "Precio de risa",
+     "Anuncio en redes",
+     "Web recién creada",
+     "Contacto por Gmail"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "timo",
+   "sub": "Y también si la web es nueva o solo contesta desde un correo gratuito.",
+   "v": {
+    "t": "list",
+    "title": "SEÑALES DE TIMO",
+    "items": [
+     "Precio de risa",
+     "Anuncio en redes",
+     "Web recién creada",
+     "Contacto por Gmail"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "peso",
+   "sub": "En España hay una versión en pequeño: los paquetes sorpresa al peso.",
+   "v": {
+    "t": "big",
+    "text": "PAQUETES AL PESO",
+    "small": "la versión en pequeño"
+   }
+  },
+  {
+   "s": "peso",
+   "sub": "En Málaga, el kilo costaba 15 euros.",
+   "v": {
+    "t": "compare",
+    "title": "UN KILO DE SORPRESA (2025)",
+    "a": [
+     "MÁLAGA",
+     "15 €",
+     "el kilo"
+    ],
+    "b": [
+     "BARCELONA",
+     "24,75 €",
+     "el kilo, hasta 2 kg"
+    ],
+    "show": 1
+   },
+   "tts": "En Málaga, el kilo costaba quince euros."
+  },
+  {
+   "s": "peso",
+   "sub": "En Barcelona, casi 25.",
+   "v": {
+    "t": "compare",
+    "title": "UN KILO DE SORPRESA (2025)",
+    "a": [
+     "MÁLAGA",
+     "15 €",
+     "el kilo"
+    ],
+    "b": [
+     "BARCELONA",
+     "24,75 €",
+     "el kilo, hasta 2 kg"
+    ],
+    "show": 2
+   },
+   "tts": "En Barcelona, casi veinticinco."
+  },
+  {
+   "s": "peso",
+   "sub": "La norma es siempre la misma: primero pagas y después abres.",
+   "v": {
+    "t": "big",
+    "text": "PRIMERO PAGAS, LUEGO ABRES"
+   }
+  },
+  {
+   "s": "peso",
+   "sub": "Te puede tocar un dron… o un tornillo.",
+   "v": {
+    "t": "queue",
+    "text": "¿UN DRON O UN TORNILLO?"
+   },
+   "tts": "Te puede tocar un dron... o un tornillo."
+  },
+  {
+   "s": "nadie",
+   "sub": "Lo que nadie cuenta es que el trabajo empieza cuando llega el palé.",
+   "v": {
+    "t": "big",
+    "text": "AHÍ EMPIEZA EL TRABAJO"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Hay que probar cada cosa, hacerle fotos, anunciarla y enviarla.",
+   "v": {
+    "t": "list",
+    "title": "PIEZA A PIEZA",
+    "items": [
+     "Probar cada cosa",
+     "Hacer las fotos",
+     "Publicar el anuncio",
+     "Enviarlo"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Si algo no funciona, no hay garantía ni devolución.",
+   "v": {
+    "t": "big",
+    "text": "SIN GARANTÍA",
+    "small": "y sin devolución"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y la basura también es tuya: te toca a ti deshacerte de ella.",
+   "v": {
+    "t": "big",
+    "text": "LA BASURA ES TUYA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Además, comprar para revender es una actividad económica, con su alta y sus impuestos.",
+   "v": {
+    "t": "big",
+    "text": "ALTA, IVA E IRPF",
+    "small": "comprar para revender es actividad económica"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y si pasas de 30 ventas o 2.000 euros al año, la plataforma avisa a Hacienda.",
+   "v": {
+    "t": "big",
+    "text": "HACIENDA SE ENTERA",
+    "small": "desde 30 ventas o 2.000 € al año"
+   },
+   "tts": "Y si pasas de treinta ventas o dos mil euros al año, la plataforma avisa a Hacienda."
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿negocio o timo? Puede ser las dos cosas.",
+   "v": {
+    "t": "big",
+    "text": "LAS DOS COSAS"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Con empresa y almacén puede salir; un palé suelto es una lotería.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "Con empresa, puede",
+     "Un palé suelto: lotería",
+     "A 9,99 €: timo"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Y tú? ¿Pagarías 500 euros por un palé sin saber qué hay dentro?",
+   "v": {
+    "t": "queue",
+    "text": "¿PAGARÍAS 500 €?"
+   },
+   "tts": "¿Y tú? ¿Pagarías quinientos euros por un palé sin saber qué hay dentro?"
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "PALÉS DE AMAZON",
+  "titulo": "¿NEGOCIO O TIMO?",
+  "pegatina": "1.880 $",
+  "pegatina_sub": "DE UN PALÉ"
+ },
+ "descripcion": "Palés de devoluciones de Amazon: ¿negocio o timo? Cuánto cuestan de verdad en España, cuánto se gana revendiendo y cómo reconocer las estafas. Trabajos raros y negocios con números reales.\n\n¿Pagarías tú 500 € por un palé sin saber qué hay dentro? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?\n\n#trabajosraros #ganardinero #amazon #devoluciones #reventa",
+ "fuentes": [
+  "NBC Chicago / CNBC Make It (2022): los McCauley, palé de Amazon de 525 $, 25 artículos vendidos por 1.880 $ y 19 sin vender; compran palés desde diciembre de 2020",
+  "SellerSonar (30 de octubre de 2026): subasta de Amazon en B-Stock en España, 4 palés, 383 piezas de automoción, 16.245 € de valor, puja final de 2.135 € y 2.241,75 € con comisión; requisitos para pujar. Los 560 € por palé son un cálculo propio",
+  "Yahoo Finance, vía AOL: lote de 1.516 $ ganado por 170 $, envío, 59 artículos y resultado tras una semana",
+  "Marketplace (2019): Naveed Ahmed, 150–200 $ de beneficio por palé y 900 $ al mes de trastero. Los 5–6 palés son un cálculo propio",
+  "National Retail Federation (2025): el 19,3 % de las ventas por internet en EE. UU. se devuelve (estimación)",
+  "NBC Bay Area / CNBC (2022): tramitar una devolución puede costar hasta el 66 % del precio (Optoro)",
+  "Maldita.es (2023): qué hace Amazon con las devoluciones y riesgos de los lotes sin garantía ni devolución, según expertos de la UOC",
+  "Maldita.es (2024): el falso palé de Amazon a 9,99 € en Facebook",
+  "Genbeta (2024): la caja de 195 € y las señales de alarma",
+  "El Español Málaga (2025) y Metrópoli Abierta (2025): paquetes sorpresa al peso en Málaga y Barcelona",
+  "OCU: las plataformas informan a Hacienda a partir de 30 ventas o 2.000 € al año",
+  "Merca2 (2026): comprar para revender es actividad económica"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "palés de Amazon",
+  "devoluciones de Amazon",
+  "cuánto se gana",
+  "lotes de devoluciones",
+  "revender",
+  "estafas",
+  "paquetes sorpresa",
+  "negocios raros"
+ ]
+}
