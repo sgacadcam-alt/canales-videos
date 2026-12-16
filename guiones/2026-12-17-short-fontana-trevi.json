@@ -1,0 +1,129 @@
+{
+ "formato": "short",
+ "titulo": "Fontana di Trevi: ¿quién se queda 1,86 millones? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Los turistas tiraron casi 2 millones de euros a esta fuente en un solo año.",
+   "tts": "Los turistas tiraron casi dos millones de euros a esta fuente en un solo año.",
+   "v": {
+    "t": "num",
+    "val": 1.86,
+    "fmt": "{:.2f} M€",
+    "comma": true,
+    "small": "en monedas, solo en 2025"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Es la Fontana di Trevi, en Roma, y salen a unos 5.000 euros al día.",
+   "tts": "Es la Fontana de Trevi, en Roma, y salen a unos cinco mil euros al día.",
+   "v": {
+    "t": "big",
+    "text": "5.000 € AL DÍA",
+    "small": "de media · Fontana di Trevi"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "¿Quién se los queda? Son del Ayuntamiento, pero van a Cáritas de Roma.",
+   "v": {
+    "t": "big",
+    "text": "VAN A CÁRITAS",
+    "small": "por acuerdo con el Ayuntamiento"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Ayudan a pagar comedores sociales, que sirvieron más de 310.000 comidas en un año.",
+   "tts": "Ayudan a pagar comedores sociales, que sirvieron más de trescientas diez mil comidas en un año.",
+   "v": {
+    "t": "big",
+    "text": "310.000 COMIDAS",
+    "small": "en los comedores sociales, en 2025"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y entre las monedas han salido pulseras, gafas y hasta dentaduras postizas.",
+   "v": {
+    "t": "list",
+    "title": "TAMBIÉN APARECEN",
+    "items": [
+     "Pulseras",
+     "Gafas",
+     "Dentaduras"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Durante 34 años, un hombre las pescó con un imán: a veces, 1.000 dólares en 15 minutos.",
+   "tts": "Durante treinta y cuatro años, un hombre las pescó con un imán: a veces, mil dólares en quince minutos.",
+   "v": {
+    "t": "big",
+    "text": "EL HOMBRE DEL IMÁN",
+    "small": "de 1968 a 2002 · hasta 1.000 $ en 15 min"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Le pusieron 583 multas de 160 euros… y no pagó ninguna.",
+   "tts": "Le pusieron quinientas ochenta y tres multas de ciento sesenta euros, y no pagó ninguna.",
+   "v": {
+    "t": "num",
+    "val": 583,
+    "fmt": "{:.0f} MULTAS",
+    "small": "de 160 € · hasta 2011"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Y tú, ¿has tirado alguna moneda a una fuente? ¿Se cumplió el deseo?",
+   "v": {
+    "t": "queue",
+    "text": "¿SE CUMPLIÓ TU DESEO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y cuando pidas tu deseo en Roma, recuerda que…",
+   "tts": "Suscríbete... y cuando pidas tu deseo en Roma, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Monedas de la Fontana di Trevi: cuánto dinero se recoge al año y quién se lo queda de verdad.\n¿Has tirado alguna moneda a una fuente? ¿Se cumplió el deseo? Te leo en comentarios.",
+ "fuentes": [
+  "7Colli y Sbircia la Notizia (12/11/2026), con datos de Cáritas de Roma: 1,86 millones de euros en 2025, monedas propiedad de Roma Capitale destinadas a Cáritas, 310.565 comidas en 2025",
+  "Cálculo propio: 1,86 millones / 365 días = unos 5.100 euros al día",
+  "Geopop (2025): pulseras, gafas y dentaduras en la fuente",
+  "The Irish Times (2002) y Ara (2024): un hombre recogió monedas con un imán de 1968 a 2002, a veces más de 1.000 $ en 15 minutos",
+  "Il Post (2011): 583 multas de 160 euros desde 2006, ninguna pagada"
+ ],
+ "etiquetas": [
+  "Fontana di Trevi",
+  "Roma",
+  "monedas",
+  "trabajos raros",
+  "curiosidades",
+  "cuánto dinero",
+  "Italia"
+ ],
+ "tema": "¿Quién se queda las monedas de la Fontana di Trevi?"
+}

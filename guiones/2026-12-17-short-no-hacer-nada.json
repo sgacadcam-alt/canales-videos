@@ -1,0 +1,136 @@
+{
+ "formato": "short",
+ "titulo": "Ganó 80.000 $ en un año por no hacer nada #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Este japonés ganó unos 80.000 dólares en un año por no hacer nada.",
+   "tts": "Este japonés ganó unos ochenta mil dólares en un año por no hacer nada.",
+   "v": {
+    "t": "big",
+    "text": "80.000 $ EN UN AÑO",
+    "small": "por no hacer nada · CNBC, 2025"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se llama Shoji Morimoto y se alquila: te acompaña, te escucha… y ya está.",
+   "tts": "Se llama Shoyi Morimoto y se alquila: te acompaña, te escucha, y ya está.",
+   "v": {
+    "t": "list",
+    "title": "QUÉ HACE POR TI",
+    "items": [
+     "Te acompaña",
+     "Te escucha",
+     "Y ya está"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En su oficina lo despidieron, y su jefe le reprochaba justo eso: que no hacía nada.",
+   "v": {
+    "t": "big",
+    "text": "DESPEDIDO",
+    "small": "su jefe decía que no hacía nada"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una clienta lo quiso cerca, en un café, mientras entregaba los papeles del divorcio.",
+   "v": {
+    "t": "big",
+    "text": "UN DIVORCIO",
+    "small": "él, sentado en el mismo café"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Otro encargo fue pasar 17 horas en tren: trece vueltas a la misma línea de Tokio.",
+   "tts": "Otro encargo fue pasar diecisiete horas en tren: trece vueltas a la misma línea de Tokio.",
+   "v": {
+    "t": "num",
+    "val": 17,
+    "fmt": "{:.0f} HORAS",
+    "small": "en tren · 13 vueltas a la misma línea"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Cobraba de 65 a 195 dólares por sesión, y recibía unas mil peticiones al año.",
+   "tts": "Cobraba de sesenta y cinco a ciento noventa y cinco dólares por sesión, y recibía unas mil peticiones al año.",
+   "v": {
+    "t": "table",
+    "title": "LA TARIFA",
+    "rows": [
+     [
+      "Sesión",
+      "2–3 horas"
+     ],
+     [
+      "Precio",
+      "65–195 $"
+     ],
+     [
+      "Peticiones",
+      "1.000 al año"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿La pega? Ahora cada cliente paga lo que quiere, y ni él sabe si podrá seguir así.",
+   "v": {
+    "t": "big",
+    "text": "PAGA LO QUE QUIERAS",
+    "small": "desde finales de 2024"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías para que alguien te acompañe sin decir nada?",
+   "v": {
+    "t": "queue",
+    "text": "¿PAGARÍAS POR COMPAÑÍA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que te llamen vago, cuéntales que…",
+   "tts": "Suscríbete... y la próxima vez que te llamen vago, cuéntales que...",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "El hombre que se alquila para no hacer nada en Japón: un trabajo raro y cuánto gana de verdad.\n¿Pagarías tú por que alguien te acompañe sin decir nada? Te leo en comentarios.",
+ "fuentes": [
+  "CNBC Make It, vía NBC Connecticut (06/01/2025): unos 80.000 $ en un año, unas 1.000 peticiones al año, 10.000-30.000 yenes (65-195 $) por sesión de 2-3 horas, 17 horas y 13 vueltas en la línea Yamanote, divorcio en el café, despido y pago voluntario desde finales de 2024"
+ ],
+ "etiquetas": [
+  "Japón",
+  "Shoji Morimoto",
+  "trabajos raros",
+  "cobrar por no hacer nada",
+  "cuánto se gana",
+  "curiosidades",
+  "ganar dinero"
+ ],
+ "origen": "guiones/2026-12-14-familias-alquiler-japon.json"
+}

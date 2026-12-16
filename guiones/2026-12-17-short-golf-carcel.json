@@ -1,0 +1,118 @@
+{
+ "formato": "short",
+ "titulo": "6 meses de cárcel por sacar pelotas de golf de un lago #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "A este hombre le cayeron seis meses de cárcel por sacar pelotas de golf de un lago.",
+   "v": {
+    "t": "num",
+    "val": 6,
+    "fmt": "{:.0f} MESES",
+    "small": "de cárcel… por pelotas de golf"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La policía inglesa lo pilló con 1.158 pelotas metidas en dos sacos.",
+   "tts": "La policía inglesa lo pilló con mil ciento cincuenta y ocho pelotas metidas en dos sacos.",
+   "v": {
+    "t": "big",
+    "text": "1.158 PELOTAS",
+    "small": "en dos sacos · Inglaterra"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Él decía que no robaba nada: que una pelota perdida no es de nadie.",
+   "v": {
+    "t": "big",
+    "text": "«NO SON DE NADIE»",
+    "small": "su defensa en el juicio"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Llevaba diez años en el negocio, y vendía cada pelota por 15 peniques.",
+   "tts": "Llevaba diez años en el negocio, y vendía cada pelota por quince peniques.",
+   "v": {
+    "t": "num",
+    "val": 15,
+    "fmt": "{:.0f} PENIQUES",
+    "small": "por cada pelota"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Con eso ganaba unas 15.000 libras al año, y hasta las declaraba a Hacienda.",
+   "tts": "Con eso ganaba unas quince mil libras al año, y hasta las declaraba a Hacienda.",
+   "v": {
+    "t": "big",
+    "text": "15.000 £ AL AÑO",
+    "small": "declaradas a Hacienda, según él"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "El caso llegó al Parlamento, y en un mes otro tribunal le quitó la cárcel.",
+   "v": {
+    "t": "big",
+    "text": "PENA DESPROPORCIONADA",
+    "small": "tribunal de apelación de Londres, 2002"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Eso sí: ya había pasado nueve días entre rejas.",
+   "v": {
+    "t": "num",
+    "val": 9,
+    "fmt": "{:.0f} DÍAS",
+    "small": "entre rejas"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú qué crees? ¿Una pelota perdida es de quien la encuentra?",
+   "v": {
+    "t": "queue",
+    "text": "¿DE QUIÉN ES LA PELOTA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y si ves una pelota en un lago, piénsatelo, porque…",
+   "tts": "Suscríbete... y si ves una pelota en un lago, piénsatelo, porque...",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Seis meses de cárcel por sacar pelotas de golf de un lago: un trabajo raro, cuánto se gana y dónde está el límite de la ley.\n¿Una pelota perdida es de quien la encuentra? Te leo en comentarios.",
+ "fuentes": [
+  "CBS News (20/05/2002): 1.158 pelotas del lago del club de golf Whetstone, diez años en el negocio, 15 peniques por pelota, unas 15.000 libras al año, nueve días en prisión, caso llevado a los Comunes, pena sustituida en apelación por desproporcionada",
+  "The Irish Times (21/05/2002): seis meses de cárcel anulados en apelación y cambiados por dos años de libertad condicional, dos sacos de pelotas"
+ ],
+ "etiquetas": [
+  "pelotas de golf",
+  "trabajos raros",
+  "cuánto se gana",
+  "golf",
+  "Inglaterra",
+  "curiosidades",
+  "ganar dinero"
+ ],
+ "origen": "guiones/2026-12-13-cazadores-pelotas-golf.json"
+}
