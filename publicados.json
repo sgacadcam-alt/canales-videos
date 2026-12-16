@@ -253,5 +253,20 @@
   "enlace": "buffer posts IG 6b226d548c4d6b35f80ff19c, TikTok 6b226d555ad244f848ad2845",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-16",
+  "tipo": "largo",
+  "titulo": "Pagaron 525 $ por un palé de Amazon y sacaron 1.880 $",
+  "tema": "Palés de devoluciones de Amazon: ¿negocio o timo?",
+  "archivo": "espera/2026-12-16-pales-devoluciones-amazon.mp4",
+  "guion": "guiones/2026-12-16-pales-devoluciones-amazon.json",
+  "asset": "6b22efcb3aa6bed17a6c6691",
+  "publicacion": null,
+  "herramienta": "buffer",
+  "enlace": null,
+  "shorts": 0,
+  "youtube": null,
+  "nota": "NO programado: Buffer rechazó el hueco LARGO del 17/12 a las 19:05 («maximum number of posts YouTube allows in a day (1)») porque ya está el Short de las 07:04. Vídeo y asset listos; pendiente de que Samuel decida."
  }
 ]
