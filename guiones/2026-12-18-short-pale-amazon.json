@@ -1,0 +1,147 @@
+{
+ "formato": "short",
+ "titulo": "Pagó 170 $ por un lote de Amazon de 1.516 $: ¿y dentro? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Una periodista pagó 170 dólares por un lote de Amazon valorado en 1.516.",
+   "tts": "Una periodista pagó ciento setenta dólares por un lote de Amazon valorado en mil quinientos dieciséis.",
+   "v": {
+    "t": "compare",
+    "title": "UN LOTE DE AMAZON",
+    "a": [
+     "VALOR ANUNCIADO",
+     "1.516 $",
+     "en tienda"
+    ],
+    "b": [
+     "LO QUE PUJÓ",
+     "170 $",
+     "y ganó la subasta"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La primera sorpresa fue el envío: 220 dólares, más que el propio lote.",
+   "tts": "La primera sorpresa fue el envío: doscientos veinte dólares, más que el propio lote.",
+   "v": {
+    "t": "num",
+    "val": 220,
+    "fmt": "{:.0f} $",
+    "small": "solo de envío"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Eran seis cajas gigantes de devoluciones, con cafetera, gofrera y robot aspirador.",
+   "v": {
+    "t": "list",
+    "title": "EN LAS CAJAS HABÍA…",
+    "items": [
+     "Una cafetera",
+     "Una gofrera",
+     "Un robot aspirador"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero también una manta usada, con manchas.",
+   "v": {
+    "t": "big",
+    "text": "UNA MANTA USADA",
+    "small": "con manchas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y 680 bolsas de plástico negras.",
+   "tts": "Y seiscientas ochenta bolsas de plástico negras.",
+   "v": {
+    "t": "num",
+    "val": 680,
+    "fmt": "{:.0f}",
+    "small": "bolsas de plástico negras"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una máquina de jardín llegó con tierra y hojas del patio de otra persona.",
+   "v": {
+    "t": "big",
+    "text": "CON TIERRA Y HOJAS",
+    "small": "del patio de otra persona"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tras una semana vendiendo, seguía muy lejos de recuperar sus 390 dólares.",
+   "tts": "Tras una semana vendiendo, seguía muy lejos de recuperar sus trescientos noventa dólares.",
+   "v": {
+    "t": "table",
+    "title": "LA CUENTA",
+    "rows": [
+     [
+      "El lote",
+      "170 $"
+     ],
+     [
+      "El envío",
+      "220 $"
+     ],
+     [
+      "Total",
+      "390 $"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te la jugarías tú con un lote de devoluciones?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE LA JUGARÍAS TÚ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y antes de pujar por un chollo, recuerda que…",
+   "tts": "Suscríbete... y antes de pujar por un chollo, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Palés y lotes de devoluciones de Amazon: cuánto cuestan y qué llega de verdad en las cajas.\n¿Te la jugarías tú con un lote de devoluciones? Te leo en comentarios.",
+ "fuentes": [
+  "Yahoo Finance, vía AOL (Krystal Hu): lote de Liquidation.com valorado en 1.516 $ ganado por 170 $, 220 $ de envío (390 $ en total), seis cajas y 59 artículos, 680 bolsas de plástico, manta con manchas, cultivadora con tierra y hojas, lejos de recuperar el dinero tras una semana"
+ ],
+ "etiquetas": [
+  "Amazon",
+  "palés de devoluciones",
+  "lotes de Amazon",
+  "cuánto se gana",
+  "negocios raros",
+  "curiosidades",
+  "ganar dinero"
+ ],
+ "origen": "guiones/2026-12-16-pales-devoluciones-amazon.json"
+}

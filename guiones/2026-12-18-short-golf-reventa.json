@@ -1,0 +1,138 @@
+{
+ "formato": "short",
+ "titulo": "Pelotas de golf perdidas: de 12 centavos a 2 dólares #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Estas pelotas de golf salen del fondo de un lago, y se venden a dos dólares.",
+   "v": {
+    "t": "num",
+    "val": 2,
+    "fmt": "{:.0f} $",
+    "small": "por pelota, sacada de un lago"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Al buzo que la saca le pagan unos 12 centavos, y al campo de golf, otros 12.",
+   "tts": "Al buzo que la saca le pagan unos doce centavos, y al campo de golf, otros doce.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE CUESTA",
+    "rows": [
+     [
+      "El buzo",
+      "10–12 centavos"
+     ],
+     [
+      "El campo",
+      "12 centavos"
+     ],
+     [
+      "Se vende por",
+      "2 $"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En cada visita a un campo salen entre 20.000 y 40.000 pelotas.",
+   "tts": "En cada visita a un campo salen entre veinte mil y cuarenta mil pelotas.",
+   "v": {
+    "t": "big",
+    "text": "20.000–40.000",
+    "small": "pelotas en cada visita"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y cómo las limpian? Con una máquina de lavar patatas.",
+   "v": {
+    "t": "big",
+    "text": "UNA LAVADORA DE PATATAS"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Lava 4.000 pelotas en cinco minutos.",
+   "tts": "Lava cuatro mil pelotas en cinco minutos.",
+   "v": {
+    "t": "big",
+    "text": "4.000 PELOTAS",
+    "small": "limpias en cinco minutos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Luego hay que clasificarlas: una sola marca puede tener hasta veinte modelos.",
+   "v": {
+    "t": "big",
+    "text": "HASTA 20 MODELOS",
+    "small": "de una sola marca"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿La pega? Solo una de cada cinco sale perfecta. Las demás van al por mayor, más baratas.",
+   "v": {
+    "t": "compare",
+    "title": "¿CÓMO SALEN DEL LAGO?",
+    "a": [
+     "PERFECTAS",
+     "1 de 5",
+     "a unos 2 $"
+    ],
+    "b": [
+     "EL RESTO",
+     "4 de 5",
+     "al por mayor"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Jugarías tú con una pelota rescatada de un lago?",
+   "v": {
+    "t": "queue",
+    "text": "¿JUGARÍAS CON ELLA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que pierdas una pelota, recuerda que…",
+   "tts": "Suscríbete... y la próxima vez que pierdas una pelota, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Pelotas de golf recuperadas de lagos: cómo funciona el negocio y cuánto se gana con cada una.\n¿Jugarías tú con una pelota rescatada de un lago? Te leo en comentarios.",
+ "fuentes": [
+  "Freakonomics, The Economics of Everyday Things, «Used Golf Balls»: BallHawker (Florida) paga 10–12 centavos por pelota al buzo y 12 al campo, 20.000–40.000 pelotas por visita, máquina de lavar patatas (4.000 en cinco minutos), hasta 20 modelos por marca, un 20 % en perfecto estado, unos 2 $ las de gama alta y el resto al por mayor"
+ ],
+ "etiquetas": [
+  "pelotas de golf",
+  "golf",
+  "trabajos raros",
+  "negocios raros",
+  "cuánto se gana",
+  "reventa",
+  "curiosidades"
+ ],
+ "origen": "guiones/2026-12-13-cazadores-pelotas-golf.json"
+}

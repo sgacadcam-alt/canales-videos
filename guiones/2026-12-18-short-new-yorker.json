@@ -1,0 +1,122 @@
+{
+ "formato": "short",
+ "titulo": "Una familia de alquiler engañó a The New Yorker #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "La revista The New Yorker ganó un premio con una historia… y tres protagonistas mentían.",
+   "tts": "La revista De Niu Yórker ganó un premio con una historia, y tres protagonistas mentían.",
+   "v": {
+    "t": "big",
+    "text": "GANÓ UN PREMIO…",
+    "small": "y tres protagonistas mentían"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Iba de una agencia japonesa que alquila padres por unos 130 dólares la hora.",
+   "tts": "Iba de una agencia japonesa que alquila padres por unos ciento treinta dólares la hora.",
+   "v": {
+    "t": "num",
+    "val": 130,
+    "fmt": "{:.0f} $",
+    "small": "la hora por un padre de alquiler (2017)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La protagonista era una madre soltera que había alquilado un padre para su hija.",
+   "v": {
+    "t": "big",
+    "text": "UNA MADRE SOLTERA",
+    "small": "con un padre alquilado para su hija"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero no estaba soltera: era la esposa del dueño de la agencia.",
+   "v": {
+    "t": "big",
+    "text": "ERA LA ESPOSA DEL DUEÑO"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y el viudo solitario que alquilaba una familia? También estaba casado.",
+   "v": {
+    "t": "list",
+    "title": "LA REALIDAD",
+    "items": [
+     "Madre soltera: casada",
+     "Viudo: casado",
+     "Nombres: falsos"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La televisión pública japonesa también cayó: un empleado se hizo pasar por cliente.",
+   "v": {
+    "t": "big",
+    "text": "LA TELE TAMBIÉN CAYÓ",
+    "small": "NHK: un empleado hizo de cliente"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2021, la revista devolvió el premio. No había pasado nunca desde 1966.",
+   "tts": "En dos mil veintiuno, la revista devolvió el premio. No había pasado nunca desde mil novecientos sesenta y seis.",
+   "v": {
+    "t": "big",
+    "text": "PREMIO DEVUELTO",
+    "small": "la primera vez desde 1966"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te fiarías tú de una agencia de familias de alquiler?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE FIARÍAS TÚ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y no te creas todo lo que te cuentan, porque…",
+   "tts": "Suscríbete... y no te creas todo lo que te cuentan, porque...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Familias de alquiler en Japón: el negocio raro que engañó a una de las revistas más famosas del mundo.\n¿Te fiarías tú de una agencia que alquila familias? Te leo en comentarios.",
+ "fuentes": [
+  "The New Republic (2020): nota de The New Yorker sobre su reportaje de 2018; la madre soltera estaba casada con el dueño de Family Romance, el viudo también estaba casado y ninguno dio su nombre real; la NHK confirmó que un empleado se hizo pasar por cliente",
+  "Newsmax, con datos de The Wall Street Journal (25/01/2021): la revista devolvió el National Magazine Award de 2019, primera vez desde que se crearon en 1966",
+  "Business Insider (2017): 132 $ la hora por un padre de alquiler"
+ ],
+ "etiquetas": [
+  "Japón",
+  "familia de alquiler",
+  "The New Yorker",
+  "trabajos raros",
+  "negocios raros",
+  "curiosidades",
+  "cuánto cuesta"
+ ],
+ "origen": "guiones/2026-12-14-familias-alquiler-japon.json"
+}
