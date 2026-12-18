@@ -225,7 +225,8 @@
   "herramienta": "buffer",
   "enlace": "buffer posts IG 6b226d52afdfbdae21acc97b, TikTok 6b226d53afdfbdae21acc97c",
   "shorts": 0,
-  "youtube": null
+  "youtube": "2026-12-19T07:08+01:00 buffer 6b250aa6d38ef6b53932b7fb",
+  "nota": "El 18/12 Buffer rechazó el hueco SHORT de las 19:07 («maximum number of posts YouTube allows in a day (1)»: ya había salido el Short de las 07:06), así que ese hueco quedó vacío y este Short (el que más visualizaciones sumaba: 109 en Instagram) fue al hueco del 19/12 07:08."
  },
  {
   "fecha": "2026-12-16",
@@ -266,7 +267,7 @@
   "publicacion": null,
   "herramienta": "buffer",
   "enlace": null,
-  "shorts": 1,
+  "shorts": 2,
   "youtube": null,
   "nota": "NO programado: Buffer rechazó el hueco LARGO del 17/12 a las 19:05 («maximum number of posts YouTube allows in a day (1)») porque ya está el Short de las 07:04. Vídeo y asset listos; pendiente de que Samuel decida."
  },
@@ -311,5 +312,47 @@
   "enlace": "buffer posts IG 6b23c10e419d8358eded6bd1, TikTok 6b23c10e419d8358eded6bd3",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-18",
+  "tipo": "short",
+  "titulo": "Palés de Amazon a 9,99 € en Facebook: ¿chollo o timo? #shorts",
+  "tema": "Palés de devoluciones de Amazon: ¿negocio o timo?",
+  "archivo": "espera/2026-12-19-short-pale-timo.mp4",
+  "guion": "guiones/2026-12-19-short-pale-timo.json",
+  "asset": "6b25121c0e175eb2a4bcacbf",
+  "publicacion": "2026-12-19T09:00 Instagram + TikTok",
+  "enlace": "buffer posts IG 6b2512363f1fe6e600fd11c1, TikTok 6b25123aafd5eff120d672ba"
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-18",
+  "tipo": "short",
+  "titulo": "Trufa negra: hasta 900 € el kilo… y 10 años de espera #shorts",
+  "tema": "Truferos: cuánto vale encontrar una trufa negra (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-19-short-trufa.mp4",
+  "guion": "guiones/2026-12-19-short-trufa.json",
+  "asset": "6b25121df0b6873d5c4ae5ae",
+  "publicacion": "2026-12-19T14:00 Instagram + TikTok",
+  "enlace": "buffer posts IG 6b251240a069ac2a2a351356, TikTok 6b25124620c1bdc994d72aa7"
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-18",
+  "tipo": "short",
+  "titulo": "1,2 millones de alemanes recogen botellas por 25 céntimos #shorts",
+  "tema": "Recogedores de botellas en Alemania: el negocio del Pfand (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-19-short-pfand.mp4",
+  "guion": "guiones/2026-12-19-short-pfand.json",
+  "asset": "6b25121eca15dcea09739296",
+  "publicacion": "2026-12-19T21:00 Instagram + TikTok",
+  "enlace": "buffer posts IG 6b251248afd5eff120d68467, TikTok 6b251249afd5eff120d68469"
  }
 ]
