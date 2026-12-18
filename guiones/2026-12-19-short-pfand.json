@@ -1,0 +1,17 @@
+{"formato": "short",
+ "titulo": "1,2 millones de alemanes recogen botellas por 25 céntimos #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En Alemania, casi 1,2 millones de personas recogen botellas vacías para cobrarlas.", "tts": "En Alemania, casi un millón doscientas mil personas recogen botellas vacías para cobrarlas.", "v": {"t": "num", "val": 1.2, "fmt": "{:.1f} millones", "small": "de recogedores de botellas (2024)", "comma": true}},
+  {"s": "a", "sub": "Cada botella o lata lleva un depósito de 25 céntimos, que te devuelven en el súper.", "tts": "Cada botella o lata lleva un depósito de veinticinco céntimos, que te devuelven en el súper.", "v": {"t": "num", "val": 0.25, "fmt": "{:.2f} €", "small": "por cada botella o lata", "comma": true}},
+  {"s": "a", "sub": "¿Y cuánto se saca? Casi la mitad gana menos de 50 euros al mes.", "tts": "¿Y cuánto se saca? Casi la mitad gana menos de cincuenta euros al mes.", "v": {"t": "big", "text": "MENOS DE 50 € AL MES", "small": "el 48 % de los recogedores"}},
+  {"s": "b", "sub": "Eso son unas siete botellas al día.", "v": {"t": "big", "text": "7 BOTELLAS AL DÍA"}},
+  {"s": "b", "sub": "Solo el 8 % pasa de 500 euros al mes: unas 66 botellas diarias.", "tts": "Solo el ocho por ciento pasa de quinientos euros al mes: unas sesenta y seis botellas diarias.", "v": {"t": "compare", "title": "¿CUÁNTO SACAN?", "a": ["EL 48 %", "< 50 €", "al mes"], "b": ["EL 8 %", "> 500 €", "al mes"], "show": 2}},
+  {"s": "b", "sub": "Y ojo: el 67 % nunca ha vivido en la calle, y uno de cada tres tiene trabajo.", "tts": "Y ojo: el sesenta y siete por ciento nunca ha vivido en la calle, y uno de cada tres tiene trabajo.", "v": {"t": "list", "title": "QUIÉN LAS RECOGE", "items": ["67 %: nunca sin hogar", "33 %: tiene trabajo", "23 %: cobra pensión"], "n": 3, "stagger": true}},
+  {"s": "b", "sub": "En España, la ley prevé un depósito de al menos 10 céntimos, aunque aún sin fecha.", "tts": "En España, la ley prevé un depósito de al menos diez céntimos, aunque aún sin fecha.", "v": {"t": "big", "text": "¿Y EN ESPAÑA?", "small": "al menos 10 céntimos, aún sin fecha"}},
+  {"s": "c", "sub": "¿Te agacharías tú a por una botella de 25 céntimos?", "tts": "¿Te agacharías tú a por una botella de veinticinco céntimos?", "v": {"t": "big", "text": "¿TE AGACHARÍAS?"}},
+  {"s": "c", "sub": "Suscríbete, y no tires la botella, que en Alemania…", "tts": "Suscríbete... y no tires la botella, que en Alemania...", "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Recoger botellas en Alemania: cuánto vale el depósito (Pfand), cuánto se gana de verdad y quién lo hace.\n¿Te agacharías tú a por una botella de 25 céntimos? Te leo en comentarios.",
+ "fuentes": ["Sonntagsblatt (agosto de 2024), con el estudio de la iniciativa Pfand gehört daneben: casi 1,2 millones de recogedores, 25 céntimos por envase, 48 % gana menos de 50 € al mes (unas 7 botellas al día), 8 % más de 500 € (unas 66 al día), 67 % nunca sin hogar, 33 % con empleo, 23 % con pensión", "Maldita.es (agosto de 2026): el sistema de depósito español será de al menos 10 céntimos por envase y su puesta en marcha sigue sin fecha confirmada"],
+ "etiquetas": ["Alemania", "Pfand", "reciclaje", "botellas", "cuánto se gana", "trabajos raros", "ganar dinero"]}

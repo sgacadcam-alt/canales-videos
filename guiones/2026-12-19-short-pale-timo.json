@@ -1,0 +1,133 @@
+{
+ "formato": "short",
+ "titulo": "Palés de Amazon a 9,99 € en Facebook: ¿chollo o timo? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Palés de devoluciones de Amazon por 9,99 euros. ¿Es un chollo o un timo?",
+   "tts": "Palés de devoluciones de Ámazon por nueve con noventa y nueve euros... ¿Es un chollo... o un timo?",
+   "v": {
+    "t": "num",
+    "val": 9.99,
+    "fmt": "{:.2f} €",
+    "small": "un palé de Amazon, según el anuncio",
+    "comma": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En 2024 ese anuncio circulaba por Facebook, con una web que imitaba a Amazon.",
+   "tts": "En dos mil veinticuatro ese anuncio circulaba por Féisbuk, con una web que imitaba a Ámazon.",
+   "v": {
+    "t": "big",
+    "text": "UNA WEB QUE IMITABA A AMAZON",
+    "small": "anuncio en Facebook (2024)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Pero no había ningún palé: solo querían los datos de tu tarjeta.",
+   "v": {
+    "t": "big",
+    "text": "QUERÍAN TU TARJETA",
+    "small": "aviso de Maldita.es"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un periodista probó otra web: 40 productos de tecnología, valorados en 1.178 euros, por solo 195.",
+   "tts": "Un periodista probó otra web: cuarenta productos de tecnología, valorados en mil ciento setenta y ocho euros, por solo ciento noventa y cinco.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE PROMETÍAN",
+    "a": [
+     "PRECIO",
+     "195 €",
+     "40 productos"
+    ],
+    "b": [
+     "VALOR",
+     "1.178 €",
+     "según la web"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Le llegó una caja de zapatos mal envuelta.",
+   "v": {
+    "t": "big",
+    "text": "UNA CAJA DE ZAPATOS",
+    "small": "en vez de 40 productos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Por suerte era contra reembolso: se la devolvió al cartero y no pagó nada.",
+   "v": {
+    "t": "big",
+    "text": "NO PAGÓ NADA",
+    "small": "era contra reembolso"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Desconfía del precio de risa, del anuncio en redes y de la web recién creada.",
+   "v": {
+    "t": "list",
+    "title": "SEÑALES DE TIMO",
+    "items": [
+     "Precio de risa",
+     "Anuncio en redes",
+     "Web recién creada"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te ha salido alguna vez un anuncio así?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE HA SALIDO ALGUNO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y si te ofrecen un palé de Amazon por…",
+   "tts": "Suscríbete... y si te ofrecen un palé de Ámazon por...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Palés de devoluciones de Amazon a 9,99 € en Facebook: así funciona el timo y cómo detectarlo.\n¿Te ha salido alguna vez un anuncio así? Cuéntalo en comentarios.",
+ "fuentes": [
+  "Maldita.es (2024): el falso palé de Amazon a 9,99 € anunciado en Facebook, una web que imitaba a Amazon para robar datos de tarjeta",
+  "Genbeta (agosto de 2024): pack de 40 productos por 195 €, valorado en 1.178 €, contra reembolso; llegó una caja de zapatos mal envuelta y la devolvió sin pagar"
+ ],
+ "etiquetas": [
+  "Amazon",
+  "palés de devoluciones",
+  "timos",
+  "estafas online",
+  "negocios raros",
+  "curiosidades",
+  "ganar dinero"
+ ],
+ "origen": "guiones/2026-12-16-pales-devoluciones-amazon.json"
+}

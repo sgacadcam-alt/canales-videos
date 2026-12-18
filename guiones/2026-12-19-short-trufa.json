@@ -1,0 +1,17 @@
+{"formato": "short",
+ "titulo": "Trufa negra: hasta 900 € el kilo… y 10 años de espera #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "Un hongo que en tienda ha llegado a 900 euros el kilo… y crece bajo una encina.", "tts": "Un hongo que en tienda ha llegado a novecientos euros el kilo... y crece bajo una encina.", "v": {"t": "num", "val": 900, "fmt": "{:.0f} €", "small": "el kilo, en tienda (febrero de 2026)"}},
+  {"s": "a", "sub": "Es la trufa negra, y su capital está en Sarrión, un pueblo de Teruel de unos 1.200 vecinos.", "tts": "Es la trufa negra, y su capital está en Sarrión, un pueblo de Teruel de unos mil doscientos vecinos.", "v": {"t": "big", "text": "SARRIÓN (TERUEL)", "small": "unos 1.200 vecinos"}},
+  {"s": "a", "sub": "Allí, más del 90 % de la gente tiene alguna plantación de trufa.", "tts": "Allí, más del noventa por ciento de la gente tiene alguna plantación de trufa.", "v": {"t": "num", "val": 90, "fmt": "{:.0f} %", "small": "de los vecinos tiene plantación"}},
+  {"s": "b", "sub": "Pero al truficultor no le pagan 900: en origen, el kilo iba de 240 a 500 euros.", "tts": "Pero al truficultor no le pagan novecientos: en origen, el kilo iba de doscientos cuarenta a quinientos euros.", "v": {"t": "compare", "title": "¿QUIÉN COBRA QUÉ?", "a": ["EN ORIGEN", "240–500 €", "el kilo"], "b": ["EN TIENDA", "hasta 900 €", "el kilo"], "show": 2}},
+  {"s": "b", "sub": "Y una hectárea da, en el mejor caso, de 20 a 40 kilos al año.", "tts": "Y una hectárea da, en el mejor caso, de veinte a cuarenta kilos al año.", "v": {"t": "big", "text": "20–40 KILOS", "small": "por hectárea y año, en el mejor caso"}},
+  {"s": "b", "sub": "Plantar esa hectárea de encinas inoculadas cuesta entre 8.000 y 12.000 euros.", "tts": "Plantar esa hectárea de encinas inoculadas cuesta entre ocho mil y doce mil euros.", "v": {"t": "table", "title": "UNA HECTÁREA", "rows": [["Plantarla", "8.000–12.000 €"], ["Cosecha", "20–40 kg/año"], ["Primera trufa", "7–10 años"]], "n": 1}},
+  {"s": "b", "sub": "Y lo peor: la primera trufa tarda entre siete y diez años en salir.", "v": {"t": "table", "title": "UNA HECTÁREA", "rows": [["Plantarla", "8.000–12.000 €"], ["Cosecha", "20–40 kg/año"], ["Primera trufa", "7–10 años"]], "n": 3}},
+  {"s": "c", "sub": "¿Esperarías diez años para cobrar tu primera cosecha?", "v": {"t": "big", "text": "¿ESPERARÍAS 10 AÑOS?"}},
+  {"s": "c", "sub": "Suscríbete, y recuerda que bajo una encina puede haber…", "tts": "Suscríbete... y recuerda que bajo una encina puede haber...", "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Trufa negra de Teruel: cuánto se paga el kilo, cuánto da una hectárea y cuánto tarda en salir la primera trufa.\n¿Esperarías diez años para cobrar tu primera cosecha? Te leo en comentarios.",
+ "fuentes": ["Qué! (octubre de 2026): kilo entre 240 y 500 € en origen, hasta 900 € en minorista en febrero, 20–40 kg por hectárea, 8.000–12.000 € por hectárea plantada, primera cosecha a los 7–10 años, Sarrión con algo más de 1.200 vecinos", "El Español (2023): más del 90 % de la población de Sarrión tiene alguna plantación de trufa"],
+ "etiquetas": ["trufa negra", "Sarrión", "Teruel", "truficultura", "cuánto se gana", "negocios raros", "ganar dinero"]}
