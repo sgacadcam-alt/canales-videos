@@ -1,0 +1,17 @@
+{"formato": "short",
+ "titulo": "Les pagan por empujarte al tren: en Tokio… y en Madrid #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "Hay gente a la que le pagan por empujarte dentro del tren.", "v": {"t": "queue", "text": "¿TE EMPUJAN AL TREN?"}},
+  {"s": "a", "sub": "En Tokio se llaman oshiya, y en hora punta meten a la gente a presión en los vagones.", "tts": "En Tokio se llaman óshiya, y en hora punta meten a la gente a presión en los vagones.", "v": {"t": "big", "text": "OSHIYA", "small": "los empujadores de Tokio"}},
+  {"s": "a", "sub": "Antes de la pandemia, las líneas más llenas de Tokio iban al 200 % de su capacidad.", "tts": "Antes de la pandemia, las líneas más llenas de Tokio iban al doscientos por ciento de su capacidad.", "v": {"t": "num", "val": 200, "fmt": "{:.0f} %", "small": "de ocupación en hora punta"}},
+  {"s": "a", "sub": "A ese nivel vas pegado a los demás, y junto a la puerta no te puedes mover.", "v": {"t": "big", "text": "SIN PODER MOVERTE"}},
+  {"s": "b", "sub": "Al principio eran sobre todo estudiantes a tiempo parcial; hoy también lo hace el personal de la estación.", "v": {"t": "compare", "title": "¿QUIÉN EMPUJA?", "a": ["ANTES", "Estudiantes", "a tiempo parcial"], "b": ["HOY", "Personal", "de la estación"], "show": 2}},
+  {"s": "b", "sub": "Hoy la media en Tokio ha bajado al 143 %, aunque desde 2022 vuelve a subir.", "tts": "Hoy la media en Tokio ha bajado al ciento cuarenta y tres por ciento, aunque desde dos mil veintidós vuelve a subir.", "v": {"t": "num", "val": 143, "fmt": "{:.0f} %", "small": "media de Tokio en hora punta (2025)"}},
+  {"s": "b", "sub": "¿Y en España? En 2017, con la línea 8 cerrada, el Metro de Madrid puso empujadores en Avenida de América.", "tts": "¿Y en España? En dos mil diecisiete, con la línea ocho cerrada, el Metro de Madrid puso empujadores en Avenida de América.", "v": {"t": "big", "text": "MADRID, 2017", "small": "de 7:30 a 9:30"}},
+  {"s": "c", "sub": "¿Tú dejarías que un desconocido te empujara para coger el tren?", "v": {"t": "big", "text": "¿TE DEJARÍAS EMPUJAR?"}},
+  {"s": "c", "sub": "Suscríbete, y si no cabes en el metro, recuerda que…", "tts": "Suscríbete... y si no cabes en el metro, recuerda que...", "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Empujadores del metro (oshiya): el trabajo raro de meter a la gente en el tren en Tokio, y la vez que Madrid también los usó.\n¿Te dejarías empujar para coger el tren? Te leo en comentarios.",
+ "fuentes": ["Nippon.com (agosto de 2026), datos del Ministerio de Transporte de Japón: antes de la pandemia las líneas más llenas de Tokio rondaban el 200 % (mucho contacto físico, sin poder moverse junto a la puerta); media de Tokio en el año fiscal 2025: 143 %, subiendo desde 2022", "Wikipedia, 'Passenger pusher': los empujadores de Shinjuku eran sobre todo estudiantes a tiempo parcial; hoy lo hacen personal de estación y trabajadores a tiempo parcial", "Diario de Cuyo (8 de febrero de 2017), con fuentes de Metro de Madrid y Antena 3: personal de refuerzo ('empujadores') en Avenida de América de 7:30 a 9:30 por el cierre de la línea 8"],
+ "etiquetas": ["Tokio", "Japón", "metro", "oshiya", "empujadores", "trabajos raros", "curiosidades"]}
