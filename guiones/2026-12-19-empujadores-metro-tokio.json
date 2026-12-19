@@ -1,0 +1,906 @@
+{
+ "formato": "largo",
+ "titulo": "Les pagan 8,60 € la hora por empujarte dentro del tren",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "origen": {
+   "label": "01 · EL ORIGEN",
+   "fondo": "negro",
+   "capitulo": "Cómo nacieron los oshiya"
+  },
+  "triple": {
+   "label": "02 · AL 300 %",
+   "fondo": "amarillo",
+   "capitulo": "Trenes al triple de su capacidad"
+  },
+  "sueldo": {
+   "label": "03 · CUÁNTO SE GANA",
+   "fondo": "negro",
+   "capitulo": "Cuánto cobra un empujador"
+  },
+  "dia": {
+   "label": "04 · UN DÍA DE TRABAJO",
+   "fondo": "amarillo",
+   "capitulo": "Cómo es el trabajo"
+  },
+  "nadie": {
+   "label": "05 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Lo que nadie cuenta"
+  },
+  "mundo": {
+   "label": "06 · FUERA DE JAPÓN",
+   "fondo": "amarillo",
+   "capitulo": "Nueva York, Pekín y Madrid"
+  },
+  "hoy": {
+   "label": "07 · ¿SIGUEN EMPUJANDO?",
+   "fondo": "negro",
+   "capitulo": "¿Siguen haciendo falta?"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "En Tokio hay gente a la que le pagan por empujarte dentro del tren.",
+   "v": {
+    "t": "big",
+    "text": "LES PAGAN POR EMPUJARTE",
+    "small": "dentro del tren"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Cobran 1.500 yenes la hora: al cambio, unos 8,60 euros.",
+   "v": {
+    "t": "num",
+    "val": 8.6,
+    "fmt": "{:.2f} €",
+    "small": "la hora (1.500 yenes)",
+    "comma": true
+   },
+   "tts": "Cobran mil quinientos yenes la hora... al cambio, unos ocho euros con sesenta."
+  },
+  {
+   "s": "gancho",
+   "sub": "Y hubo un tiempo en que esos trenes iban a más del triple de su capacidad.",
+   "v": {
+    "t": "big",
+    "text": "MÁS DEL TRIPLE",
+    "small": "de su capacidad"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy vas a ver quién hace este trabajo, cuánto gana y qué es lo más difícil.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "Quién lo hace",
+     "Cuánto se gana",
+     "Lo más difícil"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es... ¿Y eso da dinero?"
+  },
+  {
+   "s": "origen",
+   "sub": "Se llaman oshiya: los que empujan.",
+   "v": {
+    "t": "big",
+    "text": "OSHIYA",
+    "small": "los que empujan"
+   },
+   "tts": "Se llaman óshiya... los que empujan."
+  },
+  {
+   "s": "origen",
+   "sub": "El oficio nació en 1955, en los Ferrocarriles Nacionales de Japón.",
+   "v": {
+    "t": "big",
+    "text": "1955",
+    "small": "Ferrocarriles Nacionales de Japón"
+   },
+   "tts": "El oficio nació en mil novecientos cincuenta y cinco, en los Ferrocarriles Nacionales de Japón."
+  },
+  {
+   "s": "origen",
+   "sub": "Las grandes estaciones, como Shinjuku, Ikebukuro y Shibuya, contrataban a muchos estudiantes.",
+   "v": {
+    "t": "list",
+    "title": "DÓNDE EMPUJABAN",
+    "items": [
+     "Shinjuku",
+     "Ikebukuro",
+     "Shibuya"
+    ],
+    "n": 3,
+    "stagger": true
+   },
+   "tts": "Las grandes estaciones, como Shinyuku, Ikebukuro y Shibuya, contrataban a muchos estudiantes."
+  },
+  {
+   "s": "origen",
+   "sub": "Trabajaban por las mañanas, a tiempo parcial, para que las puertas pudieran cerrarse.",
+   "v": {
+    "t": "big",
+    "text": "QUE CIERREN LAS PUERTAS",
+    "small": "estudiantes, por las mañanas"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "En 1964, la revista Life ya hablaba de empujadores oficiales con guantes blancos.",
+   "v": {
+    "t": "big",
+    "text": "GUANTES BLANCOS",
+    "small": "revista Life, 1964"
+   },
+   "tts": "En mil novecientos sesenta y cuatro, la revista Láif ya hablaba de empujadores oficiales con guantes blancos."
+  },
+  {
+   "s": "origen",
+   "sub": "¿Y por qué había que empujar? Porque Tokio crecía más deprisa que sus trenes.",
+   "v": {
+    "t": "queue",
+    "text": "¿POR QUÉ EMPUJAR?"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Entre 1955 y 1965, unas 830.000 personas más empezaron a viajar cada día al centro de Tokio.",
+   "v": {
+    "t": "big",
+    "text": "830.000 MÁS",
+    "small": "viajeros diarios al centro (1955–1965)"
+   },
+   "tts": "Entre mil novecientos cincuenta y cinco y mil novecientos sesenta y cinco, unas ochocientas treinta mil personas más empezaron a viajar cada día al centro de Tokio."
+  },
+  {
+   "s": "triple",
+   "sub": "En 1965, la línea Yokosuka llegó al 307 % de su capacidad.",
+   "v": {
+    "t": "num",
+    "val": 307,
+    "fmt": "{:.0f} %",
+    "small": "línea Yokosuka, 1965"
+   },
+   "tts": "En mil novecientos sesenta y cinco, la línea Yokosuka llegó al trescientos siete por ciento de su capacidad."
+  },
+  {
+   "s": "triple",
+   "sub": "Las líneas principales rondaban el 300 %: el límite físico, según el Gobierno de Tokio.",
+   "v": {
+    "t": "big",
+    "text": "300 %: EL LÍMITE FÍSICO",
+    "small": "según el Gobierno de Tokio"
+   },
+   "tts": "Las líneas principales rondaban el trescientos por ciento... el límite físico, según el Gobierno de Tokio."
+  },
+  {
+   "s": "triple",
+   "sub": "Pero ¿qué significa ir al 200 %? Japón tiene una escala oficial.",
+   "v": {
+    "t": "big",
+    "text": "¿QUÉ ES IR AL 200 %?",
+    "small": "la escala oficial de Japón"
+   },
+   "tts": "Pero, ¿qué significa ir al doscientos por ciento? Japón tiene una escala oficial."
+  },
+  {
+   "s": "triple",
+   "sub": "Al 100 %, todo el mundo va sentado o agarrado a una barra.",
+   "v": {
+    "t": "table",
+    "title": "LA ESCALA OFICIAL DE JAPÓN",
+    "rows": [
+     [
+      "100 %",
+      "sentado o agarrado"
+     ],
+     [
+      "150 %",
+      "lees el periódico"
+     ],
+     [
+      "180 %",
+      "lo tienes que doblar"
+     ],
+     [
+      "200 %",
+      "pegado a los demás"
+     ],
+     [
+      "250 %",
+      "no te puedes mover"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "Al cien por cien, todo el mundo va sentado o agarrado a una barra."
+  },
+  {
+   "s": "triple",
+   "sub": "Al 150 %, todavía puedes leer el periódico abierto.",
+   "v": {
+    "t": "table",
+    "title": "LA ESCALA OFICIAL DE JAPÓN",
+    "rows": [
+     [
+      "100 %",
+      "sentado o agarrado"
+     ],
+     [
+      "150 %",
+      "lees el periódico"
+     ],
+     [
+      "180 %",
+      "lo tienes que doblar"
+     ],
+     [
+      "200 %",
+      "pegado a los demás"
+     ],
+     [
+      "250 %",
+      "no te puedes mover"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "Al ciento cincuenta por ciento, todavía puedes leer el periódico abierto."
+  },
+  {
+   "s": "triple",
+   "sub": "Al 180 %, ya lo tienes que doblar.",
+   "v": {
+    "t": "table",
+    "title": "LA ESCALA OFICIAL DE JAPÓN",
+    "rows": [
+     [
+      "100 %",
+      "sentado o agarrado"
+     ],
+     [
+      "150 %",
+      "lees el periódico"
+     ],
+     [
+      "180 %",
+      "lo tienes que doblar"
+     ],
+     [
+      "200 %",
+      "pegado a los demás"
+     ],
+     [
+      "250 %",
+      "no te puedes mover"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "Al ciento ochenta por ciento, ya lo tienes que doblar."
+  },
+  {
+   "s": "triple",
+   "sub": "Al 200 %, vas pegado a los demás… y al 250 %, no te puedes mover.",
+   "v": {
+    "t": "table",
+    "title": "LA ESCALA OFICIAL DE JAPÓN",
+    "rows": [
+     [
+      "100 %",
+      "sentado o agarrado"
+     ],
+     [
+      "150 %",
+      "lees el periódico"
+     ],
+     [
+      "180 %",
+      "lo tienes que doblar"
+     ],
+     [
+      "200 %",
+      "pegado a los demás"
+     ],
+     [
+      "250 %",
+      "no te puedes mover"
+     ]
+    ],
+    "n": 5
+   },
+   "tts": "Al doscientos por ciento, vas pegado a los demás... y al doscientos cincuenta, no te puedes mover."
+  },
+  {
+   "s": "triple",
+   "sub": "En 1975, la media de las líneas de Tokio todavía estaba en el 221 %.",
+   "v": {
+    "t": "num",
+    "val": 221,
+    "fmt": "{:.0f} %",
+    "small": "media de Tokio en hora punta, 1975"
+   },
+   "tts": "En mil novecientos setenta y cinco, la media de las líneas de Tokio todavía estaba en el doscientos veintiuno por ciento."
+  },
+  {
+   "s": "triple",
+   "sub": "Para meter a tanta gente en esos trenes, alguien tenía que empujar.",
+   "v": {
+    "t": "queue",
+    "text": "ALGUIEN TENÍA QUE EMPUJAR"
+   }
+  },
+  {
+   "s": "sueldo",
+   "sub": "¿Y hoy cuánto cobran? En 2025, la revista Bunshun entrevistó a dos oshiya de JR East.",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO COBRAN HOY?",
+    "small": "entrevistas de Bunshun, 2025"
+   },
+   "tts": "¿Y hoy cuánto cobran? En dos mil veinticinco, la revista Bunshun entrevistó a dos óshiya de la compañía de trenes del este de Japón."
+  },
+  {
+   "s": "sueldo",
+   "sub": "El sueldo de entrada es de 1.500 yenes la hora.",
+   "v": {
+    "t": "table",
+    "title": "EL SUELDO DE UN OSHIYA",
+    "rows": [
+     [
+      "De entrada",
+      "1.500 yenes/h"
+     ],
+     [
+      "Cada renovación",
+      "+50 yenes"
+     ],
+     [
+      "En 2021",
+      "1.250 yenes/h"
+     ],
+     [
+      "Mínimo de Tokio",
+      "1.280 yenes/h"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "El sueldo de entrada es de mil quinientos yenes la hora."
+  },
+  {
+   "s": "sueldo",
+   "sub": "Y sube 50 yenes cada vez que te renuevan el contrato.",
+   "v": {
+    "t": "table",
+    "title": "EL SUELDO DE UN OSHIYA",
+    "rows": [
+     [
+      "De entrada",
+      "1.500 yenes/h"
+     ],
+     [
+      "Cada renovación",
+      "+50 yenes"
+     ],
+     [
+      "En 2021",
+      "1.250 yenes/h"
+     ],
+     [
+      "Mínimo de Tokio",
+      "1.280 yenes/h"
+     ]
+    ],
+    "n": 2
+   },
+   "tts": "Y sube cincuenta yenes cada vez que te renuevan el contrato."
+  },
+  {
+   "s": "sueldo",
+   "sub": "En 2021 se pagaban 1.250: ha subido un 20 % en cuatro años.",
+   "v": {
+    "t": "table",
+    "title": "EL SUELDO DE UN OSHIYA",
+    "rows": [
+     [
+      "De entrada",
+      "1.500 yenes/h"
+     ],
+     [
+      "Cada renovación",
+      "+50 yenes"
+     ],
+     [
+      "En 2021",
+      "1.250 yenes/h"
+     ],
+     [
+      "Mínimo de Tokio",
+      "1.280 yenes/h"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "En dos mil veintiuno se pagaban mil doscientos cincuenta... ha subido un veinte por ciento en cuatro años."
+  },
+  {
+   "s": "sueldo",
+   "sub": "El salario mínimo de Tokio es de 1.280 yenes desde octubre de 2026.",
+   "v": {
+    "t": "table",
+    "title": "EL SUELDO DE UN OSHIYA",
+    "rows": [
+     [
+      "De entrada",
+      "1.500 yenes/h"
+     ],
+     [
+      "Cada renovación",
+      "+50 yenes"
+     ],
+     [
+      "En 2021",
+      "1.250 yenes/h"
+     ],
+     [
+      "Mínimo de Tokio",
+      "1.280 yenes/h"
+     ]
+    ],
+    "n": 4
+   },
+   "tts": "El salario mínimo de Tokio es de mil doscientos ochenta yenes desde octubre de dos mil veintiséis."
+  },
+  {
+   "s": "sueldo",
+   "sub": "O sea, cobran un 17 % más que el mínimo.",
+   "v": {
+    "t": "big",
+    "text": "+17 %",
+    "small": "sobre el salario mínimo · cálculo propio"
+   },
+   "tts": "O sea... cobran un diecisiete por ciento más que el mínimo."
+  },
+  {
+   "s": "sueldo",
+   "sub": "Al cambio de diciembre, son unos 8,60 euros la hora.",
+   "v": {
+    "t": "compare",
+    "title": "UNA HORA EMPUJANDO",
+    "a": [
+     "EN YENES",
+     "1.500",
+     "la hora"
+    ],
+    "b": [
+     "EN EUROS",
+     "8,60 €",
+     "al cambio"
+    ],
+    "show": 2
+   },
+   "tts": "Al cambio de diciembre, son unos ocho euros con sesenta la hora."
+  },
+  {
+   "s": "sueldo",
+   "sub": "Pero solo se trabaja entre semana, más o menos de siete a diez de la mañana.",
+   "v": {
+    "t": "big",
+    "text": "DE 7 A 10",
+    "small": "solo por la mañana, entre semana"
+   }
+  },
+  {
+   "s": "sueldo",
+   "sub": "Si trabajas los veinte días laborables del mes, salen unos 90.000 yenes.",
+   "v": {
+    "t": "big",
+    "text": "90.000 YENES AL MES",
+    "small": "unos 515 € · cálculo propio"
+   },
+   "tts": "Si trabajas los veinte días laborables del mes, salen unos noventa mil yenes."
+  },
+  {
+   "s": "sueldo",
+   "sub": "Unos 515 euros: un complemento para estudiantes, no un sueldo para vivir.",
+   "v": {
+    "t": "big",
+    "text": "UN COMPLEMENTO",
+    "small": "no un sueldo para vivir"
+   },
+   "tts": "Unos quinientos quince euros... un complemento para estudiantes, no un sueldo para vivir."
+  },
+  {
+   "s": "dia",
+   "sub": "Para entrar no hace falta experiencia: a uno lo contrataron en menos de media hora.",
+   "v": {
+    "t": "big",
+    "text": "MENOS DE 30 MINUTOS",
+    "small": "y contratado en el acto"
+   }
+  },
+  {
+   "s": "dia",
+   "sub": "Le preguntaron por qué quería el trabajo, cómo llegaba a la estación y si podía madrugar.",
+   "v": {
+    "t": "list",
+    "title": "LA ENTREVISTA",
+    "items": [
+     "¿Por qué este trabajo?",
+     "¿Cómo llegas?",
+     "¿Puedes madrugar?"
+    ],
+    "n": 3,
+    "stagger": true
+   },
+   "tts": "Le preguntaron por qué quería el trabajo, cómo llegaba a la estación... y si podía madrugar."
+  },
+  {
+   "s": "dia",
+   "sub": "El primer día te dan el uniforme y te mandan directo al andén.",
+   "v": {
+    "t": "big",
+    "text": "DIRECTO AL ANDÉN",
+    "small": "con uniforme desde el primer día"
+   }
+  },
+  {
+   "s": "dia",
+   "sub": "Oficialmente son personal temporal, y les llaman Tempo-san.",
+   "v": {
+    "t": "big",
+    "text": "TEMPO-SAN",
+    "small": "personal temporal"
+   },
+   "tts": "Oficialmente son personal temporal, y les llaman Témpo san."
+  },
+  {
+   "s": "dia",
+   "sub": "Y empujar es solo una parte del trabajo.",
+   "v": {
+    "t": "big",
+    "text": "NO SOLO EMPUJAN"
+   }
+  },
+  {
+   "s": "dia",
+   "sub": "Ordenan las colas y apartan a la gente del borde del andén.",
+   "v": {
+    "t": "list",
+    "title": "SU TRABAJO",
+    "items": [
+     "Ordenar las colas",
+     "Apartar del borde",
+     "Cerrar escaleras",
+     "Y empujar"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "dia",
+   "sub": "Si hay un accidente, cierran escaleras para que el andén no se llene… y si hace falta, empujan.",
+   "v": {
+    "t": "list",
+    "title": "SU TRABAJO",
+    "items": [
+     "Ordenar las colas",
+     "Apartar del borde",
+     "Cerrar escaleras",
+     "Y empujar"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Pero lo más duro no es empujar: es la gente que se marea.",
+   "v": {
+    "t": "big",
+    "text": "LA GENTE SE MAREA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En abril, con los nuevos estudiantes y trabajadores, pasa casi todos los días.",
+   "v": {
+    "t": "big",
+    "text": "ABRIL",
+    "small": "el peor mes del año"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Los lunes también hay más mareos, y septiembre es la segunda peor época.",
+   "v": {
+    "t": "list",
+    "title": "LAS PEORES FECHAS",
+    "items": [
+     "Abril",
+     "Los lunes",
+     "Septiembre",
+     "Junio: paraguas"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Pero el momento más tenso llega en junio, con la temporada de lluvias.",
+   "v": {
+    "t": "list",
+    "title": "LAS PEORES FECHAS",
+    "items": [
+     "Abril",
+     "Los lunes",
+     "Septiembre",
+     "Junio: paraguas"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Un paraguas fino puede quedarse en la puerta sin que el sensor lo detecte.",
+   "v": {
+    "t": "big",
+    "text": "EL PARAGUAS EN LA PUERTA",
+    "small": "el sensor no siempre lo ve"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Entonces hay que correr al botón de emergencia… y se paran también otras líneas.",
+   "v": {
+    "t": "big",
+    "text": "BOTÓN DE EMERGENCIA",
+    "small": "y se paran otras líneas"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y en la época de los trenes abarrotados, cuentan que la presión llegaba a romper ventanillas.",
+   "v": {
+    "t": "big",
+    "text": "VENTANILLAS ROTAS",
+    "small": "en los años más llenos"
+   }
+  },
+  {
+   "s": "mundo",
+   "sub": "¿Esto solo pasa en Japón? Pues no.",
+   "v": {
+    "t": "big",
+    "text": "¿SOLO EN JAPÓN?"
+   }
+  },
+  {
+   "s": "mundo",
+   "sub": "En 1918, en Nueva York, guardias y policías empujaban a la gente en el metro de la calle 42.",
+   "v": {
+    "t": "list",
+    "title": "EMPUJADORES EN EL MUNDO",
+    "items": [
+     "Nueva York, 1918",
+     "Pekín, 2008",
+     "Madrid, 2017"
+    ],
+    "n": 1
+   },
+   "tts": "En mil novecientos dieciocho, en Nueva York, guardias y policías empujaban a la gente en el metro de la calle cuarenta y dos."
+  },
+  {
+   "s": "mundo",
+   "sub": "En 2008, el metro de Pekín empezó a contratar empujadores.",
+   "v": {
+    "t": "list",
+    "title": "EMPUJADORES EN EL MUNDO",
+    "items": [
+     "Nueva York, 1918",
+     "Pekín, 2008",
+     "Madrid, 2017"
+    ],
+    "n": 2
+   },
+   "tts": "En dos mil ocho, el metro de Pekín empezó a contratar empujadores."
+  },
+  {
+   "s": "mundo",
+   "sub": "Y en febrero de 2017… también en el metro de Madrid.",
+   "v": {
+    "t": "list",
+    "title": "EMPUJADORES EN EL MUNDO",
+    "items": [
+     "Nueva York, 1918",
+     "Pekín, 2008",
+     "Madrid, 2017"
+    ],
+    "n": 3
+   },
+   "tts": "Y en febrero de dos mil diecisiete... también en el metro de Madrid."
+  },
+  {
+   "s": "mundo",
+   "sub": "Con la línea 8 cerrada por obras, Metro puso personal de refuerzo en Avenida de América.",
+   "v": {
+    "t": "big",
+    "text": "AVENIDA DE AMÉRICA",
+    "small": "de 7:30 a 9:30 · febrero de 2017"
+   },
+   "tts": "Con la línea ocho cerrada por obras, Metro puso personal de refuerzo en Avenida de América."
+  },
+  {
+   "s": "mundo",
+   "sub": "Cuatro o cinco personas repartían a la gente por el andén y, si hacía falta, empujaban un poco.",
+   "v": {
+    "t": "big",
+    "text": "4 O 5 PERSONAS",
+    "small": "repartiendo a la gente por el andén"
+   }
+  },
+  {
+   "s": "hoy",
+   "sub": "¿Y hoy siguen haciendo falta? Menos que antes.",
+   "v": {
+    "t": "big",
+    "text": "¿SIGUEN HACIENDO FALTA?"
+   }
+  },
+  {
+   "s": "hoy",
+   "sub": "Con la pandemia, la media de Tokio cayó al 107 % en 2020.",
+   "v": {
+    "t": "num",
+    "val": 107,
+    "fmt": "{:.0f} %",
+    "small": "media de Tokio en hora punta, 2020"
+   },
+   "tts": "Con la pandemia, la media de Tokio cayó al ciento siete por ciento en dos mil veinte."
+  },
+  {
+   "s": "hoy",
+   "sub": "Pero desde 2022 vuelve a subir, y en 2025 llegó al 143 %.",
+   "v": {
+    "t": "num",
+    "val": 143,
+    "fmt": "{:.0f} %",
+    "small": "media de Tokio en hora punta, 2025"
+   },
+   "tts": "Pero desde dos mil veintidós vuelve a subir, y en dos mil veinticinco llegó al ciento cuarenta y tres por ciento."
+  },
+  {
+   "s": "hoy",
+   "sub": "La línea más llena es la Hibiya, al 163 %.",
+   "v": {
+    "t": "table",
+    "title": "LAS LÍNEAS MÁS LLENAS (2025)",
+    "rows": [
+     [
+      "Hibiya",
+      "163 %"
+     ],
+     [
+      "Tozai",
+      "160 %"
+     ],
+     [
+      "Sobu rápida",
+      "160 %"
+     ]
+    ],
+    "n": 1
+   },
+   "tts": "La línea más llena es la Híbiya, al ciento sesenta y tres por ciento."
+  },
+  {
+   "s": "hoy",
+   "sub": "Le siguen la Tozai y la Sobu rápida, las dos al 160 %.",
+   "v": {
+    "t": "table",
+    "title": "LAS LÍNEAS MÁS LLENAS (2025)",
+    "rows": [
+     [
+      "Hibiya",
+      "163 %"
+     ],
+     [
+      "Tozai",
+      "160 %"
+     ],
+     [
+      "Sobu rápida",
+      "160 %"
+     ]
+    ],
+    "n": 3
+   },
+   "tts": "Le siguen la Tózai y la Sóbu rápida, las dos al ciento sesenta por ciento."
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿da dinero empujar gente? Para vivir, no; para un estudiante madrugador, sí.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "8,60 € la hora",
+     "3 horas al día",
+     "Para estudiantes, sí"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Y tú? ¿Dejarías que un desconocido te empujara para llegar a tiempo?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE DEJARÍAS EMPUJAR?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "LES PAGAN POR",
+  "titulo": "EMPUJARTE AL TREN",
+  "pegatina": "8,60 €",
+  "pegatina_sub": "LA HORA"
+ },
+ "descripcion": "Empujadores del metro de Tokio (oshiya): el trabajo raro de meter a la gente a presión en el tren. Cuánto se gana de verdad, quién lo hace, cómo nació y lo que nadie cuenta. Y sí: Madrid también tuvo empujadores.\n\n¿Dejarías que un desconocido te empujara para llegar a tiempo? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?\n\n#trabajosraros #ganardinero #japon #tokio #metro",
+ "fuentes": [
+  "Bunshun Online (8 de septiembre de 2025, dos partes): los oshiya nacieron en 1955 en los Ferrocarriles Nacionales de Japón; hoy JR East contrata sobre todo a universitarios como personal temporal ('Tempo-san'); 1.500 yenes/h de entrada, +50 yenes por renovación, 1.250 yenes/h en 2021; mañanas de 7 a 10 entre semana; contratación en menos de 30 minutos; tareas, mareos en abril, lunes y septiembre, paraguas en junio y ventanillas rotas en la era Showa",
+  "Gobierno Metropolitano de Tokio (documento de planificación urbana): línea Yokosuka al 307 % en 1965, líneas principales cerca del 300 % (límite físico); Shinjuku, Ikebukuro y Shibuya contrataban estudiantes para empujar; unas 830.000 personas más viajando al centro entre 1955 y 1965",
+  "Ministerio de Territorio, Infraestructura y Transporte de Japón (2026): media de Tokio 221 % (1975), 163 % (2019), 107 % (2020) y 143 % (año fiscal 2025); líneas más llenas en 2025: Hibiya 163 %, Tozai 160 %, Sobu rápida 160 %",
+  "Nippon.com (agosto de 2026): la congestión vuelve a subir desde 2022",
+  "Wikipedia, 'Passenger pusher' (con citas a LIFE 1964, The New York Times 1918 y prensa china): guantes blancos, escala oficial de ocupación, Nueva York 1918, Pekín 2008",
+  "Oficina de Trabajo de Tokio (2026): salario mínimo de 1.280 yenes/h desde el 1 de octubre de 2026",
+  "FXStreet (9 de diciembre de 2026): euro a unos 175 yenes. Los 8,60 €/h, el +17 %, el +20 % y los 90.000 yenes (515 €) al mes son cálculos propios",
+  "Diario de Cuyo (8 de febrero de 2017), con fuentes de Metro de Madrid y Antena 3: 4 o 5 personas de refuerzo en Avenida de América de 7:30 a 9:30 por el cierre de la línea 8"
+ ],
+ "etiquetas": [
+  "trabajos raros",
+  "ganar dinero",
+  "empujadores del metro",
+  "oshiya",
+  "Tokio",
+  "Japón",
+  "metro de Tokio",
+  "cuánto se gana",
+  "hora punta",
+  "curiosidades de Japón"
+ ]
+}
