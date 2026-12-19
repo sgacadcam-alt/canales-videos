@@ -1,0 +1,147 @@
+{
+ "formato": "short",
+ "titulo": "Devolver un paquete puede costar el 66 % de su precio #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Devolver un paquete puede costarle a la tienda hasta el 66 % de lo que valía.",
+   "tts": "Devolver un paquete puede costarle a la tienda hasta el sesenta y seis por ciento de lo que valía.",
+   "v": {
+    "t": "num",
+    "val": 66,
+    "fmt": "{:.0f} %",
+    "small": "del precio, solo en tramitar la devolución"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y pasa mucho: en Estados Unidos se devuelve casi uno de cada cinco dólares vendidos por internet.",
+   "v": {
+    "t": "big",
+    "text": "1 DE CADA 5 DÓLARES",
+    "small": "de lo vendido online se devuelve (EE. UU.)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Amazon revisa cada devolución: si está como nueva, se vuelve a vender.",
+   "v": {
+    "t": "list",
+    "title": "¿Y TU DEVOLUCIÓN?",
+    "items": [
+     "Como nueva: a la venta",
+     "Segunda mano",
+     "Se dona",
+     "En palés, a subasta"
+    ],
+    "n": 1,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "El resto se vende como segunda mano o se dona.",
+   "v": {
+    "t": "list",
+    "title": "¿Y TU DEVOLUCIÓN?",
+    "items": [
+     "Como nueva: a la venta",
+     "Segunda mano",
+     "Se dona",
+     "En palés, a subasta"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y lo que queda se junta en palés y se subasta por internet, a precio de saldo.",
+   "v": {
+    "t": "list",
+    "title": "¿Y TU DEVOLUCIÓN?",
+    "items": [
+     "Como nueva: a la venta",
+     "Segunda mano",
+     "Se dona",
+     "En palés, a subasta"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En una subasta de Amazon en España, productos de más de 16.000 euros se vendieron por 2.135.",
+   "tts": "En una subasta de Amazon en España, productos de más de dieciséis mil euros se vendieron por dos mil ciento treinta y cinco.",
+   "v": {
+    "t": "compare",
+    "title": "SUBASTA EN ESPAÑA (2026)",
+    "a": [
+     "EN TIENDA",
+     "16.245 €",
+     "383 artículos"
+    ],
+    "b": [
+     "PUJA FINAL",
+     "2.135 €",
+     "un 13 %"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero no puja cualquiera: hace falta un número de IVA de empresa.",
+   "v": {
+    "t": "big",
+    "text": "SOLO EMPRESAS",
+    "small": "hace falta número de IVA"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Y tú? ¿Devuelves mucho de lo que compras por internet?",
+   "v": {
+    "t": "big",
+    "text": "¿TÚ DEVUELVES MUCHO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque la próxima vez que devuelvas un paquete…",
+   "tts": "Suscríbete... porque la próxima vez que devuelvas un paquete...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Qué pasa con tus devoluciones de Amazon: cuánto cuesta tramitarlas, adónde van y cómo acaban en palés subastados.\n¿Devuelves mucho de lo que compras por internet? Te leo en comentarios.",
+ "fuentes": [
+  "NBC Bay Area / CNBC (2022): tramitar una devolución puede costar hasta el 66 % del precio (Optoro)",
+  "National Retail Federation (2025): el 19,3 % de las ventas por internet en EE. UU. se devuelve (estimación)",
+  "Maldita.es (2023): qué hace Amazon con las devoluciones (reventa, segunda mano, donación, liquidación)",
+  "SellerSonar (30 de octubre de 2026): subasta de Amazon en B-Stock en España, 383 artículos, 16.245 € de valor, puja final de 2.135 €; hace falta número de IVA de empresa"
+ ],
+ "etiquetas": [
+  "Amazon",
+  "devoluciones",
+  "palés",
+  "compras online",
+  "cuánto se gana",
+  "trabajos raros",
+  "ganar dinero"
+ ]
+}

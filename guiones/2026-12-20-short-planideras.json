@@ -1,0 +1,122 @@
+{
+ "formato": "short",
+ "titulo": "Cobran 45 libras por llorar en el funeral de un desconocido #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Por 45 libras, en Inglaterra puedes alquilar a alguien para que llore en un funeral.",
+   "tts": "Por cuarenta y cinco libras, en Inglaterra puedes alquilar a alguien para que llore en un funeral.",
+   "v": {
+    "t": "num",
+    "val": 45,
+    "fmt": "{:.0f} £",
+    "small": "por dos horas de duelo de alquiler"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La empresa está en Essex, y su nombre lo dice todo: alquila un doliente.",
+   "tts": "La empresa está en Ésex, y su nombre lo dice todo: alquila un doliente.",
+   "v": {
+    "t": "big",
+    "text": "ALQUILA UN DOLIENTE",
+    "small": "Essex, Inglaterra"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Antes del funeral se aprenden la vida del difunto: sus logros y sus fracasos.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE SE APRENDEN",
+    "items": [
+     "Quién era",
+     "Sus logros",
+     "Sus fracasos"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Así pueden hablar con los demás como si lo hubieran conocido.",
+   "v": {
+    "t": "big",
+    "text": "COMO SI LO CONOCIERAN"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y el negocio crecía: en 2013, su responsable decía que las reservas subían un 50 % al año.",
+   "tts": "Y el negocio crecía: en dos mil trece, su responsable decía que las reservas subían un cincuenta por ciento al año.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "+{:.0f} %",
+    "small": "de reservas al año (2013)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero el oficio es antiquísimo: en el antiguo Egipto ya había plañideras profesionales.",
+   "v": {
+    "t": "big",
+    "text": "ANTIGUO EGIPTO",
+    "small": "plañideras de pago"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En España también: en Galicia las llamaban choronas, y en teoría desaparecieron en los años cincuenta.",
+   "v": {
+    "t": "big",
+    "text": "CHORONAS",
+    "small": "Galicia, hasta los años 50"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Pagarías para que hubiera más gente llorando en tu funeral?",
+   "v": {
+    "t": "big",
+    "text": "¿PAGARÍAS POR ESTO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y si temes que nadie vaya a llorarte, recuerda que…",
+   "tts": "Suscríbete... y si temes que nadie vaya a llorarte, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Plañideras de alquiler: cuánto cuesta contratar a alguien para llorar en un funeral, cómo se preparan y desde cuándo existe este oficio.\n¿Pagarías para que hubiera más gente en tu funeral? Te leo en comentarios.",
+ "fuentes": [
+  "HuffPost UK y CBS News (marzo de 2013), con declaraciones de Ian Robertson al Daily Mail: Rent a Mourner (Essex) cobra 45 £ por dos horas; los dolientes se aprenden la historia del difunto; reservas +50 % al año",
+  "Psychology Today (2018): plañideras profesionales en el antiguo Egipto y en Roma",
+  "Ana Valtierra, Universidad Complutense de Madrid ('Plañideras. Iconografía de las profesionales del llanto funerario'): choronas en Galicia; en teoría desaparecieron en los años 50"
+ ],
+ "etiquetas": [
+  "plañideras",
+  "funerales",
+  "Inglaterra",
+  "oficios antiguos",
+  "trabajos raros",
+  "curiosidades",
+  "ganar dinero"
+ ]
+}
