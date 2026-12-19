@@ -396,5 +396,20 @@
   "asset": "6b2665bf16adc71f1b2a0678",
   "publicacion": "2026-12-20T21:00 Instagram + TikTok",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-20-short-planideras.mp4 (buffer instagram 6b2665d0b69b913abbbf4a10, tiktok 6b2665d087352906be1b8813)"
+ },
+ {
+  "fecha": "2026-12-19",
+  "tipo": "largo",
+  "titulo": "Les pagan 8,60 € la hora por empujarte dentro del tren",
+  "tema": "Los empujadores del metro de Tokio",
+  "archivo": "espera/2026-12-19-empujadores-metro-tokio.mp4",
+  "guion": "guiones/2026-12-19-empujadores-metro-tokio.json",
+  "asset": "6b26e4353bc763acbf4793d4",
+  "publicacion": "2026-12-20T07:10 público (Buffer)",
+  "herramienta": "buffer",
+  "enlace": "buffer post 6b26e448425e7504c4587c7d",
+  "shorts": 0,
+  "youtube": "2026-12-20T07:10+01:00 buffer 6b26e448425e7504c4587c7d (hueco LARGO k=10)",
+  "nota": "Ya hay un Short independiente del mismo tema (empujadores, 20/12 09:00 en Instagram y TikTok); los Shorts que salgan de este largo deben usar otros ángulos (escala de ocupación, sueldo, paraguas de junio)."
  }
 ]

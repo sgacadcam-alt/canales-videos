@@ -4,7 +4,6 @@ Cada ejecución toma el primer tema de "Pendientes" que no esté en publicados.j
 Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 
 ## Pendientes
-- Los empujadores del metro de Tokio
 - Plañideras: gente que cobra por llorar en funerales
 - Truferos: cuánto vale encontrar una trufa negra
 - El mercado del pelo natural: cuánto pagan por tu melena
@@ -35,3 +34,4 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Cazadores de pelotas de golf: el trabajo bajo el agua
 - Amigos y familiares de alquiler en Japón
 - Palés de devoluciones de Amazon: ¿negocio o timo? (hecho, sin publicar: ver nota en publicados.json)
+- Los empujadores del metro de Tokio
