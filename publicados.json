@@ -267,7 +267,7 @@
   "publicacion": null,
   "herramienta": "buffer",
   "enlace": null,
-  "shorts": 2,
+  "shorts": 3,
   "youtube": null,
   "nota": "NO programado: Buffer rechazó el hueco LARGO del 17/12 a las 19:05 («maximum number of posts YouTube allows in a day (1)») porque ya está el Short de las 07:04. Vídeo y asset listos; pendiente de que Samuel decida."
  },
@@ -354,5 +354,47 @@
   "asset": "6b25121eca15dcea09739296",
   "publicacion": "2026-12-19T21:00 Instagram + TikTok",
   "enlace": "buffer posts IG 6b251248afd5eff120d68467, TikTok 6b251249afd5eff120d68469"
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-19",
+  "tipo": "short",
+  "titulo": "Les pagan por empujarte al tren: en Tokio… y en Madrid #shorts",
+  "tema": "Los empujadores del metro de Tokio (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-20-short-empujadores.mp4",
+  "guion": "guiones/2026-12-20-short-empujadores.json",
+  "asset": "6b266235269aecb79898088e",
+  "publicacion": "2026-12-20T09:00 Instagram + TikTok",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-20-short-empujadores.mp4 (buffer instagram 6b26624287352906be1a19a4, tiktok 6b2662434d1fecd24aa46059)"
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-19",
+  "tipo": "short",
+  "titulo": "Devolver un paquete puede costar el 66 % de su precio #shorts",
+  "tema": "Palés de devoluciones de Amazon: ¿negocio o timo?",
+  "archivo": "espera/2026-12-20-short-devoluciones.mp4",
+  "guion": "guiones/2026-12-20-short-devoluciones.json",
+  "asset": "6b2665be71214e902cea41fc",
+  "publicacion": "2026-12-20T14:00 Instagram + TikTok",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-20-short-devoluciones.mp4 (buffer instagram 6b2665cf4d1fecd24aa61c96, tiktok 6b2665d04d1fecd24aa61c98)"
+ },
+ {
+  "herramienta": "buffer",
+  "shorts": 0,
+  "youtube": null,
+  "fecha": "2026-12-19",
+  "tipo": "short",
+  "titulo": "Cobran 45 libras por llorar en el funeral de un desconocido #shorts",
+  "tema": "Plañideras: gente que cobra por llorar en funerales (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-20-short-planideras.mp4",
+  "guion": "guiones/2026-12-20-short-planideras.json",
+  "asset": "6b2665bf16adc71f1b2a0678",
+  "publicacion": "2026-12-20T21:00 Instagram + TikTok",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-20-short-planideras.mp4 (buffer instagram 6b2665d0b69b913abbbf4a10, tiktok 6b2665d087352906be1b8813)"
  }
 ]
