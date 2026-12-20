@@ -1,0 +1,150 @@
+{
+ "formato": "short",
+ "titulo": "Un templo de la India ganó 31 millones con pelo regalado #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Un templo de la India ganó más de 31 millones de euros vendiendo pelo… el de sus fieles.",
+   "tts": "Un templo de la India ganó más de treinta y un millones de euros vendiendo pelo... el de sus fieles.",
+   "v": {
+    "t": "num",
+    "val": 31,
+    "fmt": "{:.0f} M€",
+    "small": "vendiendo pelo (2012)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Es el templo de Tirumala, en Tirupati, donde más de 40.000 peregrinos se rapan cada día.",
+   "tts": "Es el templo de Tirumala, en Tirupati, donde más de cuarenta mil peregrinos se rapan cada día.",
+   "v": {
+    "t": "big",
+    "text": "40.000 AL DÍA",
+    "small": "peregrinos rapados en Tirupati"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Lo hacen unos 650 barberos, con una media de 60 cabezas por turno de seis horas.",
+   "tts": "Lo hacen unos seiscientos cincuenta barberos, con una media de sesenta cabezas por turno de seis horas.",
+   "v": {
+    "t": "list",
+    "title": "EL TEMPLO DEL PELO",
+    "items": [
+     "650 barberos",
+     "60 cabezas por turno",
+     "800 kilos al día"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Así se juntan cada día unos 800 kilos de pelo.",
+   "tts": "Así se juntan cada día... unos ochocientos kilos de pelo.",
+   "v": {
+    "t": "list",
+    "title": "EL TEMPLO DEL PELO",
+    "items": [
+     "650 barberos",
+     "60 cabezas por turno",
+     "800 kilos al día"
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En unos meses reunieron 561 toneladas y las subastaron a fabricantes de pelucas.",
+   "tts": "En unos meses reunieron quinientas sesenta y una toneladas y las subastaron a fabricantes de pelucas.",
+   "v": {
+    "t": "big",
+    "text": "561 TONELADAS",
+    "small": "subastadas para hacer pelucas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y en España? Quien compra pelo suele pedir un mínimo de 30 centímetros de largo.",
+   "tts": "¿Y en España? Quien compra pelo suele pedir un mínimo de treinta centímetros de largo.",
+   "v": {
+    "t": "compare",
+    "title": "¿CUÁNTO VALE TU MELENA?",
+    "a": [
+     "MÍNIMO",
+     "30 cm",
+     "de largo"
+    ],
+    "b": [
+     "PRECIO",
+     "20–30 €",
+     "cada 100 gramos"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y paga entre 20 y 30 euros por cada 100 gramos, más si no lleva tinte.",
+   "tts": "Y paga entre veinte y treinta euros por cada cien gramos... más si no lleva tinte.",
+   "v": {
+    "t": "compare",
+    "title": "¿CUÁNTO VALE TU MELENA?",
+    "a": [
+     "MÍNIMO",
+     "30 cm",
+     "de largo"
+    ],
+    "b": [
+     "PRECIO",
+     "20–30 €",
+     "cada 100 gramos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Venderías tu melena por ese precio?",
+   "v": {
+    "t": "big",
+    "text": "¿LA VENDERÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y si un día te rapas, recuerda que…",
+   "tts": "Suscríbete... y si un día te rapas, recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "El mercado del pelo natural: el templo de la India que gana millones con el pelo de sus fieles y cuánto pagan por tu melena en España.\n¿Venderías tu melena por ese precio? Te leo en comentarios.",
+ "fuentes": [
+  "The Irish Times (29 de febrero de 2012): el templo de Tirumala (Tirupati) ingresó más de 31 millones de euros vendiendo pelo a fabricantes de pelucas; más de 40.000 peregrinos rapados al día; unos 650 barberos, 60 cabezas por turno de seis horas; unos 800 kg de pelo al día; 561 toneladas desde el septiembre anterior",
+  "Casa Coche Curro (2022): en España se pagan de media entre 20 y 30 € por cada 100 g de pelo; largo mínimo de unos 30 cm; el pelo sin tratar vale más"
+ ],
+ "etiquetas": [
+  "vender pelo",
+  "pelo natural",
+  "India",
+  "Tirupati",
+  "pelucas",
+  "trabajos raros",
+  "ganar dinero"
+ ]
+}

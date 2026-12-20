@@ -1,0 +1,17 @@
+{"formato": "short",
+ "titulo": "Empujan gente al tren por 8,60 € la hora: lo peor no es eso #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En Tokio pagan 8,60 euros la hora por empujarte al tren, pero lo más duro no es empujar.", "tts": "En Tokio pagan ocho euros con sesenta la hora por empujarte al tren... pero lo más duro no es empujar.", "v": {"t": "num", "val": 8.6, "fmt": "{:.2f} €", "small": "la hora (1.500 yenes)", "comma": true}},
+  {"s": "a", "sub": "Se llaman oshiya, y casi todos son universitarios contratados como personal temporal.", "tts": "Se llaman óshiya, y casi todos son universitarios contratados como personal temporal.", "v": {"t": "big", "text": "OSHIYA", "small": "universitarios, personal temporal"}},
+  {"s": "a", "sub": "Lo más duro es la gente que se marea dentro del vagón.", "v": {"t": "big", "text": "LA GENTE SE MAREA", "small": "dentro del vagón"}},
+  {"s": "a", "sub": "En abril, con los nuevos estudiantes y trabajadores, pasa casi todos los días.", "v": {"t": "list", "title": "LAS PEORES FECHAS", "items": ["Abril", "Los lunes", "Septiembre"], "n": 1}},
+  {"s": "b", "sub": "Los lunes también hay más mareos, y septiembre es la segunda peor época.", "v": {"t": "list", "title": "LAS PEORES FECHAS", "items": ["Abril", "Los lunes", "Septiembre"], "n": 3, "stagger": true}},
+  {"s": "b", "sub": "Pero lo más tenso llega en junio: un paraguas fino puede quedarse en la puerta sin que el sensor lo vea.", "v": {"t": "big", "text": "EL PARAGUAS EN LA PUERTA", "small": "el sensor no siempre lo ve"}},
+  {"s": "b", "sub": "Entonces hay que correr al botón de emergencia, y se paran también otras líneas.", "v": {"t": "big", "text": "BOTÓN DE EMERGENCIA", "small": "y se paran otras líneas"}},
+  {"s": "c", "sub": "¿Tú aguantarías tres horas cada mañana empujando a desconocidos?", "v": {"t": "queue", "text": "¿LO AGUANTARÍAS?"}},
+  {"s": "c", "sub": "Suscríbete, y recuerda que en Tokio…", "tts": "Suscríbete... y recuerda que en Tokio...", "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Empujadores del metro de Tokio (oshiya): cuánto se gana empujando gente al tren y lo que nadie cuenta de este trabajo raro.\n¿Aguantarías tres horas cada mañana empujando desconocidos? Te leo en comentarios.",
+ "fuentes": ["Bunshun Online (septiembre de 2025): JR East contrata sobre todo a universitarios como personal temporal; 1.500 yenes/h de entrada; mañanas de 7 a 10; mareos casi a diario en abril, más los lunes y en septiembre; paraguas en la puerta en junio y botón de emergencia", "FXStreet (diciembre de 2026): euro a unos 175 yenes; los 8,60 €/h son cálculo propio"],
+ "etiquetas": ["Tokio", "Japón", "metro", "oshiya", "empujadores", "trabajos raros", "cuánto se gana"]}
