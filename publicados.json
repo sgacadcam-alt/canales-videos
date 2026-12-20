@@ -254,7 +254,8 @@
   "herramienta": "buffer",
   "enlace": "buffer posts IG 6b226d548c4d6b35f80ff19c, TikTok 6b226d555ad244f848ad2845",
   "shorts": 0,
-  "youtube": null
+  "youtube": "2026-12-21T07:12+01:00 buffer 6b27ad898853afb10b24391d",
+  "nota": "El 20/12 Buffer rechazó el hueco SHORT de las 19:11 («maximum number of posts YouTube allows in a day (1)»: ya había salido el largo de las 07:10), así que ese hueco quedó vacío y este Short (el que más visualizaciones sumaba: 110 en Instagram) fue al hueco del 21/12 07:12."
  },
  {
   "fecha": "2026-12-16",
@@ -408,8 +409,50 @@
   "publicacion": "2026-12-20T07:10 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b26e448425e7504c4587c7d",
-  "shorts": 0,
+  "shorts": 1,
   "youtube": "2026-12-20T07:10+01:00 buffer 6b26e448425e7504c4587c7d (hueco LARGO k=10)",
   "nota": "Ya hay un Short independiente del mismo tema (empujadores, 20/12 09:00 en Instagram y TikTok); los Shorts que salgan de este largo deben usar otros ángulos (escala de ocupación, sueldo, paraguas de junio)."
+ },
+ {
+  "fecha": "2026-12-20",
+  "tipo": "short",
+  "titulo": "Empujan gente al tren por 8,60 € la hora: lo peor no es eso #shorts",
+  "tema": "Los empujadores del metro de Tokio",
+  "archivo": "espera/2026-12-21-short-empujadores-paraguas.mp4",
+  "guion": "guiones/2026-12-21-short-empujadores-paraguas.json",
+  "asset": "6b27b593e1125a231dd00ff6",
+  "publicacion": "2026-12-21T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-21-short-empujadores-paraguas.mp4 (buffer instagram 6b27b5ac544619e16000ba9a, tiktok 6b27b5adba690c34a13c7389)",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-20",
+  "tipo": "short",
+  "titulo": "Un templo de la India ganó 31 millones con pelo regalado #shorts",
+  "tema": "El mercado del pelo natural: cuánto pagan por tu melena (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-21-short-pelo-templo.mp4",
+  "guion": "guiones/2026-12-21-short-pelo-templo.json",
+  "asset": "6b27b5947d05501a253c2a6e",
+  "publicacion": "2026-12-21T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-21-short-pelo-templo.mp4 (buffer instagram 6b27b5ae425e7504c49c76b5, tiktok 6b27b5ae8853afb10b26f97e)",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-20",
+  "tipo": "short",
+  "titulo": "Les pagaban hasta 20 $ por cargar un patinete en casa #shorts",
+  "tema": "Recargadores de patinetes eléctricos: cobrar por enchufarlos de noche (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-21-short-patinetes.mp4",
+  "guion": "guiones/2026-12-21-short-patinetes.json",
+  "asset": "6b27b595be1551a467d3ef95",
+  "publicacion": "2026-12-21T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-21-short-patinetes.mp4 (buffer instagram 6b27b5afba690c34a13c7766, tiktok 6b27b5afba690c34a13c7767)",
+  "shorts": 0,
+  "youtube": null
  }
 ]
