@@ -1,0 +1,733 @@
+{
+ "formato": "largo",
+ "titulo": "Algunas ganan 28.000 $ al año llorando en funerales",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "origen": {
+   "label": "01 · EL ORIGEN",
+   "fondo": "negro",
+   "capitulo": "Un oficio de hace 3.000 años"
+  },
+  "espana": {
+   "label": "02 · ESPAÑA Y MÉXICO",
+   "fondo": "amarillo",
+   "capitulo": "Choronas, lloronas y rezanderas"
+  },
+  "china": {
+   "label": "03 · CHINA",
+   "fondo": "negro",
+   "capitulo": "Cuánto se gana en China"
+  },
+  "kenia": {
+   "label": "04 · KENIA",
+   "fondo": "amarillo",
+   "capitulo": "Kenia: un oficio que crece"
+  },
+  "nadie": {
+   "label": "05 · LO QUE NADIE CUENTA",
+   "fondo": "negro",
+   "capitulo": "Lo que nadie cuenta"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "amarillo",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "Hay gente que cobra por llorar en el funeral de alguien a quien nunca conoció.",
+   "v": {
+    "t": "big",
+    "text": "LES PAGAN POR LLORAR",
+    "small": "en funerales de desconocidos"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "En China, algunas plañideras ganan más de 200.000 yuanes al año: unos 28.000 dólares.",
+   "v": {
+    "t": "big",
+    "text": "28.000 $ AL AÑO",
+    "small": "más de 200.000 yuanes · Global Times, 2019"
+   },
+   "tts": "En China, algunas plañideras ganan más de doscientos mil yuanes al año... unos veintiocho mil dólares."
+  },
+  {
+   "s": "gancho",
+   "sub": "Y cada actuación dura solo media hora.",
+   "v": {
+    "t": "big",
+    "text": "MEDIA HORA",
+    "small": "por funeral"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy vas a ver de dónde sale este oficio, cuánto se gana y lo que nadie cuenta.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "De dónde sale",
+     "Cuánto se gana",
+     "Lo que nadie cuenta"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   },
+   "tts": "Esto es... ¿Y eso da dinero?"
+  },
+  {
+   "s": "origen",
+   "sub": "Llorar por encargo es uno de los oficios más antiguos del mundo.",
+   "v": {
+    "t": "big",
+    "text": "UN OFICIO MILENARIO"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "En el antiguo Egipto, las plañideras representaban a las diosas Isis y Neftis.",
+   "v": {
+    "t": "big",
+    "text": "ISIS Y NEFTIS",
+    "small": "antiguo Egipto"
+   },
+   "tts": "En el antiguo Egipto, las plañideras representaban a las diosas Isis y Néftis."
+  },
+  {
+   "s": "origen",
+   "sub": "En la tumba del visir Ramose, de hace más de 3.000 años, ya aparecen pintadas.",
+   "v": {
+    "t": "big",
+    "text": "HACE MÁS DE 3.000 AÑOS",
+    "small": "tumba del visir Ramose"
+   },
+   "tts": "En la tumba del visir Ramose, de hace más de tres mil años, ya aparecen pintadas."
+  },
+  {
+   "s": "origen",
+   "sub": "Se tiraban del pelo, gritaban y se golpeaban el pecho.",
+   "v": {
+    "t": "list",
+    "title": "EL LLANTO EGIPCIO",
+    "items": [
+     "Tirarse del pelo",
+     "Gritar",
+     "Golpearse el pecho",
+     "Echarse tierra"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Y hasta se manchaban el cuerpo con tierra.",
+   "v": {
+    "t": "list",
+    "title": "EL LLANTO EGIPCIO",
+    "items": [
+     "Tirarse del pelo",
+     "Gritar",
+     "Golpearse el pecho",
+     "Echarse tierra"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "En Roma, la jefa se llamaba praefica: marcaba el tono del llanto a las demás.",
+   "v": {
+    "t": "big",
+    "text": "PRAEFICA",
+    "small": "la que dirigía el llanto en Roma"
+   },
+   "tts": "En Roma, la jefa se llamaba préfica... marcaba el tono del llanto a las demás."
+  },
+  {
+   "s": "origen",
+   "sub": "Y cuantas más plañideras había, más rico parecía el muerto.",
+   "v": {
+    "t": "queue",
+    "text": "MÁS LLANTO, MÁS RICO"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Tanto se pasaban que la Ley de las Doce Tablas, hacia el año 450 antes de Cristo, lo limitó.",
+   "v": {
+    "t": "big",
+    "text": "LEY DE LAS DOCE TABLAS",
+    "small": "hacia el 450 a. C."
+   },
+   "tts": "Tanto se pasaban que la Ley de las Doce Tablas, hacia el año cuatrocientos cincuenta antes de Cristo, lo limitó."
+  },
+  {
+   "s": "origen",
+   "sub": "Decía que las mujeres no se arañarían la cara ni harían lamentos por el funeral.",
+   "v": {
+    "t": "big",
+    "text": "NO ARAÑARSE LA CARA",
+    "small": "Tabla X, ley 3"
+   }
+  },
+  {
+   "s": "origen",
+   "sub": "Y hasta la Biblia las menciona: el profeta Jeremías pide llamar a las plañideras.",
+   "v": {
+    "t": "big",
+    "text": "JEREMÍAS 9",
+    "small": "llamad a las plañideras"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "¿Y en España? Aquí también hubo plañideras, y durante siglos.",
+   "v": {
+    "t": "big",
+    "text": "¿Y EN ESPAÑA?"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "En Galicia las llamaban choronas, y en el País Vasco, erostariak.",
+   "v": {
+    "t": "list",
+    "title": "CÓMO SE LLAMABAN",
+    "items": [
+     "Choronas (Galicia)",
+     "Erostariak (Euskadi)",
+     "Lloronas",
+     "Rezanderas"
+    ],
+    "n": 2,
+    "stagger": true
+   },
+   "tts": "En Galicia las llamaban choronas... y en el País Vasco, erostáriak."
+  },
+  {
+   "s": "espana",
+   "sub": "Desde el siglo catorce se hicieron leyes para acabar con ellas.",
+   "v": {
+    "t": "big",
+    "text": "SIGLO XIV",
+    "small": "leyes para erradicarlas"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Los obispos dieron poder a los curas de pueblo para prohibirlas, pero con poco éxito.",
+   "v": {
+    "t": "big",
+    "text": "CON POCO ÉXITO",
+    "small": "prohibidas por los obispos"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Y no eran baratas: muchas familias no podían pagar lo que pedían.",
+   "v": {
+    "t": "big",
+    "text": "NO ERAN BARATAS"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "En teoría desaparecieron en los años cincuenta, pero en algunos pueblos siguieron llorando.",
+   "v": {
+    "t": "big",
+    "text": "AÑOS 50",
+    "small": "en teoría, el final"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Al otro lado del Atlántico, en México, también se contrataban lloronas.",
+   "v": {
+    "t": "big",
+    "text": "MÉXICO",
+    "small": "lloronas de alquiler"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Un vecino de Ciudad de México recuerda que costaban veinte pesos, y cinco o diez más por llorar en el entierro.",
+   "v": {
+    "t": "big",
+    "text": "20 PESOS",
+    "small": "y 5 o 10 más por llorar en el entierro"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Hoy el oficio ha pasado de llorar a rezar: hay rezanderas que piden cien o doscientos pesos.",
+   "v": {
+    "t": "compare",
+    "title": "DE LLORAR A REZAR",
+    "a": [
+     "LLORONAS",
+     "20 PESOS",
+     "antes"
+    ],
+    "b": [
+     "REZANDERAS",
+     "100–200 PESOS",
+     "hoy"
+    ],
+    "show": 2
+   },
+   "tts": "Hoy el oficio ha pasado de llorar a rezar... hay rezanderas que piden cien o doscientos pesos."
+  },
+  {
+   "s": "china",
+   "sub": "Pero donde llorar sigue siendo un negocio serio es en China.",
+   "v": {
+    "t": "big",
+    "text": "CHINA",
+    "small": "el gran mercado del llanto"
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Allí hay plañideras profesionales en los funerales desde el siglo octavo.",
+   "v": {
+    "t": "big",
+    "text": "DESDE EL SIGLO VIII"
+   }
+  },
+  {
+   "s": "china",
+   "sub": "En 2019, el vídeo de una plañidera en un funeral de Henan superó los 4,7 millones de visitas.",
+   "v": {
+    "t": "num",
+    "val": 4.7,
+    "fmt": "{:.1f} M",
+    "comma": true,
+    "small": "de visitas · Henan, 2019"
+   },
+   "tts": "En dos mil diecinueve, el vídeo de una plañidera en un funeral de Henán superó los cuatro coma siete millones de visitas."
+  },
+  {
+   "s": "china",
+   "sub": "Ella contaba que llevaba más de veinte años llorando por desconocidos.",
+   "v": {
+    "t": "big",
+    "text": "MÁS DE 20 AÑOS",
+    "small": "llorando por desconocidos"
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Cada actuación dura una media hora.",
+   "v": {
+    "t": "table",
+    "title": "LLORAR EN CHINA",
+    "rows": [
+     [
+      "Duración",
+      "30 min"
+     ],
+     [
+      "Por funeral",
+      "cientos-miles ¥"
+     ],
+     [
+      "Las mejores",
+      "+200.000 ¥/año"
+     ],
+     [
+      "En dólares",
+      "+28.000 $/año"
+     ]
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Y por cada funeral se cobra desde varios cientos hasta varios miles de yuanes.",
+   "v": {
+    "t": "table",
+    "title": "LLORAR EN CHINA",
+    "rows": [
+     [
+      "Duración",
+      "30 min"
+     ],
+     [
+      "Por funeral",
+      "cientos-miles ¥"
+     ],
+     [
+      "Las mejores",
+      "+200.000 ¥/año"
+     ],
+     [
+      "En dólares",
+      "+28.000 $/año"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Las que más ganan superan los doscientos mil yuanes al año.",
+   "v": {
+    "t": "table",
+    "title": "LLORAR EN CHINA",
+    "rows": [
+     [
+      "Duración",
+      "30 min"
+     ],
+     [
+      "Por funeral",
+      "cientos-miles ¥"
+     ],
+     [
+      "Las mejores",
+      "+200.000 ¥/año"
+     ],
+     [
+      "En dólares",
+      "+28.000 $/año"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Eso son más de 28.000 dólares.",
+   "v": {
+    "t": "table",
+    "title": "LLORAR EN CHINA",
+    "rows": [
+     [
+      "Duración",
+      "30 min"
+     ],
+     [
+      "Por funeral",
+      "cientos-miles ¥"
+     ],
+     [
+      "Las mejores",
+      "+200.000 ¥/año"
+     ],
+     [
+      "En dólares",
+      "+28.000 $/año"
+     ]
+    ],
+    "n": 4
+   },
+   "tts": "Eso son más de veintiocho mil dólares."
+  },
+  {
+   "s": "china",
+   "sub": "Con ese dinero, decía, se compró una casa y su hijo mayor fue a la universidad.",
+   "v": {
+    "t": "big",
+    "text": "UNA CASA",
+    "small": "y un hijo en la universidad"
+   }
+  },
+  {
+   "s": "china",
+   "sub": "Y el espectáculo va en serio: en Chongqing, una compañía de siete personas llegó a bailar la danza del vientre ante el ataúd.",
+   "v": {
+    "t": "big",
+    "text": "DANZA DEL VIENTRE",
+    "small": "delante del ataúd · Chongqing"
+   },
+   "tts": "Y el espectáculo va en serio: en Chonquín, una compañía de siete personas llegó a bailar la danza del vientre ante el ataúd."
+  },
+  {
+   "s": "kenia",
+   "sub": "En Kenia, entre el pueblo luo, junto al lago Victoria, el oficio está creciendo.",
+   "v": {
+    "t": "big",
+    "text": "KENIA",
+    "small": "pueblo luo · lago Victoria"
+   }
+  },
+  {
+   "s": "kenia",
+   "sub": "Allí se cobra por sesiones: unos mil chelines cada vez que toca llorar.",
+   "v": {
+    "t": "big",
+    "text": "1.000 CHELINES",
+    "small": "por sesión de llanto"
+   }
+  },
+  {
+   "s": "kenia",
+   "sub": "Hay tres sesiones: cuando sale el cuerpo de la morgue, cuando llega a casa y durante la comida.",
+   "v": {
+    "t": "list",
+    "title": "LAS 3 SESIONES",
+    "items": [
+     "Sale de la morgue",
+     "Llega a casa",
+     "La comida"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "kenia",
+   "sub": "En 2018, un joven plañidero contaba que en un buen día podía sacar diez mil chelines.",
+   "v": {
+    "t": "big",
+    "text": "10.000 CHELINES",
+    "small": "en un buen día · 2018"
+   },
+   "tts": "En dos mil dieciocho, un joven plañidero contaba que en un buen día podía sacar diez mil chelines."
+  },
+  {
+   "s": "kenia",
+   "sub": "En 2026, la agencia AP habló con otro que cobra cerca de 80 dólares por trabajo.",
+   "v": {
+    "t": "num",
+    "val": 80,
+    "fmt": "{:.0f} $",
+    "small": "por funeral · AP, 2026"
+   },
+   "tts": "En dos mil veintiséis, la agencia A P habló con otro que cobra cerca de ochenta dólares por trabajo."
+  },
+  {
+   "s": "kenia",
+   "sub": "Pero solo le salen uno o dos trabajos al mes.",
+   "v": {
+    "t": "big",
+    "text": "1 O 2 AL MES"
+   }
+  },
+  {
+   "s": "kenia",
+   "sub": "¿Y por qué crece? Porque falta empleo, y en las ciudades muchos no tienen a su familia cerca.",
+   "v": {
+    "t": "list",
+    "title": "POR QUÉ CRECE",
+    "items": [
+     "Falta empleo",
+     "Familias dispersas",
+     "Funeral = estatus"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "kenia",
+   "sub": "Y entre los luo, un funeral lleno de gente es todo un símbolo de estatus.",
+   "v": {
+    "t": "list",
+    "title": "POR QUÉ CRECE",
+    "items": [
+     "Falta empleo",
+     "Familias dispersas",
+     "Funeral = estatus"
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Pero llorar a gritos tiene un precio para el cuerpo.",
+   "v": {
+    "t": "big",
+    "text": "TIENE UN PRECIO"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En China, la familia de una plañidera contaba que el oficio deja la voz ronca y problemas en los ojos.",
+   "v": {
+    "t": "list",
+    "title": "EL DESGASTE",
+    "items": [
+     "Voz ronca",
+     "Problemas en los ojos"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y hay que conocer al muerto: en Inglaterra, los dolientes se aprendían su vida, sus logros y sus fracasos.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE SE APRENDEN",
+    "items": [
+     "Quién era",
+     "Sus logros",
+     "Sus fracasos"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Una empresa de Essex los alquilaba por 45 libras las dos horas.",
+   "v": {
+    "t": "num",
+    "val": 45,
+    "fmt": "{:.0f} £",
+    "small": "dos horas · Essex, 2013"
+   },
+   "tts": "Una empresa de Ésex los alquilaba por cuarenta y cinco libras las dos horas."
+  },
+  {
+   "s": "nadie",
+   "sub": "Su responsable decía que se habían inspirado en el crecimiento del mercado en China.",
+   "v": {
+    "t": "big",
+    "text": "INSPIRADOS EN CHINA"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y en 2013 presumía de que las reservas subían un 50 % al año… pero hoy la empresa ya no existe.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "+{:.0f} %",
+    "small": "de reservas al año (2013) · hoy cerrada"
+   },
+   "tts": "Y en dos mil trece presumía de que las reservas subían un cincuenta por ciento al año... pero hoy la empresa ya no existe."
+  },
+  {
+   "s": "nadie",
+   "sub": "En Taiwán, con solo veintidós años, Liu Chun-lin dirigía una banda de plañideras de cinco personas.",
+   "v": {
+    "t": "big",
+    "text": "TAIWÁN, 22 AÑOS",
+    "small": "una banda de 5 plañideras · 2005"
+   },
+   "tts": "En Taiwán, con solo veintidós años, Liu Chun Lin dirigía una banda de plañideras de cinco personas."
+  },
+  {
+   "s": "nadie",
+   "sub": "En el funeral de una desconocida bailaba, lloraba, avanzaba de rodillas y cantaba la vida de la difunta.",
+   "v": {
+    "t": "list",
+    "title": "EN UN FUNERAL",
+    "items": [
+     "Bailar",
+     "Llorar",
+     "Ir de rodillas",
+     "Cantar su vida"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "¿Su truco? Imaginar que es parte de la familia.",
+   "v": {
+    "t": "big",
+    "text": "SOY DE LA FAMILIA",
+    "small": "su truco para llorar"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿da dinero llorar por desconocidos? En China, a algunas les ha dado para una casa.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "China: una casa",
+     "Kenia: 80 $/funeral",
+     "Inglaterra: cerró"
+    ],
+    "n": 1,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "En Kenia es un extra… y en Inglaterra fue un negocio que no aguantó.",
+   "v": {
+    "t": "list",
+    "title": "¿DA DINERO?",
+    "items": [
+     "China: una casa",
+     "Kenia: 80 $/funeral",
+     "Inglaterra: cerró"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Y tú? ¿Pagarías para que hubiera más gente llorando en tu funeral?",
+   "v": {
+    "t": "queue",
+    "text": "¿PAGARÍAS POR ESTO?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "LES PAGAN POR",
+  "titulo": "LLORAR EN FUNERALES",
+  "pegatina": "28.000 $",
+  "pegatina_sub": "AL AÑO"
+ },
+ "descripcion": "Plañideras profesionales: gente a la que le pagan por llorar en funerales de desconocidos. Un trabajo raro con más de 3.000 años de historia: cuánto se gana de verdad en China, Kenia, México o Inglaterra, cómo se hace y lo que nadie cuenta. Y sí: en España también hubo plañideras (las choronas gallegas).\n\n¿Pagarías para que hubiera más gente llorando en tu funeral? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?",
+ "fuentes": [
+  "Global Times (27 de noviembre de 2019): plañideras en China, de varios cientos a varios miles de yuanes por funeral, unos 30 minutos por actuación, algunas con más de 200.000 yuanes (28.000 $) al año; vídeo de un funeral en Xingyang (Henan) con más de 4,7 millones de visitas; la plañidera lleva más de 20 años, se compró una casa y su hijo mayor fue a la universidad; voz ronca y problemas en los ojos",
+  "NPR (26 de junio de 2013): compañía de siete personas en las afueras de Chongqing, con danza del vientre ante el ataúd",
+  "Wikipedia, 'Professional mourning' (con citas a Valdesogo 2014, Tyldesley 1995, Hong 2016 y Douglas 2017): Egipto (Isis y Neftis, gestos de duelo), China desde el siglo VIII, praeficae en Roma, Jeremías 9:17-18, Rent A Mourner ya cerrada",
+  "Ana Valtierra, Universidad Complutense de Madrid ('Plañideras. Iconografía de las profesionales del llanto funerario', 2020): tumba de Ramose (h. 1295 a. C.), praefica, choronas gallegas y erostariak vascas, leyes desde el siglo XIV, obispos que las prohibían con poco éxito, remuneración que muchas familias no podían pagar, desaparición teórica en los años 50",
+  "Ley de las Doce Tablas (h. 450 a. C.), Tabla X, 3 (traducción del Internet Ancient History Sourcebook, Fordham University): las mujeres no se arañarán la cara ni harán lamentos por el funeral",
+  "Chilango (2 de noviembre de 2017): lloronas en Ciudad de México por 20 pesos y 5 o 10 más por llorar en el entierro; rezanderas que piden 100 o 200 pesos",
+  "Kenyans.co.ke (24 de noviembre de 2018), con datos de Citizen: 1.000 chelines por sesión, tres sesiones, hasta 10.000 chelines en un día",
+  "Associated Press (mayo de 2026) y Africanews (17 de abril de 2026): plañideros luo en Kisumu, cerca de 80 $ por trabajo y uno o dos trabajos al mes; falta de empleo, familias dispersas y funerales como símbolo de estatus",
+  "HuffPost UK (marzo de 2013): Rent A Mourner (Essex), 45 £ por dos horas, los dolientes se aprenden la vida del difunto, inspirados en China, reservas +50 % al año",
+  "Taipei Times (16 de octubre de 2005): Liu Chun-lin, 22 años, banda de cinco plañideras en Taiwán; baila, llora, avanza de rodillas y canta la vida de la difunta; se imagina que es parte de la familia"
+ ],
+ "etiquetas": [
+  "plañideras",
+  "plañideras profesionales",
+  "trabajos raros",
+  "ganar dinero",
+  "cuánto se gana",
+  "funerales",
+  "llorar por dinero",
+  "China",
+  "Kenia",
+  "oficios antiguos",
+  "curiosidades"
+ ]
+}
