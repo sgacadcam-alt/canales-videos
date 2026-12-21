@@ -499,5 +499,20 @@
   "buffer_posts": "IG 6b2905d868c446cb9ac9bdbc, TikTok 6b2905d821e861b85b2532c2",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-21",
+  "tipo": "largo",
+  "titulo": "Algunas ganan 28.000 $ al año llorando en funerales",
+  "tema": "Plañideras: gente que cobra por llorar en funerales",
+  "archivo": "espera/2026-12-21-planideras-profesionales.mp4",
+  "guion": "guiones/2026-12-21-planideras-profesionales.json",
+  "asset": "6b2985df279b252a3c5b5fc1",
+  "publicacion": null,
+  "herramienta": "buffer",
+  "enlace": null,
+  "shorts": 1,
+  "youtube": null,
+  "nota": "Hecho para el hueco LARGO k=15 (2026-12-22T19:15+01:00), pero Buffer lo rechazó: 'maximum number of posts YouTube allows in a day (1)' (ese día ya está el Short del Pfand a las 07:14). Sin publicar: el vídeo y su asset de Buffer quedan listos. shorts=1 porque ya existe el Short independiente de las plañideras (2026-12-20)."
  }
 ]
