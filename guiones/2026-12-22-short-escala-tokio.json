@@ -1,0 +1,17 @@
+{"formato": "short",
+ "titulo": "Trenes de Tokio al 307 %: Japón tiene una escala oficial #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "En Tokio hubo trenes que iban al 307 % de su capacidad.", "tts": "En Tokio hubo trenes que iban al trescientos siete por ciento de su capacidad.", "v": {"t": "num", "val": 307, "fmt": "{:.0f} %", "small": "línea Yokosuka, 1965"}},
+  {"s": "a", "sub": "Y Japón tiene una escala oficial para medir lo lleno que va un tren.", "v": {"t": "big", "text": "LA ESCALA OFICIAL", "small": "de lo lleno que va un tren"}},
+  {"s": "a", "sub": "Al 100 %, todos van sentados o agarrados; al 150 %, aún lees el periódico abierto.", "tts": "Al cien por cien, todos van sentados o agarrados... al ciento cincuenta, aún lees el periódico abierto.", "v": {"t": "table", "title": "¿CÓMO DE LLENO?", "rows": [["100 %", "sentado o agarrado"], ["150 %", "lees el periódico"], ["180 %", "hay que doblarlo"], ["250 %", "no te puedes mover"]], "n": 2}},
+  {"s": "b", "sub": "Al 180 %, el periódico ya lo tienes que doblar.", "tts": "Al ciento ochenta por ciento, el periódico ya lo tienes que doblar.", "v": {"t": "table", "title": "¿CÓMO DE LLENO?", "rows": [["100 %", "sentado o agarrado"], ["150 %", "lees el periódico"], ["180 %", "hay que doblarlo"], ["250 %", "no te puedes mover"]], "n": 3}},
+  {"s": "b", "sub": "Y al 250 %, vas tan pegado a los demás que no te puedes mover.", "tts": "Y al doscientos cincuenta por ciento, vas tan pegado a los demás que no te puedes mover.", "v": {"t": "table", "title": "¿CÓMO DE LLENO?", "rows": [["100 %", "sentado o agarrado"], ["150 %", "lees el periódico"], ["180 %", "hay que doblarlo"], ["250 %", "no te puedes mover"]], "n": 4}},
+  {"s": "b", "sub": "Para cerrar las puertas nació un oficio: los oshiya, a los que pagan por empujarte dentro.", "tts": "Para cerrar las puertas nació un oficio: los óshiya, a los que pagan por empujarte dentro.", "v": {"t": "queue", "text": "OSHIYA: LOS QUE EMPUJAN"}},
+  {"s": "c", "sub": "Hoy la media de Tokio ha bajado al 143 %, pero la línea Hibiya sigue al 163 %.", "tts": "Hoy la media de Tokio ha bajado al ciento cuarenta y tres por ciento, pero la línea Jibiya sigue al ciento sesenta y tres.", "v": {"t": "compare", "title": "TOKIO, 2025", "a": ["MEDIA", "143 %", "todas las líneas"], "b": ["HIBIYA", "163 %", "la más llena"], "show": 2}},
+  {"s": "c", "sub": "¿Tú hasta qué porcentaje aguantarías cada mañana?", "v": {"t": "big", "text": "¿HASTA CUÁNTO AGUANTARÍAS?"}},
+  {"s": "c", "sub": "Suscríbete, y recuerda que en Tokio…", "tts": "Suscríbete... y recuerda que en Tokio...", "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Trenes abarrotados de Tokio: la escala oficial de Japón para medir lo lleno que va un tren y el trabajo raro que nació de ella, los empujadores (oshiya).\n¿Hasta qué porcentaje aguantarías cada mañana? Te leo en comentarios.",
+ "fuentes": ["Gobierno Metropolitano de Tokio (documento de planificación urbana): línea Yokosuka al 307 % en 1965", "Wikipedia, 'Passenger pusher' (con citas a prensa japonesa): escala oficial de ocupación (100 %, 150 %, 180 %, 200 %, 250 %)", "Ministerio de Territorio, Infraestructura y Transporte de Japón (2026): media de Tokio 143 % y línea Hibiya 163 % en el año fiscal 2025", "Bunshun Online (2025): los oshiya cobran 1.500 yenes la hora"],
+ "etiquetas": ["Tokio", "Japón", "metro", "oshiya", "trenes abarrotados", "trabajos raros", "curiosidades"]}
