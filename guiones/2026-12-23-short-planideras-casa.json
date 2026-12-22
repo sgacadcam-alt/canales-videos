@@ -1,0 +1,120 @@
+{
+ "formato": "short",
+ "titulo": "Se compró una casa llorando por desconocidos #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En China, una mujer se compró una casa llorando en funerales de desconocidos.",
+   "v": {
+    "t": "big",
+    "text": "SE COMPRÓ UNA CASA",
+    "small": "llorando en funerales"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Es plañidera profesional: lleva más de veinte años llorando por gente a la que no conoce.",
+   "v": {
+    "t": "queue",
+    "text": "LLORAR POR ENCARGO"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En 2019, un vídeo suyo en un funeral de Henan superó los 4,7 millones de visitas.",
+   "tts": "En dos mil diecinueve, un vídeo suyo en un funeral de Jenán superó los cuatro coma siete millones de visitas.",
+   "v": {
+    "t": "num",
+    "val": 4.7,
+    "fmt": "{:.1f} M",
+    "comma": true,
+    "small": "de visitas (2019)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Cada actuación dura una media hora, y por funeral se cobra de cientos a miles de yuanes.",
+   "v": {
+    "t": "num",
+    "val": 30,
+    "fmt": "{:.0f} min",
+    "small": "por actuación"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Las que más ganan superan los 200.000 yuanes al año: más de 28.000 dólares.",
+   "tts": "Las que más ganan superan los doscientos mil yuanes al año... más de veintiocho mil dólares.",
+   "v": {
+    "t": "num",
+    "val": 28,
+    "fmt": "{:.0f}.000 $",
+    "small": "al año (200.000 yuanes)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y con ese dinero, contaba, su hijo mayor pudo ir a la universidad.",
+   "v": {
+    "t": "big",
+    "text": "Y LA UNIVERSIDAD",
+    "small": "de su hijo mayor"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Pero tiene un precio: su familia dice que el oficio deja la voz ronca y problemas en los ojos.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE NADIE CUENTA",
+    "items": [
+     "Voz ronca",
+     "Problemas en los ojos"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú llorarías en el funeral de un desconocido por dinero?",
+   "v": {
+    "t": "big",
+    "text": "¿LLORARÍAS POR DINERO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y recuerda que…",
+   "tts": "Suscríbete... y recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Plañideras profesionales en China: cuánto se gana llorando en funerales de desconocidos, cuánto dura cada actuación y lo que nadie cuenta de este trabajo raro.\n¿Llorarías en el funeral de un desconocido por dinero? Te leo en comentarios.",
+ "fuentes": [
+  "Global Times (27 de noviembre de 2019): plañidera de Henan con más de 20 años de oficio; vídeo de un funeral con más de 4,7 millones de visitas; unos 30 minutos por actuación; de varios cientos a varios miles de yuanes por funeral; algunas superan los 200.000 yuanes (28.000 $) al año; se compró una casa y su hijo mayor fue a la universidad; voz ronca y problemas en los ojos"
+ ],
+ "etiquetas": [
+  "plañideras",
+  "plañideras profesionales",
+  "China",
+  "funerales",
+  "llorar por dinero",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

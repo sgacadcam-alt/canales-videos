@@ -1,0 +1,124 @@
+{
+ "formato": "short",
+ "titulo": "En 1955 Japón empezó a pagar por empujarte al tren #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En 1955, Japón empezó a pagar a gente por empujarte dentro del tren.",
+   "tts": "En mil novecientos cincuenta y cinco, Japón empezó a pagar a gente por empujarte dentro del tren.",
+   "v": {
+    "t": "big",
+    "text": "PAGADOS POR EMPUJAR",
+    "small": "Japón, desde 1955"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se llaman oshiya, y nacieron en los Ferrocarriles Nacionales de Japón.",
+   "tts": "Se llaman óshiya, y nacieron en los Ferrocarriles Nacionales de Japón.",
+   "v": {
+    "t": "big",
+    "text": "OSHIYA",
+    "small": "los que empujan"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "¿Por qué? Entre 1955 y 1965, unas 830.000 personas más empezaron a viajar al centro de Tokio.",
+   "tts": "¿Por qué? Entre mil novecientos cincuenta y cinco y mil novecientos sesenta y cinco, unas ochocientas treinta mil personas más empezaron a viajar al centro de Tokio.",
+   "v": {
+    "t": "big",
+    "text": "830.000 MÁS",
+    "small": "viajeros diarios (1955–1965)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tokio crecía más deprisa que sus trenes, y las puertas no se podían cerrar.",
+   "v": {
+    "t": "queue",
+    "text": "NO CABE NADIE MÁS"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Así que Shinjuku, Ikebukuro y Shibuya contrataban a estudiantes para empujar por las mañanas.",
+   "tts": "Así que Shinyuku, Ikebukuro y Shibuya contrataban a estudiantes para empujar por las mañanas.",
+   "v": {
+    "t": "list",
+    "title": "DÓNDE EMPUJABAN",
+    "items": [
+     "Shinjuku",
+     "Ikebukuro",
+     "Shibuya"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 1964, la revista Life ya hablaba de empujadores oficiales con guantes blancos.",
+   "tts": "En mil novecientos sesenta y cuatro, la revista Láif ya hablaba de empujadores oficiales con guantes blancos.",
+   "v": {
+    "t": "big",
+    "text": "GUANTES BLANCOS",
+    "small": "revista Life, 1964"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Pero Tokio no lo inventó: en 1918, en Nueva York, guardias y policías ya empujaban en el metro.",
+   "tts": "Pero Tokio no lo inventó... en mil novecientos dieciocho, en Nueva York, guardias y policías ya empujaban en el metro.",
+   "v": {
+    "t": "big",
+    "text": "NUEVA YORK, 1918",
+    "small": "metro de la calle 42"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú te habrías pagado la carrera empujando a desconocidos?",
+   "v": {
+    "t": "big",
+    "text": "¿TE PAGARÍAS LA CARRERA ASÍ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y recuerda que…",
+   "tts": "Suscríbete... y recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Empujadores del metro de Tokio (oshiya): cómo nació en 1955 el trabajo raro de meter a la gente a presión en los trenes, y por qué Nueva York ya lo hacía en 1918.\n¿Te habrías pagado la carrera empujando a desconocidos? Te leo en comentarios.",
+ "fuentes": [
+  "Bunshun Online (septiembre de 2025): los oshiya nacieron en 1955 en los Ferrocarriles Nacionales de Japón",
+  "Gobierno Metropolitano de Tokio (documento de planificación urbana): Shinjuku, Ikebukuro y Shibuya contrataban estudiantes para empujar; unas 830.000 personas más viajando al centro entre 1955 y 1965",
+  "Wikipedia, 'Passenger pusher' (con citas a LIFE 1964 y The New York Times 1918): empujadores con guantes blancos; guardias y policías empujando en el metro de la calle 42 de Nueva York en 1918"
+ ],
+ "etiquetas": [
+  "oshiya",
+  "empujadores del metro",
+  "Tokio",
+  "Japón",
+  "metro",
+  "trabajos raros",
+  "historia",
+  "curiosidades"
+ ]
+}

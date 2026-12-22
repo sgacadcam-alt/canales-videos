@@ -1,0 +1,130 @@
+{
+ "formato": "short",
+ "titulo": "Te pagan hasta 20 $ por ir de compras (y hay trampa) #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Te pagarían por ir de compras? Existe, y se llama cliente misterioso.",
+   "v": {
+    "t": "big",
+    "text": "TE PAGAN POR COMPRAR",
+    "small": "se llama cliente misterioso"
+   },
+   "tts": "¿Te pagarían por ir de compras? Existe... y se llama cliente misterioso."
+  },
+  {
+   "s": "a",
+   "sub": "Entras en una tienda, en un banco o en un restaurante como un cliente normal, y luego escribes un informe.",
+   "v": {
+    "t": "list",
+    "title": "DÓNDE VAS",
+    "items": [
+     "Tiendas",
+     "Bancos",
+     "Restaurantes"
+    ],
+    "n": 3,
+    "stagger": true
+   },
+   "tts": "Entras en una tienda, en un banco o en un restaurante como un cliente normal... y luego escribes un informe."
+  },
+  {
+   "s": "a",
+   "sub": "¿Y cuánto se cobra? En Estados Unidos, una visita típica se paga entre 5 y 20 dólares.",
+   "tts": "¿Y cuánto se cobra? En Estados Unidos, una visita típica se paga entre cinco y veinte dólares.",
+   "v": {
+    "t": "compare",
+    "title": "POR VISITA",
+    "a": [
+     "MÍNIMO",
+     "5 $",
+     "EE. UU."
+    ],
+    "b": [
+     "MÁXIMO",
+     "20 $",
+     "EE. UU."
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Cada visita dura de un cuarto de hora a una hora, y a veces solo te pagan la cena.",
+   "v": {
+    "t": "big",
+    "text": "A VECES, SOLO LA CENA",
+    "small": "sin cobrar por tu tiempo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Para ganar algo de verdad, una veterana dice que hay que apuntarse en al menos cien empresas.",
+   "v": {
+    "t": "num",
+    "val": 100,
+    "fmt": "{:.0f}",
+    "small": "empresas para apuntarse, como mínimo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y ojo con el timo: te mandan un cheque falso y te piden comprar tarjetas de regalo.",
+   "v": {
+    "t": "queue",
+    "text": "OJO AL TIMO"
+   },
+   "tts": "Y ojo con el timo... te mandan un cheque falso, y te piden comprar tarjetas de regalo."
+  },
+  {
+   "s": "c",
+   "sub": "Las empresas de verdad nunca te cobran por apuntarte.",
+   "v": {
+    "t": "big",
+    "text": "NUNCA PAGUES POR ENTRAR"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú harías de espía en tu súper por veinte dólares?",
+   "v": {
+    "t": "big",
+    "text": "¿ESPIARÍAS EN TU SÚPER?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que compres, piensa…",
+   "tts": "Suscríbete... y la próxima vez que compres, piensa...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cliente misterioso (mystery shopper): cuánto se cobra por ir de compras haciéndote pasar por un cliente normal, cuánto dura cada visita y el timo del cheque falso que hay que conocer.\n¿Harías de espía en tu súper por 20 dólares? Te leo en comentarios.",
+ "fuentes": [
+  "Oficina de Estadísticas Laborales de EE. UU., Career Outlook (2016): una visita típica se paga entre 5 y 20 $; dura de 15 minutos a una hora; a veces solo se reembolsan los gastos, como una cena; una veterana recomienda apuntarse en al menos 100 empresas; las ofertas legítimas no cobran por apuntarse",
+  "Comisión Federal de Comercio de EE. UU. (FTC, abril de 2024): el timo del cliente misterioso con cheque falso y tarjetas regalo"
+ ],
+ "etiquetas": [
+  "cliente misterioso",
+  "mystery shopper",
+  "ganar dinero",
+  "trabajos raros",
+  "cuánto se gana",
+  "timos",
+  "curiosidades"
+ ]
+}
