@@ -409,7 +409,7 @@
   "publicacion": "2026-12-20T07:10 público (Buffer)",
   "herramienta": "buffer",
   "enlace": "buffer post 6b26e448425e7504c4587c7d",
-  "shorts": 2,
+  "shorts": 3,
   "youtube": "2026-12-20T07:10+01:00 buffer 6b26e448425e7504c4587c7d (hueco LARGO k=10)",
   "nota": "Ya hay un Short independiente del mismo tema (empujadores, 20/12 09:00 en Instagram y TikTok); los Shorts que salgan de este largo deben usar otros ángulos (escala de ocupación, sueldo, paraguas de junio)."
  },
@@ -511,8 +511,53 @@
   "publicacion": null,
   "herramienta": "buffer",
   "enlace": null,
-  "shorts": 1,
+  "shorts": 2,
   "youtube": null,
   "nota": "Hecho para el hueco LARGO k=15 (2026-12-22T19:15+01:00), pero Buffer lo rechazó: 'maximum number of posts YouTube allows in a day (1)' (ese día ya está el Short del Pfand a las 07:14). Sin publicar: el vídeo y su asset de Buffer quedan listos. shorts=1 porque ya existe el Short independiente de las plañideras (2026-12-20)."
+ },
+ {
+  "fecha": "2026-12-22",
+  "tipo": "short",
+  "titulo": "En 1955 Japón empezó a pagar por empujarte al tren #shorts",
+  "tema": "Los empujadores del metro de Tokio",
+  "archivo": "espera/2026-12-23-short-empujadores-origen.mp4",
+  "guion": "guiones/2026-12-23-short-empujadores-origen.json",
+  "asset": "6b2a5af0b511610c4bc1a74f",
+  "publicacion": "2026-12-23T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-23-short-empujadores-origen.mp4",
+  "buffer_posts": "IG 6b2a5b0a706b0a798087e786, TikTok 6b2a5b0b0ae31c9840a3b8eb",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-22",
+  "tipo": "short",
+  "titulo": "Se compró una casa llorando por desconocidos #shorts",
+  "tema": "Plañideras: gente que cobra por llorar en funerales",
+  "archivo": "espera/2026-12-23-short-planideras-casa.mp4",
+  "guion": "guiones/2026-12-23-short-planideras-casa.json",
+  "asset": "6b2a5af16ee34ee738b8eb3f",
+  "publicacion": "2026-12-23T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-23-short-planideras-casa.mp4",
+  "buffer_posts": "IG 6b2a5b0c0a319e7d228b3d37, TikTok 6b2a5b0d0ae31c9840a3b96d",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-22",
+  "tipo": "short",
+  "titulo": "Te pagan hasta 20 $ por ir de compras (y hay trampa) #shorts",
+  "tema": "Compradores misteriosos: cobrar por ir de compras (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-23-short-cliente-misterioso.mp4",
+  "guion": "guiones/2026-12-23-short-cliente-misterioso.json",
+  "asset": "6b2a5af273f41af2a045e4e3",
+  "publicacion": "2026-12-23T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-23-short-cliente-misterioso.mp4",
+  "buffer_posts": "IG 6b2a5b0e0a319e7d228b3d48, TikTok 6b2a5b0f0ae31c9840a3b99b",
+  "shorts": 0,
+  "youtube": null
  }
 ]
