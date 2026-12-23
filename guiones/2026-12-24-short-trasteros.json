@@ -1,0 +1,141 @@
+{
+ "formato": "short",
+ "titulo": "Pagan 300 $ por un trastero abandonado: ¿hay tesoro? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Pagarías por un trastero abandonado sin saber lo que hay dentro?",
+   "v": {
+    "t": "big",
+    "text": "¿PUJARÍAS A CIEGAS?",
+    "small": "subastas de trasteros"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En Estados Unidos pasa cada día, y la puja ganadora ronda de media los 300 dólares.",
+   "tts": "En Estados Unidos pasa cada día... y la puja ganadora ronda de media los trescientos dólares.",
+   "v": {
+    "t": "num",
+    "val": 300,
+    "fmt": "{:.0f} $",
+    "small": "puja media por un trastero"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Pero hay extras: un 10 % de comisión y una fianza de limpieza de 50 a 100 dólares.",
+   "tts": "Pero hay extras: un diez por ciento de comisión, y una fianza de limpieza de cincuenta a cien dólares.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE PAGAS",
+    "rows": [
+     [
+      "Puja media",
+      "300 $"
+     ],
+     [
+      "Comisión",
+      "10 %"
+     ],
+     [
+      "Fianza",
+      "50–100 $"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y suele haber solo 48 horas para vaciarlo, o te toca pagar el alquiler.",
+   "tts": "Y suele haber solo cuarenta y ocho horas para vaciarlo... o te toca pagar el alquiler.",
+   "v": {
+    "t": "num",
+    "val": 48,
+    "fmt": "{:.0f} h",
+    "small": "para dejarlo vacío"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y los tesoros de la tele? En 2012, un protagonista de Storage Wars denunció que eran un montaje.",
+   "tts": "¿Y los tesoros de la tele? En dos mil doce, un protagonista de Estórich Guors denunció que eran un montaje.",
+   "v": {
+    "t": "big",
+    "text": "STORAGE WARS, 2012",
+    "small": "demanda por objetos plantados"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Según él, plantaron periódicos de la muerte de Elvis y hasta un coche bajo la basura. La cadena lo negó.",
+   "tts": "Según él, plantaron periódicos de la muerte de Elvis, y hasta un coche bajo la basura... La cadena lo negó.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE DENUNCIÓ",
+    "items": [
+     "Periódicos de Elvis",
+     "Un coche escondido",
+     "Trasteros preparados"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En la vida real, casi todo son cosas de casa: un veterano recuerda un solo gran hallazgo, un quad de 6.000 dólares.",
+   "tts": "En la vida real, casi todo son cosas de casa... un veterano recuerda un solo gran hallazgo, un cuad de seis mil dólares.",
+   "v": {
+    "t": "num",
+    "val": 6,
+    "fmt": "{:.0f}.000 $",
+    "small": "su único gran hallazgo: un quad"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pujarías a ciegas por un trastero?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE ARRIESGARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y piénsalo bien antes de pujar…",
+   "tts": "Suscríbete... y piénsalo bien antes de pujar...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Subastas de trasteros abandonados: cuánto se paga de verdad por un trastero, qué gastos extra hay y lo que no sale en la tele (la demanda que acusó a Storage Wars de plantar objetos).\n¿Pujarías a ciegas por un trastero? Te leo en comentarios.",
+ "fuentes": [
+  "StorageCafe (junio de 2025), con datos de Inside Self Storage y testimonios de gestores: puja ganadora media de unos 300 $; comisión del comprador del 10 %; fianza de limpieza de 50–100 $; unas 48 horas para vaciarlo; la mayoría son enseres de casa; un único gran hallazgo recordado, un quad de 6.000 $",
+  "ABA Journal (diciembre de 2012): la demanda de Dave Hester contra A&E acusa a Storage Wars de plantar objetos, como periódicos de la muerte de Elvis y un BMW Mini bajo la basura",
+  "International Business Times (marzo de 2013): A&E y el subastador negaron las acusaciones; un juez desestimó la reclamación por prácticas comerciales desleales"
+ ],
+ "etiquetas": [
+  "subastas de trasteros",
+  "trasteros abandonados",
+  "Storage Wars",
+  "ganar dinero",
+  "trabajos raros",
+  "cuánto se gana",
+  "curiosidades"
+ ]
+}

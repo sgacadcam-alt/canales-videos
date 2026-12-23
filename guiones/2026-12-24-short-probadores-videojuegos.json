@@ -1,0 +1,140 @@
+{
+ "formato": "short",
+ "titulo": "Les pagan 20 $ la hora por jugar… y no es un chollo #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Te pagarían por jugar a videojuegos? Sí… pero no como te imaginas.",
+   "tts": "¿Te pagarían por jugar a videojuegos? Sí... pero no como te imaginas.",
+   "v": {
+    "t": "big",
+    "text": "¿COBRAR POR JUGAR?",
+    "small": "probadores de videojuegos"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Un probador no juega: busca fallos, y puede pasar seis meses o un año con el mismo juego.",
+   "tts": "Un probador no juega... busca fallos, y puede pasar seis meses o un año con el mismo juego.",
+   "v": {
+    "t": "list",
+    "title": "SU TRABAJO",
+    "items": [
+     "Cada nivel",
+     "Una y otra vez",
+     "En cada idioma"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En 2014, uno con tres a seis años de experiencia ganaba de media unos 38.800 dólares al año en Estados Unidos.",
+   "tts": "En dos mil catorce, uno con tres a seis años de experiencia ganaba de media unos treinta y ocho mil ochocientos dólares al año en Estados Unidos.",
+   "v": {
+    "t": "num",
+    "val": 38.8,
+    "fmt": "{:.1f}00 $",
+    "small": "al año, con 3–6 años de experiencia"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2021, el estudio de Call of Duty Raven despidió al menos a doce probadores.",
+   "tts": "En dos mil veintiuno, el estudio de Cal of Diuti Reiven despidió al menos a doce probadores.",
+   "v": {
+    "t": "big",
+    "text": "AL MENOS 12 FUERA",
+    "small": "Raven Software, diciembre de 2021"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Les habían prometido una subida de un dólar y medio: hasta 18,50 la hora.",
+   "tts": "Les habían prometido una subida de un dólar y medio... hasta dieciocho con cincuenta la hora.",
+   "v": {
+    "t": "num",
+    "val": 18.5,
+    "fmt": "{:.2f} $",
+    "comma": true,
+    "small": "la hora prometida"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Hubo huelga, y en 2022 Activision hizo fijos a unos 1.100 probadores, a 20 $ la hora o más.",
+   "tts": "Hubo huelga... y en dos mil veintidós Áctivision hizo fijos a unos mil cien probadores, a veinte dólares la hora o más.",
+   "v": {
+    "t": "compare",
+    "title": "TRAS LA HUELGA",
+    "a": [
+     "FIJOS",
+     "≈1.100",
+     "probadores"
+    ],
+    "b": [
+     "MÍNIMO",
+     "20 $",
+     "la hora"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Y su primer convenio, en 2025, acabó con el crunch: las horas extra obligatorias sin fin.",
+   "tts": "Y su primer convenio, en dos mil veinticinco, acabó con el cranch... las horas extra obligatorias sin fin.",
+   "v": {
+    "t": "big",
+    "text": "ADIÓS AL CRUNCH",
+    "small": "primer convenio, 2025"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Jugarías al mismo juego un año entero por 20 dólares la hora?",
+   "tts": "¿Jugarías al mismo juego un año entero por veinte dólares la hora?",
+   "v": {
+    "t": "big",
+    "text": "¿UN AÑO EL MISMO JUEGO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que te pregunten…",
+   "tts": "Suscríbete... y la próxima vez que te pregunten...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Probador de videojuegos (tester o QA): cuánto se gana de verdad, en qué consiste el trabajo y por qué los probadores de Call of Duty acabaron en huelga.\n¿Jugarías al mismo juego un año entero por 20 dólares la hora? Te leo en comentarios.",
+ "fuentes": [
+  "Yahoo Games (julio de 2014), con la encuesta salarial de Gamasutra de 2014 y declaraciones de un productor de Bethesda: probadores con 3–6 años de experiencia, unos 38.833 $ al año de media; el mismo juego durante seis meses, un año o más; cada nivel, una y otra vez, en cada idioma",
+  "PC Gamer (diciembre de 2021), citando a The Washington Post: Raven Software despidió al menos a 12 probadores a los que se había prometido una subida de 1,50 $ hasta 18,50 $ la hora",
+  "Engadget (abril de 2022): Activision Blizzard hace fijos a unos 1.100 probadores en EE. UU. con un mínimo de 20 $ la hora",
+  "PC Gamer (agosto de 2025): tras una huelga de casi dos meses desde diciembre de 2021, el primer convenio de los probadores de Raven elimina el crunch y las horas extra obligatorias prolongadas"
+ ],
+ "etiquetas": [
+  "probador de videojuegos",
+  "game tester",
+  "trabajos raros",
+  "cuánto se gana",
+  "videojuegos",
+  "Call of Duty",
+  "ganar dinero"
+ ]
+}

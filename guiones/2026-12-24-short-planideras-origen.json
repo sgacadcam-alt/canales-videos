@@ -1,0 +1,37 @@
+{
+ "formato": "short",
+ "titulo": "Hace 3.000 años ya cobraban por llorar en funerales #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "Hace más de 3.000 años ya se pintaban plañideras profesionales en las tumbas de Egipto.",
+   "tts": "Hace más de tres mil años ya se pintaban plañideras profesionales en las tumbas de Egipto.",
+   "v": {"t": "big", "text": "HACE 3.000 AÑOS", "small": "tumba del visir Ramose, Egipto"}},
+  {"s": "a", "sub": "Representaban a las diosas Isis y Neftis, y se tiraban del pelo y se golpeaban el pecho.",
+   "tts": "Representaban a las diosas Isis y Néftis... y se tiraban del pelo y se golpeaban el pecho.",
+   "v": {"t": "list", "title": "EL LLANTO EGIPCIO", "items": ["Tirarse del pelo", "Gritar", "Golpearse el pecho"], "n": 3, "stagger": true}},
+  {"s": "a", "sub": "En Roma, la jefa del llanto se llamaba praefica, y marcaba el tono a las demás.",
+   "tts": "En Roma, la jefa del llanto se llamaba préfica... y marcaba el tono a las demás.",
+   "v": {"t": "big", "text": "PRAEFICA", "small": "la que dirigía el llanto en Roma"}},
+  {"s": "b", "sub": "Y cuantas más plañideras había, más rico parecía el muerto.",
+   "v": {"t": "queue", "text": "MÁS LLANTO, MÁS RICO"}},
+  {"s": "b", "sub": "Tanto se pasaban que la Ley de las Doce Tablas, hacia el 450 antes de Cristo, puso límites.",
+   "tts": "Tanto se pasaban que la Ley de las Doce Tablas, hacia el cuatrocientos cincuenta antes de Cristo, puso límites.",
+   "v": {"t": "big", "text": "LEY DE LAS DOCE TABLAS", "small": "hacia el 450 a. C."}},
+  {"s": "b", "sub": "En España, desde el siglo catorce hubo leyes contra ellas, pero con poco éxito.",
+   "v": {"t": "big", "text": "SIGLO XIV", "small": "leyes contra las plañideras"}},
+  {"s": "b", "sub": "Y no eran baratas: muchas familias no podían pagar lo que pedían.",
+   "v": {"t": "big", "text": "NO ERAN BARATAS"}},
+  {"s": "c", "sub": "¿Tú pagarías para que lloraran más en tu funeral?",
+   "v": {"t": "big", "text": "¿PAGARÍAS POR ESTO?"}},
+  {"s": "c", "sub": "Suscríbete, porque este negocio empezó…",
+   "tts": "Suscríbete... porque este negocio empezó...",
+   "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Plañideras profesionales: la historia de uno de los trabajos raros más antiguos del mundo, gente que cobraba por llorar en funerales desde el antiguo Egipto hasta la España del siglo XIV.\n¿Pagarías para que lloraran más en tu funeral? Te leo en comentarios.",
+ "fuentes": [
+  "Ana Valtierra, Universidad Complutense de Madrid ('Plañideras. Iconografía de las profesionales del llanto funerario', 2020): tumba de Ramose (h. 1295 a. C.), praefica romana, leyes desde el siglo XIV, prohibiciones con poco éxito, remuneración que muchas familias no podían pagar",
+  "Wikipedia, 'Professional mourning' (con citas a Tyldesley 1995): plañideras egipcias como Isis y Neftis y sus gestos de duelo; en Roma, más plañideras daban más prestigio al difunto",
+  "Ley de las Doce Tablas (h. 450 a. C.), Tabla X, 3 (Internet Ancient History Sourcebook, Fordham University)"
+ ],
+ "etiquetas": ["plañideras", "plañideras profesionales", "historia", "antiguo Egipto", "Roma", "oficios antiguos", "trabajos raros"]
+}
