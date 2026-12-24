@@ -649,5 +649,20 @@
   "buffer_posts": "IG 6b2cfa6dcf4001168b703180, TikTok 6b2cfa6d2880381f194f5686",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-24",
+  "tipo": "largo",
+  "titulo": "La trufa negra pasó de 1.500 € el kilo a 150 €: ¿y ahora?",
+  "tema": "Truferos: cuánto vale encontrar una trufa negra",
+  "archivo": "espera/2026-12-24-truferos-trufa-negra.mp4",
+  "guion": "guiones/2026-12-24-truferos-trufa-negra.json",
+  "asset": "6b2d7dd7046e2402d34812f9",
+  "publicacion": "2026-12-25T07:20+01:00 YouTube",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-24-truferos-trufa-negra.mp4",
+  "shorts": 1,
+  "youtube": "2026-12-25T07:20+01:00 buffer 6b2d7df37d6a8c0c2291030c (hueco LARGO k=20)",
+  "nota": "shorts=1 porque ya existe el Short independiente de la trufa negra (2026-12-18). Miniatura: espera/2026-12-24-truferos-trufa-negra.jpg (subir a mano en YouTube Studio)."
  }
 ]

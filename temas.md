@@ -4,7 +4,6 @@ Cada ejecución toma el primer tema de "Pendientes" que no esté en publicados.j
 Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 
 ## Pendientes
-- Truferos: cuánto vale encontrar una trufa negra
 - El mercado del pelo natural: cuánto pagan por tu melena
 - Recargadores de patinetes eléctricos: cobrar por enchufarlos de noche
 - Paseadores de perros en Nueva York: cuánto ganan
@@ -35,3 +34,4 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Palés de devoluciones de Amazon: ¿negocio o timo? (hecho, sin publicar: ver nota en publicados.json)
 - Los empujadores del metro de Tokio
 - Plañideras: gente que cobra por llorar en funerales (hecho, sin publicar: Buffer rechazó el hueco del 22/12 19:15 por el límite de 1 vídeo de YouTube al día; ver publicados.json)
+- Truferos: cuánto vale encontrar una trufa negra
