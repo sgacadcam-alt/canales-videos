@@ -604,5 +604,50 @@
   "buffer_posts": "IG 6b2bac7197ccd0c07eef637c, TikTok 6b2bac7117fd51e0afd544d8",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-24",
+  "tipo": "short",
+  "titulo": "Vendió 50.000 pares de zapatillas en un año: ¿y gana? #shorts",
+  "tema": "Revendedores de zapatillas: cuánto se gana de verdad (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-25-short-zapatillas.mp4",
+  "guion": "guiones/2026-12-25-short-zapatillas.json",
+  "asset": "6b2cfa52a058d7495b469ccf",
+  "publicacion": "2026-12-25T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-25-short-zapatillas.mp4",
+  "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-24",
+  "tipo": "short",
+  "titulo": "Alquilar 2 gallinas cuesta 475 $: ¿salen a cuenta? #shorts",
+  "tema": "Alquilar gallinas: el negocio más raro del huevo (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-25-short-gallinas.mp4",
+  "guion": "guiones/2026-12-25-short-gallinas.json",
+  "asset": "6b2cfa53a757e353b427bf62",
+  "publicacion": "2026-12-25T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-25-short-gallinas.mp4",
+  "buffer_posts": "IG 6b2cfa6ccf4001168b70317c, TikTok 6b2cfa6ca67e7d5caa88c7ad",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-24",
+  "tipo": "short",
+  "titulo": "Recaudaron 600 millones para criar insectos… y quebraron #shorts",
+  "tema": "Granjas de insectos para comer (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-25-short-insectos.mp4",
+  "guion": "guiones/2026-12-25-short-insectos.json",
+  "asset": "6b2cfa542549fc126c0d70bd",
+  "publicacion": "2026-12-25T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-25-short-insectos.mp4",
+  "buffer_posts": "IG 6b2cfa6dcf4001168b703180, TikTok 6b2cfa6d2880381f194f5686",
+  "shorts": 0,
+  "youtube": null
  }
 ]
