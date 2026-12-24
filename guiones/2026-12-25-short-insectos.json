@@ -1,0 +1,136 @@
+{
+ "formato": "short",
+ "titulo": "Recaudaron 600 millones para criar insectos… y quebraron #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Cómo se pierden 600 millones de dólares criando insectos?",
+   "tts": "¿Cómo se pierden seiscientos millones de dólares criando insectos?",
+   "v": {
+    "t": "num",
+    "val": 600,
+    "fmt": "{:.0f} M$",
+    "small": "recaudados por una granja de insectos"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Ynsect nació en Francia en 2011 para criar insectos y convertirlos en pienso.",
+   "tts": "Insect nació en Francia en dos mil once, para criar insectos y convertirlos en pienso.",
+   "v": {
+    "t": "big",
+    "text": "YNSECT, FRANCIA",
+    "small": "proteína de insecto desde 2011"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Hasta Robert Downey Junior invirtió, y la promocionó en la tele en 2021.",
+   "tts": "Hasta Róbert Dáuni Júnior invirtió... y la promocionó en la tele en dos mil veintiuno.",
+   "v": {
+    "t": "big",
+    "text": "¿IRON MAN INVIRTIÓ?",
+    "small": "a través de su fondo"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Levantó una gigafábrica en el norte de Francia: la llamaron la granja de bichos más cara del mundo.",
+   "tts": "Levantó una gigafábrica en el norte de Francia... la llamaron la granja de bichos más cara del mundo.",
+   "v": {
+    "t": "big",
+    "text": "LA GRANJA DE BICHOS MÁS CARA",
+    "small": "Poulainville, Francia"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Sus ingresos nunca llegaron a 18 millones de euros, y en 2023 perdió casi 80 millones.",
+   "tts": "Sus ingresos nunca llegaron a dieciocho millones de euros... y en dos mil veintitrés perdió casi ochenta millones.",
+   "v": {
+    "t": "compare",
+    "title": "LAS CUENTAS",
+    "a": [
+     "INGRESOS",
+     "17,8 M€",
+     "su mejor año, 2021"
+    ],
+    "b": [
+     "PÉRDIDAS",
+     "79,7 M€",
+     "en 2023"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "El problema: el pienso se vende por precio, y los insectos comían restos de cereal que ya eran pienso.",
+   "tts": "El problema... el pienso se vende por precio, y los insectos comían restos de cereal que ya eran pienso.",
+   "v": {
+    "t": "list",
+    "title": "POR QUÉ FALLÓ",
+    "items": [
+     "Pienso muy barato",
+     "Un paso más caro",
+     "Fábrica antes de tiempo"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En diciembre de 2025 la liquidaron, tras recibir unos 148 millones de euros de dinero público.",
+   "tts": "En diciembre de dos mil veinticinco la liquidaron... tras recibir unos ciento cuarenta y ocho millones de euros de dinero público.",
+   "v": {
+    "t": "num",
+    "val": 148,
+    "fmt": "{:.0f} M€",
+    "small": "de dinero público, según el Gobierno francés"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú crees que los insectos tienen futuro como comida?",
+   "v": {
+    "t": "queue",
+    "text": "¿TIENEN FUTURO?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y pregúntate cómo se pierden tantos millones…",
+   "tts": "Suscríbete... y pregúntate cómo se pierden tantos millones...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Granjas de insectos: el negocio que iba a alimentar al mundo. Cómo Ynsect, la startup francesa de proteína de insecto, recaudó 600 millones de dólares y acabó liquidada.\n¿Crees que los insectos tienen futuro como comida? Te leo en comentarios.",
+ "fuentes": [
+  "TechCrunch (diciembre de 2025): Ynsect recaudó más de 600 millones de dólares, con inversores como el fondo FootPrint Coalition de Robert Downey Jr., que la promocionó en el Late Show en 2021; su gigafábrica del norte de Francia, llamada la granja de bichos más cara del mundo; ingresos máximos de 17,8 M€ en 2021 y pérdidas de 79,7 M€ en 2023; apostó por el pienso, un mercado que compite en precio, con insectos alimentados con subproductos de cereal que ya servían de pienso; liquidación judicial",
+  "Maddyness (enero de 2026), con datos del Ministerio de Economía francés: fundada en 2011; unos 148 M€ de dinero público entre 2012 y 2025; fábrica en Poulainville (Somme); liquidada a principios de diciembre de 2025"
+ ],
+ "etiquetas": [
+  "granjas de insectos",
+  "comer insectos",
+  "Ynsect",
+  "startups",
+  "negocios raros",
+  "trabajos raros",
+  "curiosidades"
+ ]
+}

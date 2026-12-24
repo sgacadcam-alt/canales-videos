@@ -1,0 +1,141 @@
+{
+ "formato": "short",
+ "titulo": "Alquilar 2 gallinas cuesta 475 $: ¿salen a cuenta? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Pagarías 475 dólares por tener dos gallinas en tu jardín… solo unos meses?",
+   "tts": "¿Pagarías cuatrocientos setenta y cinco dólares por tener dos gallinas en tu jardín... solo unos meses?",
+   "v": {
+    "t": "num",
+    "val": 475,
+    "fmt": "{:.0f} $",
+    "small": "por alquilar dos gallinas"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Es Rent the Chicken, un negocio que montó en 2013 una pareja de Pensilvania.",
+   "tts": "Es Rent de Chíquen, un negocio que montó en dos mil trece una pareja de Pensilvania.",
+   "v": {
+    "t": "big",
+    "text": "GALLINAS DE ALQUILER",
+    "small": "Estados Unidos, desde 2013"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Un granjero te trae las gallinas, el gallinero y la comida para seis meses.",
+   "tts": "Un granjero te trae las gallinas, el gallinero... y la comida para seis meses.",
+   "v": {
+    "t": "list",
+    "title": "QUÉ INCLUYE",
+    "items": [
+     "2 a 4 gallinas",
+     "Gallinero portátil",
+     "Pienso de 6 meses"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Ya tiene más de 50 granjas asociadas en Estados Unidos y Canadá.",
+   "tts": "Ya tiene más de cincuenta granjas asociadas en Estados Unidos y Canadá.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "+{:.0f}",
+    "small": "granjas asociadas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Dos gallinas ponen de 8 a 14 huevos a la semana, y el paquete más caro cuesta 875 dólares.",
+   "tts": "Dos gallinas ponen de ocho a catorce huevos a la semana... El paquete más caro, ochocientos setenta y cinco dólares.",
+   "v": {
+    "t": "table",
+    "title": "LOS NÚMEROS",
+    "rows": [
+     [
+      "Huevos por semana",
+      "8–14"
+     ],
+     [
+      "Paquete básico",
+      "475 $"
+     ],
+     [
+      "El más caro",
+      "875 $"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La pega: aunque pongan 14 huevos todas las semanas, cada huevo sale por más de un dólar.",
+   "tts": "La pega... aunque pongan catorce huevos todas las semanas, cada huevo sale por más de un dólar.",
+   "v": {
+    "t": "big",
+    "text": "MÁS DE 1 $ POR HUEVO",
+    "small": "en el mejor de los casos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En otoño el granjero se las lleva a pasar el invierno, o te las puedes quedar.",
+   "tts": "En otoño, el granjero se las lleva a pasar el invierno... o te las puedes quedar.",
+   "v": {
+    "t": "big",
+    "text": "¿DEVOLVER O ADOPTAR?",
+    "small": "al acabar la temporada"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú alquilarías gallinas por tener huevos frescos?",
+   "v": {
+    "t": "queue",
+    "text": "¿LAS ALQUILARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y piensa si pagarías 475 dólares…",
+   "tts": "Suscríbete... y piensa si pagarías cuatrocientos setenta y cinco dólares...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Alquilar gallinas: el negocio más raro del huevo. Cuánto cuesta alquilar dos gallinas en Estados Unidos, qué incluye y por qué cada huevo sale caro.\n¿Alquilarías gallinas por tener huevos frescos? Te leo en comentarios.",
+ "fuentes": [
+  "Seven Days, Vermont (marzo de 2022, actualizado en 2025): Rent the Chicken lo fundaron Jenn y Phil Tompkins, de Pensilvania, en 2013; más de 50 granjas asociadas en EE. UU. y Canadá; de 2 a 4 gallinas por casa; dos gallinas ponen de 8 a 14 huevos por semana; seis meses con pienso incluido; precios por temporada de 475 $ a 875 $; en otoño se recogen y pasan el invierno en la granja, o se pueden adoptar",
+  "NBC Washington (marzo de 2025): incluye gallinas, gallinero, pienso y material; puede que no ahorres en huevos; se pueden comprar al final",
+  "Cálculo propio: 475 $ entre un máximo de 14 huevos por semana durante unas 26 semanas da más de 1 $ por huevo"
+ ],
+ "etiquetas": [
+  "alquilar gallinas",
+  "gallinas ponedoras",
+  "huevos caseros",
+  "negocios raros",
+  "ganar dinero",
+  "trabajos raros",
+  "curiosidades"
+ ]
+}

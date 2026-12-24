@@ -1,0 +1,37 @@
+{
+ "formato": "short",
+ "titulo": "Vendió 50.000 pares de zapatillas en un año: ¿y gana? #shorts",
+ "secciones": {"a": {"fondo": "amarillo"}, "b": {"fondo": "negro"}, "c": {"fondo": "amarillo"}},
+ "lineas": [
+  {"s": "a", "sub": "¿Cuántas zapatillas hay que revender para vivir de ello? Este hombre vendió más de 50.000 pares en un año.",
+   "tts": "¿Cuántas zapatillas hay que revender para vivir de ello? Este hombre vendió más de cincuenta mil pares en un año.",
+   "v": {"t": "num", "val": 50, "fmt": "{:.0f}.000", "small": "pares vendidos en 2023"}},
+  {"s": "a", "sub": "Es Mustafa Hamed, exjugador de béisbol: en 2023 movió más de 6 millones de dólares en producto.",
+   "tts": "Es Mustafa Jamed, exjugador de béisbol... en dos mil veintitrés movió más de seis millones de dólares en producto.",
+   "v": {"t": "num", "val": 6, "fmt": "{:.0f} M$", "small": "en zapatillas vendidas en un año"}},
+  {"s": "a", "sub": "Vende unos 1.500 pares a la semana, y puede gastar hasta 200.000 dólares de golpe en stock.",
+   "tts": "Vende unos mil quinientos pares a la semana... y puede gastar hasta doscientos mil dólares de golpe en estoc.",
+   "v": {"t": "table", "title": "SU NEGOCIO", "rows": [["Pares a la semana", "1.500"], ["Compra de golpe", "200.000 $"], ["Su primer beneficio", "70 $"]], "n": 3}},
+  {"s": "b", "sub": "Pero el chollo se está acabando: las Jordan 1 se revendían un 61 % más caras en 2020.",
+   "tts": "Pero el chollo se está acabando... las Yordan uno se revendían un sesenta y uno por ciento más caras en dos mil veinte.",
+   "v": {"t": "compare", "title": "SOBREPRECIO JORDAN 1", "a": ["2020", "61 %", "sobre su precio"], "b": ["2023", "4 %", "casi nada"], "show": 1}},
+  {"s": "b", "sub": "En 2023, ese sobreprecio medio había caído a solo un 4 %.",
+   "tts": "En dos mil veintitrés, ese sobreprecio medio había caído a solo un cuatro por ciento.",
+   "v": {"t": "compare", "title": "SOBREPRECIO JORDAN 1", "a": ["2020", "61 %", "sobre su precio"], "b": ["2023", "4 %", "casi nada"], "show": 2}},
+  {"s": "b", "sub": "Y unas Dunk Panda que pasaban de 300 dólares en 2021 bajaron a unos 150 o menos.",
+   "tts": "Y unas Dunk Panda que pasaban de trescientos dólares en dos mil veintiuno, bajaron a unos ciento cincuenta o menos.",
+   "v": {"t": "num", "val": 150, "fmt": "{:.0f} $", "small": "Dunk Panda: antes, más de 300 $"}},
+  {"s": "c", "sub": "¿Tú comprarías zapatillas solo para revenderlas?",
+   "v": {"t": "queue", "text": "¿REVENDERÍAS?"}},
+  {"s": "c", "sub": "Suscríbete, y cuenta bien cuántos pares hay que revender…",
+   "tts": "Suscríbete... y cuenta bien cuántos pares hay que revender...",
+   "v": {"t": "end", "small": "negocios raros con sus números reales"}}
+ ],
+ "descripcion": "Revendedores de zapatillas: cuánto se gana de verdad. Un revendedor que vendió más de 50.000 pares en un año y por qué el sobreprecio de las Jordan se ha desplomado.\n¿Comprarías zapatillas solo para revenderlas? Te leo en comentarios.",
+ "fuentes": [
+  "Glossy (enero de 2024): Mustafa Hamed, exjugador de béisbol de ligas menores, vendió más de 50.000 pares en 2023 por más de 6 millones de dólares en producto; unos 1.500 pares a la semana; compras de hasta 200.000 $; su primera venta en 2017 dejó 70 $ de beneficio",
+  "Reuters (septiembre de 2023), con datos de Altan Insights sobre StockX: el sobreprecio medio de las Air Jordan 1 Retro High nuevas cayó del 61 % en 2020 al 4 % en 2023",
+  "Axios (febrero de 2023), con datos de Altan Insights: las Dunk Panda pasaban de 300 $ en StockX en 2021 y bajaron a unos 150 $ o menos"
+ ],
+ "etiquetas": ["revender zapatillas", "reventa de zapatillas", "sneakers", "StockX", "ganar dinero", "trabajos raros", "cuánto se gana"]
+}
