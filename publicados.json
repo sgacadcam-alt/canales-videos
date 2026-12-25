@@ -439,7 +439,7 @@
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-21-short-pelo-templo.mp4 (buffer instagram 6b27b5ae425e7504c49c76b5, tiktok 6b27b5ae8853afb10b26f97e)",
   "shorts": 0,
-  "youtube": null
+  "youtube": "2026-12-26T07:22+01:00 buffer 6b2e459d3b7750b7ea81f328 (hueco SHORT k=22; el de las 19:21 del 25/12 lo rechazó Buffer: 1 vídeo de YouTube al día)"
  },
  {
   "fecha": "2026-12-20",
@@ -661,8 +661,53 @@
   "publicacion": "2026-12-25T07:20+01:00 YouTube",
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-24-truferos-trufa-negra.mp4",
-  "shorts": 1,
+  "shorts": 2,
   "youtube": "2026-12-25T07:20+01:00 buffer 6b2d7df37d6a8c0c2291030c (hueco LARGO k=20)",
   "nota": "shorts=1 porque ya existe el Short independiente de la trufa negra (2026-12-18). Miniatura: espera/2026-12-24-truferos-trufa-negra.jpg (subir a mano en YouTube Studio)."
+ },
+ {
+  "fecha": "2026-12-25",
+  "tipo": "short",
+  "titulo": "Un perro buscador de trufas cuesta 8.500 $ #shorts",
+  "tema": "Truferos: cuánto vale encontrar una trufa negra",
+  "archivo": "espera/2026-12-26-short-perros-trufa.mp4",
+  "guion": "guiones/2026-12-26-short-perros-trufa.json",
+  "asset": "6b2e4a7c514d5c2662e30b12",
+  "publicacion": "2026-12-26T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-26-short-perros-trufa.mp4",
+  "buffer_posts": "IG 6b2e4a9b1444d0e1aa4094ea, TikTok 6b2e4a9c20526577bb4d46ad",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-25",
+  "tipo": "short",
+  "titulo": "Cayó un meteorito y pagaban 100 $ por gramo #shorts",
+  "tema": "Buscadores de meteoritos: piedras que valen más que el oro (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-26-short-meteorito.mp4",
+  "guion": "guiones/2026-12-26-short-meteorito.json",
+  "asset": "6b2e4a7d1d8c8e1d2d307e5f",
+  "publicacion": "2026-12-26T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-26-short-meteorito.mp4",
+  "buffer_posts": "IG 6b2e4a9c2b0a871074c5d9e6, TikTok 6b2e4a9d1190b2fe848c6806",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-25",
+  "tipo": "short",
+  "titulo": "La NASA le pagó 18.000 $ por pasar 70 días en la cama #shorts",
+  "tema": "Dormir por dinero: probadores de colchones y estudios del sueño (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-26-short-nasa-cama.mp4",
+  "guion": "guiones/2026-12-26-short-nasa-cama.json",
+  "asset": "6b2e4a7e7a06cb8c397fca27",
+  "publicacion": "2026-12-26T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-26-short-nasa-cama.mp4",
+  "buffer_posts": "IG 6b2e4a9d2b0a871074c5d9e8, TikTok 6b2e4a9d1190b2fe848c6807",
+  "shorts": 0,
+  "youtube": null
  }
 ]
