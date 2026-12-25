@@ -1,0 +1,135 @@
+{
+ "formato": "short",
+ "titulo": "Un perro buscador de trufas cuesta 8.500 $ #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Un perro que busca trufas puede costar 8.500 dólares… y hay cuatro años de lista de espera.",
+   "tts": "Un perro que busca trufas puede costar ocho mil quinientos dólares... y hay cuatro años de lista de espera.",
+   "v": {
+    "t": "num",
+    "val": 8.5,
+    "fmt": "{:.3f} $",
+    "small": "un cachorro de lagotto entrenado (EE. UU.)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La trufa negra crece escondida, entre 3 y 25 centímetros bajo tierra.",
+   "tts": "La trufa negra crece escondida, entre tres y veinticinco centímetros bajo tierra.",
+   "v": {
+    "t": "big",
+    "text": "ESCONDIDA BAJO TIERRA",
+    "small": "entre 3 y 25 cm"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Antes se usaban cerdos, pero los perros se entrenan mejor y no se comen la trufa.",
+   "tts": "Antes se usaban cerdos... pero los perros se entrenan mejor y no se comen la trufa.",
+   "v": {
+    "t": "compare",
+    "title": "¿QUIÉN BUSCA MEJOR?",
+    "a": [
+     "CERDO",
+     "se la come",
+     "antes"
+    ],
+    "b": [
+     "PERRO",
+     "te la da",
+     "hoy"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En una salida de unas dos horas, un buen perro puede sacar casi medio kilo.",
+   "tts": "En una salida de unas dos horas, un buen perro puede sacar casi medio kilo.",
+   "v": {
+    "t": "big",
+    "text": "CASI MEDIO KILO",
+    "small": "en una salida de dos horas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Con el kilo a 240 euros en origen, eso son hasta unos 120 euros por paseo.",
+   "tts": "Con el kilo a doscientos cuarenta euros en origen... eso son hasta unos ciento veinte euros por paseo.",
+   "v": {
+    "t": "num",
+    "val": 120,
+    "fmt": "{:.0f} €",
+    "small": "por paseo, a precio de origen"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Por eso en Italia hay buscadores que envenenan a los perros de la competencia.",
+   "tts": "Por eso en Italia hay buscadores que envenenan a los perros de la competencia.",
+   "v": {
+    "t": "big",
+    "text": "PERROS ENVENENADOS",
+    "small": "Italia, guerra entre buscadores"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Allí hay unos 150.000 buscadores de trufas registrados.",
+   "tts": "Allí hay unos ciento cincuenta mil buscadores de trufas registrados.",
+   "v": {
+    "t": "num",
+    "val": 150,
+    "fmt": "{:.0f}.000",
+    "small": "buscadores registrados en Italia"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías 8.500 dólares por un perro trufero?",
+   "tts": "¿Tú pagarías ocho mil quinientos dólares por un perro trufero?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO PAGARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y recuerda que…",
+   "tts": "Suscríbete... y recuerda que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Perros truferos: cuánto cuesta un perro que busca trufas negras y cuánto puede sacar en un paseo. Trabajos raros y cuánto se gana con la trufa.\n¿Pagarías 8.500 $ por un perro trufero? Te leo en comentarios.",
+ "fuentes": [
+  "Robb Report (2024): cachorros de lagotto entrenados a 8.500 $ y lista de espera de cuatro años (Blackberry Farm, EE. UU.)",
+  "Directo al Paladar (2014): trufas entre 3 y 25 cm bajo tierra; casi medio kilo en una salida de dos horas",
+  "Mashed (2021): por qué los perros sustituyeron a los cerdos",
+  "Moncloa.com (19 de febrero de 2026): 240 €/kg en origen",
+  "EFE / Primera Hora (7 de febrero de 2023): perros envenenados en Italia; unos 150.000 buscadores registrados",
+  "Cálculo propio: medio kilo a 240 €/kg = 120 €"
+ ],
+ "etiquetas": [
+  "perros truferos",
+  "trufa negra",
+  "lagotto",
+  "trabajos raros",
+  "ganar dinero",
+  "curiosidades"
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "formato": "short",
+ "titulo": "Cayó un meteorito y pagaban 100 $ por gramo #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Un meteorito cayó en un pueblo de Costa Rica… y pagaban hasta 100 dólares por gramo.",
+   "tts": "Un meteorito cayó en un pueblo de Costa Rica... y pagaban hasta cien dólares por gramo.",
+   "v": {
+    "t": "num",
+    "val": 100,
+    "fmt": "{:.0f} $",
+    "small": "el gramo, Costa Rica 2019"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Fue en Aguas Zarcas, en abril de 2019: una piedra atravesó el tejado de una casa.",
+   "tts": "Fue en Aguas Zarcas, en abril de dos mil diecinueve. Una piedra atravesó el tejado de una casa.",
+   "v": {
+    "t": "big",
+    "text": "ATRAVESÓ UN TEJADO",
+    "small": "Aguas Zarcas, abril de 2019"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Los trozos cayeron en una franja de unos 6 kilómetros de largo por 3 de ancho.",
+   "tts": "Los trozos cayeron en una franja de unos seis kilómetros de largo por tres de ancho.",
+   "v": {
+    "t": "big",
+    "text": "6 × 3 KM",
+    "small": "de lluvia de piedras"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Enseguida llegaron coleccionistas de Estados Unidos, Bélgica, Rusia, Francia y China.",
+   "tts": "Enseguida llegaron coleccionistas de Estados Unidos, Bélgica, Rusia, Francia y China.",
+   "v": {
+    "t": "list",
+    "title": "LLEGARON DE…",
+    "items": [
+     "Estados Unidos",
+     "Bélgica",
+     "Rusia",
+     "Francia y China"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un coleccionista pagaba de 50 a 100 dólares por gramo y se llevó al menos kilo y medio.",
+   "tts": "Un coleccionista pagaba de cincuenta a cien dólares por gramo... y se llevó al menos kilo y medio.",
+   "v": {
+    "t": "table",
+    "title": "EL NEGOCIO",
+    "rows": [
+     [
+      "Precio por gramo",
+      "50–100 $"
+     ],
+     [
+      "Se llevó",
+      "1,5 kg o más"
+     ],
+     [
+      "A una familia",
+      "25.000 $"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una familia cobró 25.000 dólares de un belga… y el banco le congeló el dinero.",
+   "tts": "Una familia cobró veinticinco mil dólares de un comprador belga... y el banco le congeló el dinero.",
+   "v": {
+    "t": "table",
+    "title": "EL NEGOCIO",
+    "rows": [
+     [
+      "Precio por gramo",
+      "50–100 $"
+     ],
+     [
+      "Se llevó",
+      "1,5 kg o más"
+     ],
+     [
+      "A una familia",
+      "25.000 $"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y hay meteoritos que llegan a 5.000 euros el gramo: el oro ronda los 150.",
+   "tts": "Y hay meteoritos que llegan a cinco mil euros el gramo... El oro ronda los ciento cincuenta.",
+   "v": {
+    "t": "compare",
+    "title": "EL GRAMO",
+    "a": [
+     "ORO",
+     "150 €",
+     "aprox."
+    ],
+    "b": [
+     "METEORITO",
+     "hasta 5.000 €",
+     "los más raros"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú saldrías a buscar piedras si cayera uno cerca de casa?",
+   "v": {
+    "t": "queue",
+    "text": "¿SALDRÍAS A BUSCAR?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y mira al cielo, porque…",
+   "tts": "Suscríbete... y mira al cielo, porque...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cazadores de meteoritos: cuánto pagan por un meteorito y por qué vale más que el oro. Lo que pasó en Aguas Zarcas (Costa Rica) en 2019.\n¿Saldrías a buscar meteoritos si cayera uno cerca de tu casa? Te leo en comentarios.",
+ "fuentes": [
+  "La Nación, Costa Rica (25 de mayo de 2019): caída del 23 de abril de 2019 en Aguas Zarcas; franja de unos 6 × 3 km (UCR); una piedra atravesó el tejado de una casa; el coleccionista Jay Piatek pagó de 50 a 100 $ por gramo y se llevó al menos kilo y medio; coleccionistas de EE. UU., Bélgica, Rusia, Francia y China; depósito de 25.000 $ de un comprador belga congelado por la ley 8204",
+  "La República (2 de noviembre de 2026), con declaraciones de Stephan Decker a SWR: de 1 a 5.000 € por gramo; el oro, unos 150 € por gramo"
+ ],
+ "etiquetas": [
+  "meteoritos",
+  "cazadores de meteoritos",
+  "Costa Rica",
+  "trabajos raros",
+  "ganar dinero",
+  "curiosidades"
+ ]
+}

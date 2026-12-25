@@ -1,0 +1,158 @@
+{
+ "formato": "short",
+ "titulo": "La NASA le pagó 18.000 $ por pasar 70 días en la cama #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "La NASA le pagó 18.000 dólares por quedarse tumbado en la cama 70 días.",
+   "tts": "La NASA le pagó dieciocho mil dólares por quedarse tumbado en la cama setenta días.",
+   "v": {
+    "t": "num",
+    "val": 18,
+    "fmt": "{:.0f}.000 $",
+    "small": "por 70 días en la cama"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se llama Drew Iwanicki, y fue uno de los 50 elegidos entre unos 25.000 aspirantes.",
+   "tts": "Se llama Driu Iuanicki, y fue uno de los cincuenta elegidos entre unos veinticinco mil aspirantes.",
+   "v": {
+    "t": "compare",
+    "title": "EL CASTING",
+    "a": [
+     "ASPIRANTES",
+     "25.000",
+     "aprox."
+    ],
+    "b": [
+     "ELEGIDOS",
+     "unos 50",
+     "voluntarios"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "La cama está inclinada 6 grados, con la cabeza más baja que los pies.",
+   "tts": "La cama está inclinada seis grados, con la cabeza más baja que los pies.",
+   "v": {
+    "t": "big",
+    "text": "6° CABEZA ABAJO",
+    "small": "así se simula el espacio"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y no te levantas nunca: comes, te duchas y vas al baño tumbado.",
+   "tts": "Y no te levantas nunca... comes, te duchas y vas al baño tumbado.",
+   "v": {
+    "t": "list",
+    "title": "LAS NORMAS",
+    "items": [
+     "Siempre tumbado",
+     "Ducha y baño tumbado",
+     "Luces fuera a las 22",
+     "Prohibida la siesta"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Las luces se apagan a las diez, se encienden a las seis, y no hay siesta.",
+   "tts": "Las luces se apagan a las diez, se encienden a las seis... y no hay siesta.",
+   "v": {
+    "t": "list",
+    "title": "LAS NORMAS",
+    "items": [
+     "Siempre tumbado",
+     "Ducha y baño tumbado",
+     "Luces fuera a las 22",
+     "Prohibida la siesta"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Para qué? Para ver cómo se pierden músculo y hueso en un viaje a Marte.",
+   "tts": "¿Para qué? Para ver cómo se pierden músculo y hueso en un viaje a Marte.",
+   "v": {
+    "t": "big",
+    "text": "ENSAYO PARA MARTE",
+    "small": "músculo y hueso sin gravedad"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tras impuestos le quedaron unos 13.000 dólares, y hubo 38 días más de pruebas.",
+   "tts": "Tras impuestos le quedaron unos trece mil dólares... y hubo treinta y ocho días más de pruebas.",
+   "v": {
+    "t": "table",
+    "title": "LAS CUENTAS",
+    "rows": [
+     [
+      "Pago",
+      "18.000 $"
+     ],
+     [
+      "Tras impuestos",
+      "13.000 $"
+     ],
+     [
+      "Días en total",
+      "108"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú aguantarías 70 días en la cama por ese dinero?",
+   "tts": "¿Tú aguantarías setenta días en la cama por ese dinero?",
+   "v": {
+    "t": "queue",
+    "text": "¿AGUANTARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y piensa que hay gente a la que…",
+   "tts": "Suscríbete... y piensa que hay gente a la que...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Dormir por dinero: la NASA paga por pasar meses tumbado en la cama para estudiar viajes a Marte. Cuánto se gana en un estudio de reposo y qué normas hay.\n¿Aguantarías 70 días en la cama por 18.000 $? Te leo en comentarios.",
+ "fuentes": [
+  "IFLScience (29 de septiembre de 2015): Drew Iwanicki cobró 18.000 $ (unos 13.000 $ tras impuestos) por 70 días de reposo en cama más 38 de pruebas en el estudio CFT 70; unos 50 voluntarios entre unos 25.000 aspirantes; siempre horizontal, incluso para ir al baño; luces de 22:00 a 6:00 y sin siestas",
+  "NASA, preguntas frecuentes de los estudios de reposo: cama inclinada 6 grados con la cabeza abajo; se come, se hace ejercicio y se ducha en esa posición; sirven para estudiar la pérdida de hueso y músculo en el espacio",
+  "Cálculo propio: 70 + 38 = 108 días"
+ ],
+ "etiquetas": [
+  "dormir por dinero",
+  "NASA",
+  "estudio del sueño",
+  "trabajos raros",
+  "ganar dinero",
+  "curiosidades"
+ ]
+}
