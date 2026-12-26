@@ -1,0 +1,136 @@
+{
+ "formato": "short",
+ "titulo": "Le pagaban 20.000 libras por tirarse por toboganes #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Le pagaban 20.000 libras al año por tirarse por toboganes.",
+   "tts": "Le pagaban veinte mil libras al año por tirarse por toboganes.",
+   "v": {
+    "t": "num",
+    "val": 20,
+    "fmt": "{:.3f} £",
+    "small": "al año, en proporción (2013)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En 2013, una agencia de viajes británica buscaba un probador de toboganes acuáticos.",
+   "tts": "En dos mil trece, una agencia de viajes británica buscaba un probador de toboganes acuáticos.",
+   "v": {
+    "t": "big",
+    "text": "PROBADOR DE TOBOGANES",
+    "small": "First Choice, 2013"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Para apuntarte, mandabas un vídeo de menos de 30 segundos: lo que dura de media un tobogán.",
+   "tts": "Para apuntarte, mandabas un vídeo de menos de treinta segundos... lo que dura de media un tobogán.",
+   "v": {
+    "t": "big",
+    "text": "UN VÍDEO DE 30 SEGUNDOS",
+    "small": "lo que dura un tobogán"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Ganó Seb Smith, un estudiante de 22 años de la Universidad de Leeds.",
+   "tts": "Ganó Seb Esmiz, un estudiante de veintidós años de la Universidad de Lids.",
+   "v": {
+    "t": "big",
+    "text": "SEB SMITH, 22 AÑOS",
+    "small": "estudiante en Leeds"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Su trabajo: probar los toboganes de 20 complejos en Mallorca, Turquía y Egipto.",
+   "tts": "Su trabajo: probar los toboganes de veinte complejos en Mallorca, Turquía y Egipto.",
+   "v": {
+    "t": "list",
+    "title": "SU RUTA",
+    "items": [
+     "Mallorca",
+     "Turquía",
+     "Egipto"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y puntuar cada uno por el tamaño del chapuzón y la adrenalina.",
+   "tts": "Y puntuar cada uno por el tamaño del chapuzón... y la adrenalina.",
+   "v": {
+    "t": "big",
+    "text": "CHAPUZÓN Y ADRENALINA",
+    "small": "lo que tenía que puntuar"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero ojo: el contrato era de seis meses, así que cobraba la parte proporcional, unas 10.000 libras.",
+   "tts": "Pero ojo: el contrato era de seis meses... así que cobraba la parte proporcional, unas diez mil libras.",
+   "v": {
+    "t": "compare",
+    "title": "LA LETRA PEQUEÑA",
+    "a": [
+     "SUELDO ANUAL",
+     "20.000 £",
+     "anunciado"
+    ],
+    "b": [
+     "6 MESES",
+     "10.000 £",
+     "en proporción"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú dejarías tu trabajo por tirarte por toboganes medio año?",
+   "tts": "¿Tú dejarías tu trabajo por tirarte por toboganes medio año?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE APUNTAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque a este chaval…",
+   "tts": "Suscríbete... porque a este chaval...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Probador de toboganes acuáticos: el trabajo de ensueño que pagaba 20.000 libras al año por tirarse por toboganes. Trabajos raros y cuánto se gana de verdad.\n¿Dejarías tu trabajo por esto? Te leo en comentarios.",
+ "fuentes": [
+  "InPark Magazine (9 de enero de 2013): First Choice busca probador de toboganes; 20.000 £ al año en proporción, contrato de seis meses, 20 complejos SplashWorld en Mallorca, Turquía y Egipto, vídeo de menos de 30 segundos (lo que dura de media un tobogán), puntuar chapuzón y adrenalina",
+  "HuffPost UK (abril de 2013): ganó Seb Smith, 22 años, estudiante de la Universidad de Leeds",
+  "Cálculo propio: seis meses de un sueldo anual de 20.000 £ = unas 10.000 £"
+ ],
+ "etiquetas": [
+  "probador de toboganes",
+  "trabajo de ensueño",
+  "parques acuáticos",
+  "trabajos raros",
+  "cuánto se gana",
+  "ganar dinero"
+ ]
+}

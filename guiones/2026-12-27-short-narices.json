@@ -1,0 +1,145 @@
+{
+ "formato": "short",
+ "titulo": "Hay más astronautas que narices: y cobran 107.000 $ #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hay gente que cobra más de 100.000 dólares al año… por oler.",
+   "tts": "Hay gente que cobra más de cien mil dólares al año... por oler.",
+   "v": {
+    "t": "num",
+    "val": 107,
+    "fmt": "{:.0f}.000 $",
+    "small": "al año, perfumista junior (estimación)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se les llama narices, y según la BBC hay más astronautas que perfumistas.",
+   "tts": "Se les llama narices... y según la BBC, hay más astronautas que perfumistas.",
+   "v": {
+    "t": "big",
+    "text": "MÁS ASTRONAUTAS QUE NARICES",
+    "small": "según la BBC"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En la escuela de Givaudan entran uno o dos alumnos al año, de miles de aspirantes.",
+   "tts": "En la escuela de Yivodán entran uno o dos alumnos al año, de miles de aspirantes.",
+   "v": {
+    "t": "compare",
+    "title": "ESCUELA DE GIVAUDAN",
+    "a": [
+     "ASPIRANTES",
+     "miles",
+     "cada año"
+    ],
+    "b": [
+     "ENTRAN",
+     "1 o 2",
+     "al año"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La escuela dura cuatro años, y dominar el oficio lleva de 20 a 25.",
+   "tts": "La escuela dura cuatro años... y dominar el oficio lleva de veinte a veinticinco.",
+   "v": {
+    "t": "big",
+    "text": "4 AÑOS DE ESCUELA",
+    "small": "y 20–25 para dominarlo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tienen que reconocer unas 1.500 materias primas solo con oler.",
+   "tts": "Tienen que reconocer unas mil quinientas materias primas, solo con oler.",
+   "v": {
+    "t": "num",
+    "val": 1.5,
+    "fmt": "{:.3f}",
+    "small": "materias primas de memoria"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Según estimaciones, un perfumista junior de Givaudan gana unos 107.000 dólares al año.",
+   "tts": "Según estimaciones, un perfumista junior de Yivodán gana unos ciento siete mil dólares al año.",
+   "v": {
+    "t": "table",
+    "title": "SUELDO ESTIMADO (JUNIOR)",
+    "rows": [
+     [
+      "Mínimo",
+      "81.000 $"
+     ],
+     [
+      "Mediana",
+      "107.000 $"
+     ],
+     [
+      "Máximo",
+      "146.000 $"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero según un perfumista, el 90 % de lo que pagas por el frasco es marketing.",
+   "tts": "Pero según un perfumista, el noventa por ciento de lo que pagas por el frasco es marketing.",
+   "v": {
+    "t": "num",
+    "val": 90,
+    "fmt": "{:.0f} %",
+    "small": "del precio del frasco es marketing"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú reconocerías tu perfume con los ojos cerrados?",
+   "tts": "¿Tú reconocerías tu perfume con los ojos cerrados?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO RECONOCERÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque hay gente que cobra…",
+   "tts": "Suscríbete... porque hay gente que cobra...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Narices profesionales: cuánto gana un perfumista y lo difícil que es llegar a serlo. Trabajos raros y cuánto se gana oliendo perfumes.\n¿Reconocerías tu perfume con los ojos cerrados? Te leo en comentarios.",
+ "fuentes": [
+  "iProfesional (5 de agosto de 2026): sueldo estimado de perfumista junior en Givaudan entre 81.000 y 146.000 $ al año, mediana cerca de 107.000 $ (estimaciones con datos de empleados)",
+  "Mental Floss (2019): según la BBC hay más astronautas que perfumistas; la escuela de Givaudan admite uno o dos alumnos al año de miles de aspirantes; cuatro años de escuela y 20–25 años para dominar el oficio; unas 1.500 materias primas; un perfumista afirma que el 90 % del coste es marketing"
+ ],
+ "etiquetas": [
+  "perfumista",
+  "nariz",
+  "perfumes",
+  "trabajos raros",
+  "cuánto se gana",
+  "ganar dinero"
+ ]
+}

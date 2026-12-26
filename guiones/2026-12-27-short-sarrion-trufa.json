@@ -1,0 +1,131 @@
+{
+ "formato": "short",
+ "titulo": "La trufa llenó el colegio de un pueblo de Teruel #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En este pueblo de Teruel, más del 90 % de los vecinos tiene una plantación de trufa.",
+   "tts": "En este pueblo de Teruel, más del noventa por ciento de los vecinos tiene una plantación de trufa.",
+   "v": {
+    "t": "num",
+    "val": 90,
+    "fmt": "{:.0f} %",
+    "small": "de los vecinos de Sarrión"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y hasta los años sesenta, allí casi nadie sabía lo que era una trufa.",
+   "tts": "Y hasta los años sesenta, allí casi nadie sabía lo que era una trufa.",
+   "v": {
+    "t": "big",
+    "text": "¿UNA TRUFA?",
+    "small": "Sarrión, años 60"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Entonces llegaron forasteros con acento francés y catalán, cavando agujeros en el monte.",
+   "tts": "Entonces llegaron forasteros con acento francés y catalán... cavando agujeros en el monte.",
+   "v": {
+    "t": "big",
+    "text": "FORASTEROS CAVANDO",
+    "small": "buscaban trufa silvestre"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un chaval de catorce años cobraba 200 pesetas al día por buscarlas.",
+   "tts": "Un chaval de catorce años cobraba doscientas pesetas al día por buscarlas.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f} pts",
+    "small": "al día, con 14 años"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "A finales de los ochenta viajaron a Francia y aprendieron a cultivar la trufa.",
+   "tts": "A finales de los ochenta viajaron a Francia... y aprendieron a cultivar la trufa.",
+   "v": {
+    "t": "big",
+    "text": "EL TRUCO FRANCÉS",
+    "small": "plantar encinas con el hongo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Hoy Teruel tiene más de 10.400 hectáreas: la mayor superficie de trufa cultivada del mundo.",
+   "tts": "Hoy Teruel tiene más de diez mil cuatrocientas hectáreas... la mayor superficie de trufa cultivada del mundo.",
+   "v": {
+    "t": "num",
+    "val": 10.4,
+    "fmt": "{:.3f} ha",
+    "small": "la mayor del mundo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en plena España vacía, el colegio de Sarrión pasó de 82 a 153 alumnos.",
+   "tts": "Y en plena España vacía, el colegio de Sarrión pasó de ochenta y dos a ciento cincuenta y tres alumnos.",
+   "v": {
+    "t": "compare",
+    "title": "ALUMNOS DEL COLEGIO",
+    "a": [
+     "2010",
+     "82",
+     "alumnos"
+    ],
+    "b": [
+     "DESPUÉS",
+     "153",
+     "alumnos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú dejarías la ciudad para plantar trufas en Teruel?",
+   "tts": "¿Tú dejarías la ciudad para plantar trufas en Teruel?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE IRÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque en este pueblo de Teruel…",
+   "tts": "Suscríbete... porque en este pueblo de Teruel...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Trufa negra de Teruel: cómo Sarrión pasó de no conocer la trufa a vivir de ella. Trabajos raros, negocios del campo y cuánto se gana con la trufa.\n¿Dejarías la ciudad por plantar trufas? Te leo en comentarios.",
+ "fuentes": [
+  "El Español (11 de marzo de 2023): forasteros con acento francés y catalán, 200 pesetas al día con 14 años, viaje a Périgord a finales de los 80, más del 90 % de Sarrión con plantación, colegio de 82 alumnos (2010) a 153",
+  "FreshPlaza (3 de diciembre de 2025): 10.404 ha de trufa cultivada en Teruel, mayor superficie cultivada del mundo"
+ ],
+ "etiquetas": [
+  "trufa negra",
+  "Teruel",
+  "Sarrión",
+  "España vacía",
+  "trabajos raros",
+  "ganar dinero"
+ ]
+}
