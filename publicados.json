@@ -754,5 +754,50 @@
   "buffer_posts": "IG 6b2f9da220526577bbbefd8a, TikTok 6b2f9da33b7750b7eaf33d84",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-27",
+  "tipo": "short",
+  "titulo": "Pagan 4.580 $ por perseguir tornados… sin garantía #shorts",
+  "tema": "Cazadores de tormentas: tours para turistas (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-tornados.mp4",
+  "guion": "guiones/2026-12-28-short-tornados.json",
+  "asset": "6b30efbd8ecc7cccc561257b",
+  "publicacion": "2026-12-28T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-tornados.mp4",
+  "buffer_posts": "IG 6b30efd87b4f623d9261d5b8, TikTok 6b30efdacd21efd262838b71",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-27",
+  "tipo": "short",
+  "titulo": "Tesoro con detector en Aragón: ni un euro para ti #shorts",
+  "tema": "Buscadores de tesoros con detector de metales: qué dice la ley en España (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-detector.mp4",
+  "guion": "guiones/2026-12-28-short-detector.json",
+  "asset": "6b30efbff18b2803f4db6fd0",
+  "publicacion": "2026-12-28T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-detector.mp4",
+  "buffer_posts": "IG 6b30efddbdeb193644a8ea08, TikTok 6b30eff53e18cd5004a30eb3",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-27",
+  "tipo": "short",
+  "titulo": "Pagaban 5.000 libras por comer pienso de perro 5 días #shorts",
+  "tema": "Catadores de comida para mascotas (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-pienso.mp4",
+  "guion": "guiones/2026-12-28-short-pienso.json",
+  "asset": "6b30efbe5f8e78542d8e6516",
+  "publicacion": "2026-12-28T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-pienso.mp4",
+  "buffer_posts": "IG 6b30eff6d0309689437747cb, TikTok 6b30eff9e1a66c0620b65f6a",
+  "shorts": 0,
+  "youtube": null
  }
 ]
