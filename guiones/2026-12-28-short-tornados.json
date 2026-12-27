@@ -1,0 +1,132 @@
+{
+ "formato": "short",
+ "titulo": "Pagan 4.580 $ por perseguir tornados… sin garantía #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hay turistas que pagan hasta 4.580 dólares por ver un tornado.",
+   "tts": "Hay turistas que pagan hasta cuatro mil quinientos ochenta dólares por ver un tornado.",
+   "v": {
+    "t": "num",
+    "val": 4.58,
+    "fmt": "{:.3f} $",
+    "small": "tour de 11 días (Tempest Tours, 2027)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Son viajes de hasta once días en furgoneta por las llanuras de Estados Unidos.",
+   "tts": "Son viajes de hasta once días en furgoneta por las llanuras de Estados Unidos.",
+   "v": {
+    "t": "big",
+    "text": "11 DÍAS EN FURGONETA",
+    "small": "de abril a julio"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "El más corto, de seis días, cuesta 2.940 dólares. Y casi todos están agotados.",
+   "tts": "El más corto, de seis días, cuesta dos mil novecientos cuarenta dólares... y casi todos están agotados.",
+   "v": {
+    "t": "compare",
+    "title": "TOURS DE 2027",
+    "a": [
+     "6 DÍAS",
+     "2.940 $",
+     "por persona"
+    ],
+    "b": [
+     "11 DÍAS",
+     "4.580 $",
+     "por persona"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero nadie te garantiza un tornado, y un solo día puede ser de 1.100 kilómetros al volante.",
+   "tts": "Pero nadie te garantiza un tornado... y un solo día puede ser de mil cien kilómetros al volante.",
+   "v": {
+    "t": "num",
+    "val": 1.1,
+    "fmt": "{:.3f} km",
+    "small": "en un solo día de ruta"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "El guía Roger Hill tiene el récord Guinness de tornados vistos: 630.",
+   "tts": "El guía Róyer Jil tiene el récord Guinness de tornados vistos... seiscientos treinta.",
+   "v": {
+    "t": "num",
+    "val": 630,
+    "fmt": "{:.0f}",
+    "small": "tornados vistos, récord Guinness (2015)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pasa unos 110 días seguidos en la carretera cada temporada.",
+   "tts": "Pasa unos ciento diez días seguidos en la carretera cada temporada.",
+   "v": {
+    "t": "big",
+    "text": "110 DÍAS EN LA CARRETERA",
+    "small": "cada temporada"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y su empresa gasta unos 250.000 dólares al año en mantenerse.",
+   "tts": "Y su empresa gasta unos doscientos cincuenta mil dólares al año en mantenerse.",
+   "v": {
+    "t": "num",
+    "val": 250,
+    "fmt": "{:.0f}.000 $",
+    "small": "de gastos al año (2018)"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías casi cinco mil dólares por perseguir un tornado?",
+   "tts": "¿Tú pagarías casi cinco mil dólares por perseguir un tornado?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE SUBES?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque ahora mismo…",
+   "tts": "Suscríbete... porque ahora mismo...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cazadores de tormentas: turistas que pagan hasta 4.580 dólares por perseguir tornados en Estados Unidos. Negocios raros y cuánto cuestan de verdad.\n¿Te subirías a la furgoneta? Te leo en comentarios.",
+ "fuentes": [
+  "Tempest Tours (web de reservas, temporada 2027): tours de 6 días por 2.940 $ a 11 días por 4.580 $ por persona; la mayoría agotados; hasta 8 personas por furgoneta",
+  "Marketplace (junio de 2018): Roger Hill, Silver Lining Tours, récord Guinness de 630 tornados vistos (2015); unos 110 días seguidos en la carretera; unos 250.000 $ de gastos al año; primer día de unas 700 millas (unos 1.100 km); temporada de mediados de abril a mediados de julio"
+ ],
+ "etiquetas": [
+  "cazadores de tormentas",
+  "tornados",
+  "storm chasing",
+  "turismo extremo",
+  "negocios raros",
+  "cuánto cuesta"
+ ]
+}

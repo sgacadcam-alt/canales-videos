@@ -1,0 +1,136 @@
+{
+ "formato": "short",
+ "titulo": "Pagaban 5.000 libras por comer pienso de perro 5 días #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En 2022, una marca pagaba 5.000 libras por comer comida de perro durante cinco días.",
+   "tts": "En dos mil veintidós, una marca pagaba cinco mil libras por comer comida de perro durante cinco días.",
+   "v": {
+    "t": "num",
+    "val": 5,
+    "fmt": "{:.3f} £",
+    "small": "por 5 días de pienso (OMNI, 2022)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Mil libras al día... pero solo cobrabas al terminar los cinco días.",
+   "tts": "Mil libras al día... pero solo cobrabas al terminar los cinco días.",
+   "v": {
+    "t": "big",
+    "text": "1.000 £ AL DÍA",
+    "small": "cobras al final"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Tenías que apuntar el sabor, tu energía, tu humor... y cómo ibas al baño.",
+   "tts": "Tenías que apuntar el sabor, tu energía, tu humor... y cómo ibas al baño.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE APUNTABAS",
+    "items": [
+     "Sabor",
+     "Energía",
+     "Humor",
+     "Ir al baño"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero hay gente que prueba pienso como trabajo fijo.",
+   "tts": "Pero hay gente que prueba pienso como trabajo fijo.",
+   "v": {
+    "t": "big",
+    "text": "CATADOR DE PIENSO",
+    "small": "un trabajo real"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "El director técnico de la marca británica Lily's Kitchen prueba todos sus piensos.",
+   "tts": "El director técnico de la marca británica Lilis Kitchen prueba todos sus piensos.",
+   "v": {
+    "t": "big",
+    "text": "LOS PRUEBA TODOS",
+    "small": "Lily's Kitchen, Reino Unido"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Su favorito: cordero con guisantes y perejil.",
+   "tts": "Su favorito... cordero con guisantes y perejil.",
+   "v": {
+    "t": "big",
+    "text": "CORDERO CON GUISANTES",
+    "small": "su receta favorita"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y el sueldo? Unas 20.000 libras al empezar y hasta 50.000 con experiencia.",
+   "tts": "¿Y el sueldo? Unas veinte mil libras al empezar... y hasta cincuenta mil con experiencia.",
+   "v": {
+    "t": "compare",
+    "title": "EL SUELDO",
+    "a": [
+     "AL EMPEZAR",
+     "20.000 £",
+     "al año"
+    ],
+    "b": [
+     "CON EXPERIENCIA",
+     "50.000 £",
+     "al año"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú comerías pienso cinco días por cinco mil libras?",
+   "tts": "¿Tú comerías pienso cinco días por cinco mil libras?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO PROBARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, porque no es broma…",
+   "tts": "Suscríbete... porque no es broma...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Catadores de comida para mascotas: en 2022 una marca pagaba 5.000 libras por comer pienso de perro cinco días. Trabajos raros y cuánto se gana de verdad.\n¿Lo probarías? Te leo en comentarios.",
+ "fuentes": [
+  "Twisted Food (mayo de 2022): OMNI ofrecía 5.000 £ (unas 1.000 £ al día) por comer su comida de perro durante cinco días; se cobraba al terminar; había que anotar sabor, energía, humor y deposiciones; con dietista titulado",
+  "Twisted Food (abril de 2018): el director técnico de Lily's Kitchen (Reino Unido) prueba todos sus piensos; su favorito, cordero con guisantes y perejil; unas 20.000 £ al empezar y hasta 50.000 £ con experiencia"
+ ],
+ "etiquetas": [
+  "catador de comida para mascotas",
+  "catador de pienso",
+  "trabajos raros",
+  "cuánto se gana",
+  "ganar dinero",
+  "mascotas"
+ ]
+}

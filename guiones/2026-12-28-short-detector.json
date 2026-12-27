@@ -1,0 +1,137 @@
+{
+ "formato": "short",
+ "titulo": "Tesoro con detector en Aragón: ni un euro para ti #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Encuentras un tesoro con un detector de metales en Aragón? No te llevas ni un euro.",
+   "tts": "¿Encuentras un tesoro con un detector de metales en Aragón? No te llevas ni un euro.",
+   "v": {
+    "t": "num",
+    "val": 0,
+    "fmt": "{:.0f} €",
+    "small": "de premio con detector (ley aragonesa)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Si lo encuentras por casualidad, la ley sí da premio: la mitad de lo que valga.",
+   "tts": "Si lo encuentras por casualidad, la ley sí da premio... la mitad de lo que valga.",
+   "v": {
+    "t": "big",
+    "text": "LA MITAD DEL VALOR",
+    "small": "solo si es por casualidad"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y esa mitad se reparte a partes iguales con el dueño del terreno.",
+   "tts": "Y esa mitad se reparte a partes iguales con el dueño del terreno.",
+   "v": {
+    "t": "compare",
+    "title": "EL PREMIO SE REPARTE",
+    "a": [
+     "TÚ",
+     "25 %",
+     "del valor"
+    ],
+    "b": [
+     "EL DUEÑO",
+     "25 %",
+     "del valor"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero para usar un detector necesitas permiso del Gobierno de Aragón y del dueño del terreno.",
+   "tts": "Pero para usar un detector necesitas permiso del Gobierno de Aragón y del dueño del terreno.",
+   "v": {
+    "t": "list",
+    "title": "PARA USAR DETECTOR",
+    "items": [
+     "Permiso de Aragón",
+     "Permiso del dueño"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y si encuentras algo, paras, avisas antes de 24 horas... y no hay premio.",
+   "tts": "Y si encuentras algo, paras, avisas antes de veinticuatro horas... y no hay premio.",
+   "v": {
+    "t": "num",
+    "val": 24,
+    "fmt": "{:.0f} h",
+    "small": "para avisar, y sin premio"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2024, la Guardia Civil pilló a un hombre buscando sin permiso en la comarca del Moncayo.",
+   "tts": "En dos mil veinticuatro, la Guardia Civil pilló a un hombre buscando sin permiso en la comarca del Moncayo.",
+   "v": {
+    "t": "big",
+    "text": "SIN PERMISO EN EL MONCAYO",
+    "small": "Guardia Civil, febrero de 2024"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Entre lo que llevaba y lo que tenía en casa: 639 monedas, que acabaron en el Museo de Zaragoza.",
+   "tts": "Entre lo que llevaba y lo que tenía en casa... seiscientas treinta y nueve monedas, que acabaron en el Museo de Zaragoza.",
+   "v": {
+    "t": "num",
+    "val": 639,
+    "fmt": "{:.0f}",
+    "small": "monedas al Museo de Zaragoza"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú lo entregarías... o te lo guardarías?",
+   "tts": "¿Tú lo entregarías... o te lo guardarías?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO ENTREGAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, y la próxima vez que pienses en salir con detector…",
+   "tts": "Suscríbete... y la próxima vez que pienses en salir con detector...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Buscar tesoros con detector de metales en España: qué dice la ley en Aragón y por qué con detector no hay premio. Información, no asesoramiento legal.\n¿Lo entregarías o te lo guardarías? Te leo en comentarios.",
+ "fuentes": [
+  "Ley 3/1999 del Patrimonio Cultural Aragonés, art. 69: en hallazgos casuales, premio de la mitad del valor de tasación, a partes iguales entre descubridor y propietario; art. 69 bis: el detector necesita autorización previa de la Dirección General de patrimonio y del propietario; si se halla algo, suspender y comunicar antes de 24 horas, sin derecho a premio alguno",
+  "Ley 16/1985 del Patrimonio Histórico Español, art. 44: los hallazgos son de dominio público; premio de la mitad del valor, a partes iguales entre descubridor y propietario",
+  "El Independiente (21 de marzo de 2024): la Guardia Civil denuncia a un hombre por usar un detector sin autorización en la comarca de Tarazona y el Moncayo (febrero de 2024); 639 monedas, entre lo que llevaba y una colección que tenía en casa, depositadas en el Museo de Zaragoza"
+ ],
+ "etiquetas": [
+  "detector de metales",
+  "buscar tesoros",
+  "ley de patrimonio",
+  "Aragón",
+  "Zaragoza",
+  "trabajos raros"
+ ]
+}
