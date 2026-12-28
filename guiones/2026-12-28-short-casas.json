@@ -1,0 +1,132 @@
+{
+ "formato": "short",
+ "titulo": "Viven gratis en mansiones ajenas: ¿cuál es la trampa? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Vivir dos meses gratis en una mansión inglesa de seis dormitorios? Hay quien lo hace.",
+   "tts": "¿Vivir dos meses gratis en una mansión inglesa de seis dormitorios? Hay quien lo hace.",
+   "v": {
+    "t": "big",
+    "text": "2 MESES GRATIS",
+    "small": "en una mansión inglesa de 6 dormitorios"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se llaman cuidadores de casas: vigilan la casa mientras el dueño viaja.",
+   "tts": "Se llaman cuidadores de casas... vigilan la casa mientras el dueño viaja.",
+   "v": {
+    "t": "big",
+    "text": "CUIDADORES DE CASAS",
+    "small": "en inglés, house sitters"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Silvana Clark, de Seattle, ha cuidado casas en España, Francia, Inglaterra, Australia y más.",
+   "tts": "Silvana Clark, de Siátel, ha cuidado casas en España, Francia, Inglaterra, Australia y más.",
+   "v": {
+    "t": "list",
+    "title": "HA CUIDADO CASAS EN…",
+    "items": [
+     "España",
+     "Francia",
+     "Inglaterra",
+     "Australia"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En París pasó tres semanas en un piso de lujo, con el perro y el coche del dueño.",
+   "tts": "En París pasó tres semanas en un piso de lujo, con el perro y el coche del dueño.",
+   "v": {
+    "t": "big",
+    "text": "PARÍS: 3 SEMANAS",
+    "small": "piso de lujo, con perro y coche"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La trampa: no cobras nada. El pago es la casa.",
+   "tts": "La trampa... no cobras nada. El pago es la casa.",
+   "v": {
+    "t": "big",
+    "text": "SUELDO: 0",
+    "small": "el pago es el alojamiento"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y encima pagas tú: en 2017, la web más conocida costaba 119 dólares al año.",
+   "tts": "Y encima pagas tú. En dos mil diecisiete, la web más conocida costaba ciento diecinueve dólares al año.",
+   "v": {
+    "t": "num",
+    "val": 119,
+    "fmt": "{:.0f} $",
+    "small": "al año por ser cuidador (2017)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "A cambio cuidas mascotas, limpias, haces algo de jardín y dejas la casa impecable.",
+   "tts": "A cambio cuidas mascotas, limpias, haces algo de jardín... y dejas la casa impecable.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE TE TOCA",
+    "items": [
+     "Cuidar mascotas",
+     "Limpiar",
+     "Algo de jardín",
+     "Dejarla impecable"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Cuidarías el perro de un desconocido a cambio de una mansión?",
+   "tts": "¿Cuidarías el perro de un desconocido a cambio de una mansión?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y piensa en esa mansión de seis dormitorios.",
+   "tts": "Suscríbete... y piensa en esa mansión de seis dormitorios.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cuidadores de casas: viven gratis en mansiones y pisos de lujo mientras el dueño viaja. Trabajos raros, cuánto se gana de verdad (spoiler: nada) y qué pegas tiene.\n¿Lo harías? Te leo en comentarios.",
+ "fuentes": [
+  "CNBC (marzo de 2017): TrustedHousesitters costaba 119 $ al año; los cuidadores no cobran, el pago es el alojamiento; Silvana Clark (Seattle) pasó dos meses en una mansión inglesa de seis dormitorios y tres semanas en un piso de lujo en París con perro y coche; ha cuidado casas en España, Portugal, Francia, Alemania, Inglaterra, Suiza y Australia; tareas: mascotas, limpieza y algo de jardín"
+ ],
+ "etiquetas": [
+  "cuidadores de casas",
+  "house sitting",
+  "vivir gratis",
+  "trabajos raros",
+  "cuánto se gana",
+  "viajar gratis"
+ ]
+}

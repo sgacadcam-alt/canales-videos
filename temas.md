@@ -25,6 +25,16 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Guardas de faros y de islas remotas
 - Catadores de comida para mascotas
 - Buscadores de tesoros con detector de metales: qué dice la ley en España
+- Abrazadores profesionales: cobrar por dar abrazos
+- Percebeiros en Galicia: el marisco más caro y peligroso
+- Granjas de caracoles en España: ¿negocio o moda?
+- Técnicos de aerogeneradores: trabajar a 100 metros de altura
+- Detectives de mascotas perdidas
+- Figurantes de cine y series: cuánto cobra un extra
+- Recolectores de azafrán en La Mancha: el oro rojo
+- Afinadores de pianos: un oficio que se apaga
+- Cuidadores de pandas en China
+- Gruistas: cuánto gana quien maneja una grúa torre
 
 ## Hechos
 - Gente que cobra por hacer cola (piloto)

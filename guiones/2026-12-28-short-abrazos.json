@@ -1,0 +1,131 @@
+{
+ "formato": "short",
+ "titulo": "Cobraba 80 $ la hora por abrazar a desconocidos #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Pagarías 80 dólares por una hora de abrazos? En Portland había quien lo cobraba.",
+   "tts": "¿Pagarías ochenta dólares por una hora de abrazos? En Pórtland había quien lo cobraba.",
+   "v": {
+    "t": "num",
+    "val": 80,
+    "fmt": "{:.0f} $",
+    "small": "la hora de abrazos (Portland, EE. UU.)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Samantha Hess abrió en 2014 una tienda de abrazos: Cuddle Up To Me.",
+   "tts": "Samanta Jess abrió en dos mil catorce una tienda de abrazos.",
+   "v": {
+    "t": "big",
+    "text": "TIENDA DE ABRAZOS",
+    "small": "Cuddle Up To Me, Portland"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Llegó a recibir unos 10.000 correos a la semana.",
+   "tts": "Llegó a recibir unos diez mil correos a la semana.",
+   "v": {
+    "t": "num",
+    "val": 10,
+    "fmt": "{:.3f}",
+    "small": "correos a la semana"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Las sesiones duraban de hora y media a tres horas. Y nada de besos.",
+   "tts": "Las sesiones duraban de hora y media a tres horas. Y nada de besos.",
+   "v": {
+    "t": "big",
+    "text": "NADA DE BESOS",
+    "small": "sesiones de 1,5 a 3 horas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "También daba cursos: 299 dólares online y hasta 3.200 en persona.",
+   "tts": "También daba cursos. Doscientos noventa y nueve dólares online... y hasta tres mil doscientos en persona.",
+   "v": {
+    "t": "compare",
+    "title": "SUS CURSOS",
+    "a": [
+     "ONLINE",
+     "299 $",
+     "por curso"
+    ],
+    "b": [
+     "EN PERSONA",
+     "hasta 3.200 $",
+     "por curso"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y el negocio? En 2018 aún no facturaba 100.000 dólares al año.",
+   "tts": "¿Y el negocio? En dos mil dieciocho aún no facturaba cien mil dólares al año.",
+   "v": {
+    "t": "big",
+    "text": "MENOS DE 100.000 $",
+    "small": "de facturación al año (2018)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tras nueve años y más de 3.200 sesiones, cerró: ver tanto sufrimiento pasa factura, dijo.",
+   "tts": "Tras nueve años y más de tres mil doscientas sesiones, cerró. Ver tanto sufrimiento pasa factura, dijo.",
+   "v": {
+    "t": "big",
+    "text": "LO DEJÓ",
+    "small": "tras 9 años y más de 3.200 sesiones"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías por un abrazo de un desconocido?",
+   "tts": "¿Tú pagarías por un abrazo de un desconocido?",
+   "v": {
+    "t": "queue",
+    "text": "¿PAGARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y piensa cuánto vale un abrazo.",
+   "tts": "Suscríbete... y piensa cuánto vale un abrazo.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Abrazadores profesionales: en Portland cobraban hasta 80 dólares la hora por abrazar a desconocidos (sin nada sexual). Trabajos raros y cuánto se gana de verdad.\n¿Pagarías por un abrazo? Te leo en comentarios.",
+ "fuentes": [
+  "CNBC (marzo de 2018): Cuddle Up To Me (Portland), de Samantha Hess, hasta 80 $ la hora; sesiones de 90 minutos a 3 horas; sin besos; cursos online de 299 $ y presenciales de hasta 3.200 $; facturación anual aún por debajo de 100.000 $",
+  "HuffPost UK (2014): unos 10.000 correos a la semana",
+  "KOBI-TV NBC5: Hess cerró el negocio tras nueve años y más de 3.200 sesiones; empezó en 2013 y abrió su primera tienda en 2014"
+ ],
+ "etiquetas": [
+  "abrazador profesional",
+  "abrazos por dinero",
+  "trabajos raros",
+  "cuánto se gana",
+  "ganar dinero",
+  "Portland"
+ ]
+}

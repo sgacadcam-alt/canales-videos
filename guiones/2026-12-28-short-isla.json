@@ -1,0 +1,138 @@
+{
+ "formato": "short",
+ "titulo": "150.000 dólares australianos por cuidar una isla #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Cuidar una isla seis meses por 150.000 dólares australianos? Pasó de verdad.",
+   "tts": "¿Cuidar una isla seis meses por ciento cincuenta mil dólares australianos? Pasó de verdad.",
+   "v": {
+    "t": "num",
+    "val": 150,
+    "fmt": "{:.3f} AUD",
+    "small": "por 6 meses en una isla (2009)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Fue en 2009, en la isla Hamilton, en la Gran Barrera de Coral.",
+   "tts": "Fue en dos mil nueve, en la isla Hámilton, en la Gran Barrera de Coral.",
+   "v": {
+    "t": "big",
+    "text": "ISLA HAMILTON",
+    "small": "Gran Barrera de Coral, Australia"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Se presentaron casi 35.000 personas de todo el mundo.",
+   "tts": "Se presentaron casi treinta y cinco mil personas de todo el mundo.",
+   "v": {
+    "t": "num",
+    "val": 35,
+    "fmt": "{:.3f}",
+    "small": "candidatos de todo el mundo"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "El trabajo: nadar, explorar y escribir un blog, viviendo gratis en una villa con piscina.",
+   "tts": "El trabajo... nadar, explorar y escribir un blog, viviendo gratis en una villa con piscina.",
+   "v": {
+    "t": "list",
+    "title": "EL TRABAJO",
+    "items": [
+     "Nadar",
+     "Explorar",
+     "Escribir un blog",
+     "Villa con piscina"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Lo ganó el británico Ben Southall... y no fueron unas vacaciones.",
+   "tts": "Lo ganó el británico Ben Sáuthol... y no fueron unas vacaciones.",
+   "v": {
+    "t": "big",
+    "text": "NO ERAN VACACIONES",
+    "small": "Ben Southall, 34 años"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Era una campaña de turismo: costó 1,7 millones y dicen que generó más de 110 millones en publicidad.",
+   "tts": "Era una campaña de turismo. Costó un millón setecientos mil... y dicen que generó más de ciento diez millones en publicidad.",
+   "v": {
+    "t": "compare",
+    "title": "LA CAMPAÑA (AUD)",
+    "a": [
+     "COSTÓ",
+     "1,7 M",
+     "dólares"
+    ],
+    "b": [
+     "PUBLICIDAD",
+     "+110 M",
+     "según Queensland"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en su última semana le picó una medusa irukandji. Por suerte, se recuperó.",
+   "tts": "Y en su última semana le picó una medusa irukandyi. Por suerte, se recuperó.",
+   "v": {
+    "t": "big",
+    "text": "PICADURA DE MEDUSA",
+    "small": "en su última semana (se recuperó)"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú dejarías tu trabajo por cuidar una isla seis meses?",
+   "tts": "¿Tú dejarías tu trabajo por cuidar una isla seis meses?",
+   "v": {
+    "t": "queue",
+    "text": "¿TE IRÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete, que hay trabajos aún más raros que cuidar una isla…",
+   "tts": "Suscríbete... que hay trabajos aún más raros que cuidar una isla...",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Trabajos raros: en 2009 pagaban 150.000 dólares australianos por cuidar una isla de la Gran Barrera de Coral seis meses. Cuánto se gana y qué pegas tenía el mejor trabajo del mundo.\n¿Te irías? Te leo en comentarios.",
+ "fuentes": [
+  "The Irish Times (mayo de 2009): 150.000 dólares australianos por un contrato de seis meses en la isla Hamilton; casi 35.000 candidatos; villa gratis con piscina; nadar, explorar y escribir un blog; campaña de 1,7 millones de dólares australianos que, según sus responsables, generó más de 110 millones en publicidad",
+  "RTÉ (mayo de 2009): ganador Ben Southall, 34 años, británico; blog semanal, diario de fotos y vídeos",
+  "Wikipedia, The Best Job in the World: picadura de medusa irukandji en su última semana, recuperación completa; Adweek (2009): agendas completamente llenas"
+ ],
+ "etiquetas": [
+  "mejor trabajo del mundo",
+  "cuidar una isla",
+  "trabajos raros",
+  "cuánto se gana",
+  "ganar dinero",
+  "Australia"
+ ]
+}
