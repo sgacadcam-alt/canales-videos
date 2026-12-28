@@ -799,5 +799,50 @@
   "buffer_posts": "IG 6b30eff6d0309689437747cb, TikTok 6b30eff9e1a66c0620b65f6a",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-28",
+  "tipo": "short",
+  "titulo": "150.000 dólares australianos por cuidar una isla #shorts",
+  "tema": "Guardas de faros y de islas remotas (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-isla.mp4",
+  "guion": "guiones/2026-12-28-short-isla.json",
+  "asset": "6b3240e92c1cb6480d44a944",
+  "publicacion": "2026-12-29T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-isla.mp4",
+  "buffer_posts": "IG 6b324113db0813d082c72ab2, TikTok 6b324113f9cc51f51ed0d974",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-28",
+  "tipo": "short",
+  "titulo": "Viven gratis en mansiones ajenas: ¿cuál es la trampa? #shorts",
+  "tema": "Cuidadores de casas de lujo: vivir gratis en mansiones (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-casas.mp4",
+  "guion": "guiones/2026-12-28-short-casas.json",
+  "asset": "6b3240eae79b84b13771639e",
+  "publicacion": "2026-12-29T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-casas.mp4",
+  "buffer_posts": "IG 6b324114db0813d082c72c29, TikTok 6b324114566862e1b5c38577",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-28",
+  "tipo": "short",
+  "titulo": "Cobraba 80 $ la hora por abrazar a desconocidos #shorts",
+  "tema": "Abrazadores profesionales: cobrar por dar abrazos (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-28-short-abrazos.mp4",
+  "guion": "guiones/2026-12-28-short-abrazos.json",
+  "asset": "6b3240ebe79b84b13771639f",
+  "publicacion": "2026-12-29T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-28-short-abrazos.mp4",
+  "buffer_posts": "IG 6b32411bc2d107f9035f506e, TikTok 6b324120db0813d082c72c3c",
+  "shorts": 0,
+  "youtube": null
  }
 ]
