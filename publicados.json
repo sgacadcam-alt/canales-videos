@@ -889,5 +889,20 @@
   "buffer_posts": "IG 6b3396ae3dd7e557e414858d, TikTok 6b3396affca14a42e2e391d7",
   "shorts": 0,
   "youtube": null
+ },
+ {
+  "fecha": "2026-12-29",
+  "tipo": "largo",
+  "titulo": "Venden su melena por 20 $: las extensiones cuestan 1.000 $",
+  "tema": "El mercado del pelo natural: cuánto pagan por tu melena",
+  "archivo": "espera/2026-12-29-mercado-pelo-natural.mp4",
+  "guion": "guiones/2026-12-29-mercado-pelo-natural.json",
+  "asset": "6b340df1c0386f9d132d782d",
+  "publicacion": null,
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-29-mercado-pelo-natural.mp4",
+  "shorts": 1,
+  "youtube": null,
+  "nota": "Sin programar: Buffer rechazó el hueco LARGO k=30 (2026-12-30T07:30+01:00) con 'Automatic publishing to YouTube is not available on the Free plan right now'. Los Shorts de YouTube del 29/12 (07:28 y 19:29) también fallaron por límite diario. shorts=1 porque ya existe el Short independiente del templo de Tirupati (2026-12-20). Miniatura: espera/2026-12-29-mercado-pelo-natural.jpg. Descripción completa lista en el guion (descripcion + capítulos + fuentes)."
  }
 ]

@@ -4,7 +4,6 @@ Cada ejecución toma el primer tema de "Pendientes" que no esté en publicados.j
 Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 
 ## Pendientes
-- El mercado del pelo natural: cuánto pagan por tu melena
 - Recargadores de patinetes eléctricos: cobrar por enchufarlos de noche
 - Paseadores de perros en Nueva York: cuánto ganan
 - Compradores misteriosos: cobrar por ir de compras
@@ -55,3 +54,4 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Los empujadores del metro de Tokio
 - Plañideras: gente que cobra por llorar en funerales (hecho, sin publicar: Buffer rechazó el hueco del 22/12 19:15 por el límite de 1 vídeo de YouTube al día; ver publicados.json)
 - Truferos: cuánto vale encontrar una trufa negra
+- El mercado del pelo natural: cuánto pagan por tu melena (hecho, sin publicar: Buffer ya no permite publicar automáticamente en YouTube en el plan gratis; ver publicados.json)
