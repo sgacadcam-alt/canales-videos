@@ -1,0 +1,792 @@
+{
+ "formato": "largo",
+ "titulo": "Venden su melena por 20 $: las extensiones cuestan 1.000 $",
+ "secciones": {
+  "gancho": {
+   "label": "",
+   "fondo": "amarillo",
+   "capitulo": "Introducción"
+  },
+  "templo": {
+   "label": "01 · EL TEMPLO",
+   "fondo": "negro",
+   "capitulo": "El templo que rapa 1,2 millones de cabezas al mes"
+  },
+  "largo": {
+   "label": "02 · LO QUE MIDE",
+   "fondo": "amarillo",
+   "capitulo": "Por qué el pelo largo vale 600 veces más"
+  },
+  "peines": {
+   "label": "03 · LOS PEINES",
+   "fondo": "negro",
+   "capitulo": "El pelo que sale de los peines"
+  },
+  "espana": {
+   "label": "04 · TU MELENA",
+   "fondo": "amarillo",
+   "capitulo": "Cuánto pagan por tu melena en España"
+  },
+  "eslavo": {
+   "label": "05 · EL PELO MÁS CARO",
+   "fondo": "negro",
+   "capitulo": "El pelo eslavo, el más caro"
+  },
+  "nadie": {
+   "label": "06 · LO QUE NADIE CUENTA",
+   "fondo": "amarillo",
+   "capitulo": "Robos, contrabando y tijeras"
+  },
+  "cierre": {
+   "label": "CONCLUSIÓN",
+   "fondo": "negro",
+   "capitulo": "Conclusión"
+  }
+ },
+ "lineas": [
+  {
+   "s": "gancho",
+   "sub": "En Ucrania, una mujer puede vender su coleta por 20 dólares…",
+   "tts": "En Ucrania, una mujer puede vender su coleta por veinte dólares...",
+   "v": {
+    "t": "compare",
+    "title": "UNA MELENA",
+    "a": [
+     "LA COLETA",
+     "20 $",
+     "en Ucrania"
+    ],
+    "b": [
+     "EXTENSIONES",
+     "1.000 $",
+     "en Nueva York"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Y en Nueva York, unas extensiones de ese pelo cuestan desde 1.000 dólares.",
+   "tts": "Y en Nueva York, unas extensiones de ese pelo cuestan desde mil dólares.",
+   "v": {
+    "t": "compare",
+    "title": "UNA MELENA",
+    "a": [
+     "LA COLETA",
+     "20 $",
+     "en Ucrania"
+    ],
+    "b": [
+     "EXTENSIONES",
+     "1.000 $",
+     "en Nueva York"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Es el mercado del pelo natural: solo en la India mueve unos mil millones de dólares.",
+   "tts": "Es el mercado del pelo natural: solo en la India mueve unos mil millones de dólares.",
+   "v": {
+    "t": "big",
+    "text": "1.000 MILLONES $",
+    "small": "la industria del pelo en la India"
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Pelo de templos, de peines, de peluquerías… y a veces, robado.",
+   "tts": "Pelo de templos, de peines, de peluquerías... y a veces, robado.",
+   "v": {
+    "t": "list",
+    "title": "DE DÓNDE SALE",
+    "items": [
+     "Templos",
+     "Peines",
+     "Peluquerías",
+     "Robos"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Hoy vas a ver de dónde sale, cuánto pagan por tu melena y lo que nadie cuenta.",
+   "v": {
+    "t": "list",
+    "title": "HOY VAS A VER",
+    "items": [
+     "De dónde sale",
+     "Cuánto pagan",
+     "Lo que nadie cuenta"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "gancho",
+   "sub": "Esto es ¿Y eso da dinero?",
+   "tts": "Esto es... ¿Y eso da dinero?",
+   "v": {
+    "t": "logo"
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "Todo empieza en un templo del sur de la India: Tirumala, en Tirupati.",
+   "v": {
+    "t": "big",
+    "text": "TIRUMALA",
+    "small": "Tirupati, sur de la India"
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "Allí, muchos peregrinos se rapan la cabeza como ofrenda a su dios.",
+   "v": {
+    "t": "big",
+    "text": "SE RAPAN LA CABEZA",
+    "small": "como ofrenda"
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "Solo en mayo de 2026, más de 1,2 millones de personas ofrecieron su pelo.",
+   "tts": "Solo en mayo de dos mil veintiséis, más de un millón doscientas mil personas ofrecieron su pelo.",
+   "v": {
+    "t": "num",
+    "val": 1.2,
+    "fmt": "{:.1f} MILLONES",
+    "comma": true,
+    "small": "de cabezas rapadas en mayo de 2026"
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "El 23 de mayo fueron 57.580 en un solo día.",
+   "tts": "El veintitrés de mayo fueron cincuenta y siete mil quinientas ochenta en un solo día.",
+   "v": {
+    "t": "queue",
+    "text": "57.580 EN UN DÍA"
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "Para eso, el templo tiene 1.152 barberos, y 269 de ellos son mujeres.",
+   "tts": "Para eso, el templo tiene mil ciento cincuenta y dos barberos, y doscientos sesenta y nueve de ellos son mujeres.",
+   "v": {
+    "t": "list",
+    "title": "LA FÁBRICA DE RAPAR",
+    "items": [
+     "1.152 barberos",
+     "269 son mujeres",
+     "40 cabezas por turno"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "Cada barbero rapa unas 40 cabezas en un turno de seis horas.",
+   "tts": "Cada barbero rapa unas cuarenta cabezas en un turno de seis horas.",
+   "v": {
+    "t": "list",
+    "title": "LA FÁBRICA DE RAPAR",
+    "items": [
+     "1.152 barberos",
+     "269 son mujeres",
+     "40 cabezas por turno"
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "templo",
+   "sub": "¿Y todo ese pelo? El templo lo subasta y saca unos 1.500 millones de rupias al año.",
+   "v": {
+    "t": "num",
+    "val": 1500,
+    "fmt": "{:.0f} M",
+    "small": "de rupias al año por subastar el pelo"
+   },
+   "tts": "¿Y todo ese pelo? El templo lo subasta... y saca unos mil quinientos millones de rupias al año."
+  },
+  {
+   "s": "largo",
+   "sub": "Pero aquí está la clave del negocio: no todo el pelo vale lo mismo.",
+   "v": {
+    "t": "big",
+    "text": "NO TODO VALE IGUAL"
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "En una subasta del templo en 2014, el pelo de más de 79 centímetros se pagó a 23.650 rupias el kilo.",
+   "tts": "En una subasta del templo en dos mil catorce, el pelo de más de setenta y nueve centímetros se pagó a veintitrés mil seiscientas cincuenta rupias el kilo.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "De 41 a 76 cm",
+      "18.800 rupias"
+     ],
+     [
+      "De 25 a 38 cm",
+      "6.500 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "El de 41 a 76 centímetros, unas 18.800.",
+   "tts": "El de cuarenta y uno a setenta y seis centímetros, unas dieciocho mil ochocientas.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "De 41 a 76 cm",
+      "18.800 rupias"
+     ],
+     [
+      "De 25 a 38 cm",
+      "6.500 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "El de 25 a 38 centímetros, solo 6.500.",
+   "tts": "El de veinticinco a treinta y ocho centímetros, solo seis mil quinientas.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "De 41 a 76 cm",
+      "18.800 rupias"
+     ],
+     [
+      "De 25 a 38 cm",
+      "6.500 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "Y el pelo corto, de menos de 13 centímetros, apenas 37 rupias el kilo.",
+   "tts": "Y el pelo corto, de menos de trece centímetros, apenas treinta y siete rupias el kilo.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "De 41 a 76 cm",
+      "18.800 rupias"
+     ],
+     [
+      "De 25 a 38 cm",
+      "6.500 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "Es decir: un kilo de pelo largo vale más de 600 veces que uno de pelo corto.",
+   "tts": "Es decir: un kilo de pelo largo vale más de seiscientas veces que uno de pelo corto.",
+   "v": {
+    "t": "num",
+    "val": 600,
+    "fmt": "x{:.0f}",
+    "small": "lo que vale el pelo largo frente al corto"
+   }
+  },
+  {
+   "s": "largo",
+   "sub": "Así que en este negocio la pregunta no es cuánto pelo tienes… sino cuánto mide.",
+   "tts": "Así que en este negocio la pregunta no es cuánto pelo tienes... sino cuánto mide.",
+   "v": {
+    "t": "big",
+    "text": "¿CUÁNTO MIDE?",
+    "small": "la única pregunta que importa"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Pero el templo no es la fuente principal.",
+   "v": {
+    "t": "big",
+    "text": "NO ES EL TEMPLO"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Según la antropóloga Emma Tarlo, cerca del 70 % del pelo que exporta la India sale de los peines.",
+   "tts": "Según la antropóloga Emma Tarlo, cerca del setenta por ciento del pelo que exporta la India sale de los peines.",
+   "v": {
+    "t": "num",
+    "val": 70,
+    "fmt": "{:.0f} %",
+    "small": "del pelo exportado sale de los peines"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Son los pelos que se quedan en el cepillo, y que muchas mujeres guardan en bolas para venderlos.",
+   "v": {
+    "t": "big",
+    "text": "BOLAS DE PELO",
+    "small": "lo que se queda en el cepillo"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Las recolectoras caminan siete u ocho horas al día, puerta a puerta, comprándolas.",
+   "v": {
+    "t": "queue",
+    "text": "PUERTA A PUERTA"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Por una bola de medio kilo pagan unas 500 rupias, unos siete dólares.",
+   "tts": "Por una bola de medio kilo pagan unas quinientas rupias, unos siete dólares.",
+   "v": {
+    "t": "compare",
+    "title": "MEDIO KILO DE PELO",
+    "a": [
+     "SE PAGA",
+     "500 rupias",
+     "unos 7 $"
+    ],
+    "b": [
+     "POR ADELANTADO",
+     "LA MITAD",
+     "el resto, otro día"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Y a menudo solo pagan la mitad por adelantado: el resto, en la siguiente visita.",
+   "tts": "Y a menudo solo pagan la mitad por adelantado... el resto, en la siguiente visita.",
+   "v": {
+    "t": "compare",
+    "title": "MEDIO KILO DE PELO",
+    "a": [
+     "SE PAGA",
+     "500 rupias",
+     "unos 7 $"
+    ],
+    "b": [
+     "POR ADELANTADO",
+     "LA MITAD",
+     "el resto, otro día"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "En cada paso de la cadena, ese pelo puede subir de valor un 50 % o más.",
+   "tts": "En cada paso de la cadena, ese pelo puede subir de valor un cincuenta por ciento o más.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "+{:.0f} %",
+    "small": "en cada paso de la cadena"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Un solo comerciante vendía 60 toneladas de pelo de desecho al mes.",
+   "tts": "Un solo comerciante vendía sesenta toneladas de pelo de desecho al mes.",
+   "v": {
+    "t": "big",
+    "text": "60 TONELADAS AL MES",
+    "small": "un solo comerciante"
+   }
+  },
+  {
+   "s": "peines",
+   "sub": "Y quien lo desenreda cobra poco: una mujer de Bengala gana 92 dólares al mes por desenredar 25 kilos.",
+   "tts": "Y quien lo desenreda cobra poco: una mujer de Bengala gana noventa y dos dólares al mes por desenredar veinticinco kilos.",
+   "v": {
+    "t": "compare",
+    "title": "DESENREDAR PELO",
+    "a": [
+     "AL MES",
+     "25 KG",
+     "de pelo"
+    ],
+    "b": [
+     "SUELDO",
+     "92 $",
+     "7.500 rupias"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "¿Y en España? ¿Cuánto te darían por tu melena?",
+   "tts": "¿Y en España? ¿Cuánto te darían por tu melena?",
+   "v": {
+    "t": "big",
+    "text": "¿Y EN ESPAÑA?",
+    "small": "cuánto vale tu melena"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Las empresas que compran pelo suelen pedir un mínimo de 30 centímetros.",
+   "tts": "Las empresas que compran pelo suelen pedir un mínimo de treinta centímetros.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE PIDEN",
+    "items": [
+     "Mínimo 30 cm",
+     "Pelo sano",
+     "Sin capas",
+     "Mejor sin tinte"
+    ],
+    "n": 1,
+    "stagger": true
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Que esté sano, cortado sin capas, y mejor si nunca lo has teñido.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE PIDEN",
+    "items": [
+     "Mínimo 30 cm",
+     "Pelo sano",
+     "Sin capas",
+     "Mejor sin tinte"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "A cambio pagan, de media, entre 20 y 30 euros por cada 100 gramos.",
+   "tts": "A cambio pagan, de media, entre veinte y treinta euros por cada cien gramos.",
+   "v": {
+    "t": "num",
+    "val": 30,
+    "fmt": "20–{:.0f} €",
+    "small": "por cada 100 gramos de pelo"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Mucha gente prefiere donarla: una peluca de pelo natural cuesta unos 1.500 euros.",
+   "tts": "Mucha gente prefiere donarla: una peluca de pelo natural cuesta unos mil quinientos euros.",
+   "v": {
+    "t": "num",
+    "val": 1.5,
+    "fmt": "{:.3f} €",
+    "small": "una peluca de pelo natural"
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Asociaciones como Mechones Solidarios la regalan a pacientes de cáncer sin recursos.",
+   "v": {
+    "t": "compare",
+    "title": "PELUCA SOLIDARIA",
+    "a": [
+     "SIN RECURSOS",
+     "GRATIS",
+     "pacientes de cáncer"
+    ],
+    "b": [
+     "EL RESTO",
+     "MÁX. 500 €",
+     "un 70 % menos"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "espana",
+   "sub": "Y al resto se la venden un 70 % más barata, con un máximo de 500 euros.",
+   "tts": "Y al resto se la venden un setenta por ciento más barata, con un máximo de quinientos euros.",
+   "v": {
+    "t": "compare",
+    "title": "PELUCA SOLIDARIA",
+    "a": [
+     "SIN RECURSOS",
+     "GRATIS",
+     "pacientes de cáncer"
+    ],
+    "b": [
+     "EL RESTO",
+     "MÁX. 500 €",
+     "un 70 % menos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "Y hay un pelo que vale mucho más que el indio: el llamado pelo eslavo.",
+   "v": {
+    "t": "big",
+    "text": "EL PELO ESLAVO",
+    "small": "el más caro del mercado"
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "En Ucrania, una coleta se vende por entre 20 y 97 dólares, según la calidad… y la honradez del comprador.",
+   "tts": "En Ucrania, una coleta se vende por entre veinte y noventa y siete dólares, según la calidad... y la honradez del comprador.",
+   "v": {
+    "t": "big",
+    "text": "20–97 $",
+    "small": "por una coleta en Ucrania (2016)"
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "Para comparar: el sueldo medio allí rondaba entonces los 200 dólares al mes.",
+   "tts": "Para comparar: el sueldo medio allí rondaba entonces los doscientos dólares al mes.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f} $",
+    "small": "sueldo medio al mes en Ucrania"
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "En Nueva York, ese pelo se vende de cinco a diez veces más caro que el indio o el chino.",
+   "v": {
+    "t": "num",
+    "val": 10,
+    "fmt": "x5 a x{:.0f}",
+    "small": "más caro que el pelo indio o chino"
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "Y una peluca eslava que llegue a los hombros cuesta como mínimo 3.000 dólares.",
+   "tts": "Y una peluca eslava que llegue a los hombros cuesta como mínimo tres mil dólares.",
+   "v": {
+    "t": "num",
+    "val": 3,
+    "fmt": "{:.3f} $",
+    "small": "una peluca eslava por los hombros"
+   }
+  },
+  {
+   "s": "eslavo",
+   "sub": "Un comprador ucraniano, Víktor Nekrasa, ha encontrado trenzas guardadas en papel de periódico durante 30 años.",
+   "tts": "Un comprador ucraniano, Víktor Nekrasa, ha encontrado trenzas guardadas en papel de periódico durante treinta años.",
+   "v": {
+    "t": "big",
+    "text": "30 AÑOS EN UN CAJÓN",
+    "small": "trenzas guardadas en papel de periódico"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Con estos precios, aparece el lado oscuro del negocio.",
+   "v": {
+    "t": "big",
+    "text": "EL LADO OSCURO"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "En 2021, en la India, robaron unos 1.000 kilos de pelo de un tren en marcha.",
+   "tts": "En dos mil veintiuno, en la India, robaron unos mil kilos de pelo de un tren en marcha.",
+   "v": {
+    "t": "big",
+    "text": "1.000 KILOS ROBADOS",
+    "small": "de un tren en marcha · India, 2021"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Valían unos 5 millones de rupias, y 150 personas habían tardado más de un año en reunirlos.",
+   "tts": "Valían unos cinco millones de rupias, y ciento cincuenta personas habían tardado más de un año en reunirlos.",
+   "v": {
+    "t": "num",
+    "val": 5,
+    "fmt": "{:.0f} MILLONES",
+    "small": "de rupias en pelo robado"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "También hay contrabando: mucho pelo sale a escondidas hacia Myanmar (Birmania) y China para no pagar impuestos.",
+   "tts": "También hay contrabando... mucho pelo sale a escondidas hacia Birmania y China, para no pagar impuestos.",
+   "v": {
+    "t": "big",
+    "text": "CONTRABANDO",
+    "small": "de la India a Myanmar y China"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Tanto que en 2025 la India prohibió exportar pelo en bruto por menos de 65 dólares el kilo.",
+   "tts": "Tanto que en dos mil veinticinco la India prohibió exportar pelo en bruto por menos de sesenta y cinco dólares el kilo.",
+   "v": {
+    "t": "num",
+    "val": 65,
+    "fmt": "{:.0f} $",
+    "small": "precio mínimo del kilo para exportar (2025)"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Y en Maracaibo, Venezuela, unas ladronas llamadas pirañas cortaban melenas con tijeras en plena calle.",
+   "tts": "Y en Maracaibo, Venezuela, unas ladronas llamadas pirañas cortaban melenas con tijeras en plena calle.",
+   "v": {
+    "t": "big",
+    "text": "LAS PIRAÑAS",
+    "small": "Maracaibo, Venezuela, 2013"
+   }
+  },
+  {
+   "s": "nadie",
+   "sub": "Este mismo mes, varias mujeres de Santiago de Chile han contado en redes que les cortaron el pelo en la calle.",
+   "tts": "Este mismo mes, varias mujeres de Santiago de Chile han contado en redes que les cortaron el pelo en la calle.",
+   "v": {
+    "t": "big",
+    "text": "SANTIAGO DE CHILE",
+    "small": "diciembre de 2026"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Entonces, ¿da dinero el pelo? A los templos y a los intermediarios, sí.",
+   "tts": "Entonces, ¿da dinero el pelo? A los templos y a los intermediarios, sí.",
+   "v": {
+    "t": "list",
+    "title": "¿QUIÉN GANA?",
+    "items": [
+     "Templos",
+     "Intermediarios",
+     "Fábricas",
+     "Quien se lo corta"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "A quien se corta la melena le llegan unas decenas de euros por algo que tardó años en crecer.",
+   "v": {
+    "t": "list",
+    "title": "¿QUIÉN GANA?",
+    "items": [
+     "Templos",
+     "Intermediarios",
+     "Fábricas",
+     "Quien se lo corta"
+    ],
+    "n": 4
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "¿Y tú? ¿Venderías tu melena, o la donarías?",
+   "v": {
+    "t": "queue",
+    "text": "¿LA VENDERÍAS?"
+   }
+  },
+  {
+   "s": "cierre",
+   "sub": "Suscríbete para descubrir cada semana un trabajo que no sabías que existía.",
+   "v": {
+    "t": "end"
+   }
+  }
+ ],
+ "miniatura": {
+  "arriba": "TU MELENA",
+  "titulo": "¿CUÁNTO VALE?",
+  "pegatina": "20 $",
+  "pegatina_sub": "LA COLETA"
+ },
+ "descripcion": "El mercado del pelo natural: cuánto pagan por tu melena en España, de dónde sale el pelo de las extensiones y pelucas y quién se queda el dinero. Del templo de Tirupati, que rapa más de un millón de cabezas al mes, a las recolectoras que compran pelo de peine puerta a puerta y al pelo eslavo, el más caro del mundo. Trabajos raros y negocios raros con sus números reales.\n\n¿Venderías tu melena o la donarías? Te leo en los comentarios.\n\nCada semana, un trabajo o negocio que no sabías que existía. Suscríbete a ¿Y Eso Da Dinero?",
+ "fuentes": [
+  "WTOP / AP (noviembre de 2016): en Ucrania una coleta se vende por unos 20–97 $ según la calidad y la honradez del comprador; sueldo medio de unos 200 $ al mes; en Nueva York se paga a miles de dólares el kilo; extensiones eslavas desde 1.000 $; peluca eslava por los hombros desde 3.000 $; pelo eslavo de 5 a 10 veces más caro que el indio o el chino; Viktor Nekrasa compra pelo desde 1991 y ha visto pelo guardado en papel de periódico hasta 30 años",
+  "South China Morning Post (2023): la industria del pelo en la India vale unos 1.000 millones de dólares; una clasificadora de Bengala cobra 7.500 rupias (92 $) al mes por desenredar unos 25 kg; contrabando hacia China vía Bangladés y Myanmar",
+  "Siasat / PTI (28 de mayo de 2026): más de 1,2 millones de ofrendas de pelo en Tirumala en mayo de 2026; 57.580 el 23 de mayo; 1.152 barberos, 269 mujeres; unas 40 cabezas por turno de seis horas; unos 150 crore (1.500 millones) de rupias al año por la venta del pelo",
+  "Tirumala Tirupati Devasthanams, news.tirumala.org (30 de enero de 2014): precios de la subasta por largo: más de 31 pulgadas, 23.650 rupias/kg; 16–30 pulgadas, hasta 18.801; 10–15 pulgadas, 6.500; menos de 5 pulgadas, 37; canas, 9.364–9.365",
+  "SAPIENS (Priti Salian): Emma Tarlo estima que el pelo de peine supone cerca del 70 % de la exportación india; recolectoras que caminan 7–8 horas al día; unas 500 rupias (unos 7 $) por una bola de 500 g, la mitad por adelantado; el valor sube un 50 % o más en cada paso; un comerciante vendía 60 toneladas al mes",
+  "Casa Coche Curro (2022): en España se pagan de media 20–30 € por cada 100 g; mínimo de unos 30 cm; pelo sano, sin capas; el pelo sin tratar vale más",
+  "Consumer EROSKI (2019, actualizado en 2025): una peluca de pelo natural cuesta unos 1.500 €; Mechones Solidarios la da gratis a pacientes sin recursos y al resto un 70 % más barata, con un máximo de 500 €; mínimo de 30 cm para donar",
+  "Vice (29 de julio de 2021): robo de unos 1.000 kg de pelo de un tren en marcha en la India, valorados en 5 millones de rupias, reunidos durante más de un año por unas 150 personas",
+  "Deccan Herald (10 de febrero de 2025): la India prohíbe exportar pelo humano en bruto por debajo de 65 $ el kilo por el contrabando hacia Myanmar y China",
+  "SBS / CNN (agosto de 2013): las «pirañas» cortaban el pelo a mujeres en Maracaibo (Venezuela) para venderlo a peluquerías",
+  "Emol (11 de diciembre de 2026): mujeres de la Región Metropolitana de Santiago de Chile denuncian en redes cortes de pelo en la vía pública"
+ ],
+ "etiquetas": [
+  "vender pelo",
+  "cuánto pagan por el pelo",
+  "pelo natural",
+  "extensiones",
+  "pelucas",
+  "Tirupati",
+  "pelo eslavo",
+  "donar pelo",
+  "trabajos raros",
+  "negocios raros",
+  "cuánto se gana",
+  "ganar dinero"
+ ]
+}
