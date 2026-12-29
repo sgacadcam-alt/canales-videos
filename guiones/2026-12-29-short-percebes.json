@@ -1,0 +1,146 @@
+{
+ "formato": "short",
+ "titulo": "Percebes a 220 € el kilo: así se juegan la vida #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Pagarías 220 euros por un kilo de percebes? Esta Navidad se pagó en la lonja de Baiona.",
+   "tts": "¿Pagarías doscientos veinte euros por un kilo de percebes? Esta Navidad se pagó en la lonja de Baiona.",
+   "v": {
+    "t": "num",
+    "val": 220,
+    "fmt": "{:.0f} €",
+    "small": "el kilo, mejores lotes (Baiona, 18/12)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Aunque la media de ese día en la lonja fue de unos 65 euros el kilo.",
+   "tts": "Aunque la media de ese día en la lonja fue de unos sesenta y cinco euros el kilo.",
+   "v": {
+    "t": "compare",
+    "title": "LONJA DE BAIONA",
+    "a": [
+     "MEDIA",
+     "65,57 €",
+     "el kilo"
+    ],
+    "b": [
+     "LOS MEJORES",
+     "220 €",
+     "el kilo"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En pescaderías y marisquerías de Vigo, entre 140 y 340 euros el kilo.",
+   "tts": "En pescaderías y marisquerías de Vigo, entre ciento cuarenta y trescientos cuarenta euros el kilo.",
+   "v": {
+    "t": "big",
+    "text": "HASTA 340 € EL KILO",
+    "small": "venta al público en Vigo, diciembre"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Se cogen en las rocas, con la marea baja: unas dos horas de trabajo muy intenso.",
+   "tts": "Se cogen en las rocas, con la marea baja. Unas dos horas de trabajo muy intenso.",
+   "v": {
+    "t": "big",
+    "text": "2 HORAS EN LAS ROCAS",
+    "small": "con la bajamar"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y con cupo: en Muxía, como mucho 5 kilos por persona y día, y 150 días al año.",
+   "tts": "Y con cupo. En Mushía, como mucho cinco kilos por persona y día... y ciento cincuenta días al año.",
+   "v": {
+    "t": "list",
+    "title": "LAS NORMAS (MUXÍA)",
+    "items": [
+     "5 kg por día",
+     "150 días al año",
+     "zonas que rotan"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una percebeira con veinte años de oficio lo resume: un resbalón o un golpe de mar puede ser fatal.",
+   "tts": "Una percebeira con veinte años de oficio lo resume. Un resbalón o un golpe de mar puede ser fatal.",
+   "v": {
+    "t": "big",
+    "text": "UN GOLPE DE MAR",
+    "small": "y puede ser fatal"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En Corme llegó a haber entre 100 y 200 percebeiros. Hoy quedan unos 30.",
+   "tts": "En Corme llegó a haber entre cien y doscientos percebeiros. Hoy quedan unos treinta.",
+   "v": {
+    "t": "compare",
+    "title": "PERCEBEIROS EN CORME",
+    "a": [
+     "ANTES",
+     "100-200",
+     "percebeiros"
+    ],
+    "b": [
+     "HOY",
+     "unos 30",
+     "percebeiros"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Saltarías a las rocas con olas por cinco kilos de percebes?",
+   "tts": "¿Saltarías a las rocas con olas por cinco kilos de percebes?",
+   "v": {
+    "t": "queue",
+    "text": "¿SALTARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y piensa en las rocas cuando veas el precio.",
+   "tts": "Suscríbete... y piensa en las rocas cuando veas el precio.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Percebeiros en Galicia: el percebe llegó a 220 euros el kilo en la lonja de Baiona esta Navidad, y se coge saltando a las rocas con cupo de kilos y días. Trabajos raros y cuánto se gana de verdad.\n¿Te jugarías el tipo por cinco kilos de percebes? Te leo en comentarios.",
+ "fuentes": [
+  "El Español (21/12/2026): lonja de Baiona el 18/12, media de 65,57 €/kg y mejores lotes a 220 €/kg; venta directa y marisquerías entre 140 y 340 €/kg (según Vigo É); percebeira con más de 20 años de oficio: un resbalón o un golpe de mar pueden tener consecuencias fatales",
+  "Guía Repsol (2019): percebeiros de Muxía, unas dos horas de trabajo intenso con la bajamar, cupo de 5 kg por persona y jornada, 150 días al año, zonas que cambian",
+  "Público (24/12/2024): en Corme había entre 100 y 200 percebeiros; hoy unos 30"
+ ],
+ "etiquetas": [
+  "percebeiros",
+  "percebes",
+  "Galicia",
+  "trabajos raros",
+  "cuánto se gana",
+  "marisco"
+ ]
+}

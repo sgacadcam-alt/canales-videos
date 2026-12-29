@@ -35,6 +35,16 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Afinadores de pianos: un oficio que se apaga
 - Cuidadores de pandas en China
 - Gruistas: cuánto gana quien maneja una grúa torre
+- Piñoneros en Castilla: trepar pinos para coger piñas
+- Resineros: el oficio que vuelve a los pinares
+- Cazadores de serpientes irula en la India: veneno para antídotos
+- Pastores trashumantes: cuánto gana un pastor hoy
+- Buzos de saturación: semanas a presión en el fondo del mar
+- Especialistas de cine: cuánto cobra un doble de acción
+- Alquilar colmenas: las abejas que polinizan los almendros de California
+- Cavadores de gusanos en Maine: el cebo más caro
+- Sexadores de pollitos: un sueldo alto por mirar pollitos
+- Recolectores de setas en Soria: el negocio del boletus
 
 ## Hechos
 - Gente que cobra por hacer cola (piloto)

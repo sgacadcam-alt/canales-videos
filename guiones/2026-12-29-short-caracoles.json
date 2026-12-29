@@ -1,0 +1,141 @@
+{
+ "formato": "short",
+ "titulo": "Comemos 16.000 toneladas de caracoles y criamos 440 #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En España nos comemos unas 16.000 toneladas de caracoles al año. ¿Cuántas se crían aquí?",
+   "tts": "En España nos comemos unas dieciséis mil toneladas de caracoles al año. ¿Cuántas se crían aquí?",
+   "v": {
+    "t": "num",
+    "val": 16,
+    "fmt": "{:.3f} t",
+    "small": "de caracoles al año en España"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Unas 440 toneladas. Cerca del 2,5 % de lo que comemos.",
+   "tts": "Unas cuatrocientas cuarenta toneladas. Cerca del dos y medio por ciento de lo que comemos.",
+   "v": {
+    "t": "compare",
+    "title": "CARACOLES EN ESPAÑA",
+    "a": [
+     "COMEMOS",
+     "16.000 t",
+     "al año"
+    ],
+    "b": [
+     "CRIAMOS",
+     "440 t",
+     "al año"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "En 2024, España fue el mayor importador de caracoles del mundo.",
+   "tts": "En dos mil veinticuatro, España fue el mayor importador de caracoles del mundo.",
+   "v": {
+    "t": "big",
+    "text": "Nº 1 DEL MUNDO",
+    "small": "importando caracoles (2024)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y el 89 % de lo importado llegó de Marruecos.",
+   "tts": "Y el ochenta y nueve por ciento de lo importado llegó de Marruecos.",
+   "v": {
+    "t": "num",
+    "val": 89,
+    "fmt": "{:.0f} %",
+    "small": "de las importaciones, de Marruecos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Sobre el papel hay 629 granjas de caracoles registradas.",
+   "tts": "Sobre el papel hay seiscientas veintinueve granjas de caracoles registradas.",
+   "v": {
+    "t": "num",
+    "val": 629,
+    "fmt": "{:.0f}",
+    "small": "granjas en el registro"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero, según los propios criadores, solo 293 funcionan de verdad.",
+   "tts": "Pero, según los propios criadores, solo doscientas noventa y tres funcionan de verdad.",
+   "v": {
+    "t": "compare",
+    "title": "GRANJAS DE CARACOLES",
+    "a": [
+     "REGISTRADAS",
+     "629",
+     "en el REGA"
+    ],
+    "b": [
+     "ACTIVAS",
+     "293",
+     "según ANCEC"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y son pequeñas: más de la mitad produce menos de 1.000 kilos al año.",
+   "tts": "Y son pequeñas. Más de la mitad produce menos de mil kilos al año.",
+   "v": {
+    "t": "big",
+    "text": "MENOS DE 1.000 KG",
+    "small": "al año, más de la mitad de las granjas"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Montarías una granja de caracoles, o te parece una moda?",
+   "tts": "¿Montarías una granja de caracoles, o te parece una moda?",
+   "v": {
+    "t": "queue",
+    "text": "¿NEGOCIO O MODA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y cuenta los caracoles de tu plato.",
+   "tts": "Suscríbete... y cuenta los caracoles de tu plato.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Granjas de caracoles en España: comemos unas 16.000 toneladas al año, pero solo se crían unas 440 aquí. Hay 629 granjas registradas y solo 293 activas. Trabajos raros, negocios raros y cuánto se gana de verdad.\n¿Montarías una granja de caracoles? Te leo en comentarios.",
+ "fuentes": [
+  "Maldita.es (1/12/2025): consumo de unas 16.000 t al año; producción nacional de unas 440 t, cerca del 2,5 %; en 2024 España fue el mayor importador mundial, el 89 % desde Marruecos; 629 granjas en el REGA y solo 293 activas según la encuesta de ANCEC",
+  "Ministerio de Agricultura, Caracterización del sector helicícola en España (2020): más de la mitad de las granjas tiene capacidad inferior a 1.000 kg al año"
+ ],
+ "etiquetas": [
+  "granja de caracoles",
+  "helicicultura",
+  "caracoles",
+  "negocios raros",
+  "cuánto se gana",
+  "España"
+ ]
+}

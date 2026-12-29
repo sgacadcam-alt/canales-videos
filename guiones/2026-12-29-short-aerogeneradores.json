@@ -1,0 +1,129 @@
+{
+ "formato": "short",
+ "titulo": "Trabajan a 100 metros y a 50 grados: ¿cuánto cobran? #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Trabajarías a 100 metros de altura, dentro de una caja a 50 grados?",
+   "tts": "¿Trabajarías a cien metros de altura, dentro de una caja a cincuenta grados?",
+   "v": {
+    "t": "num",
+    "val": 100,
+    "fmt": "{:.0f} m",
+    "small": "hasta la góndola del aerogenerador"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Es el día a día de un técnico de aerogeneradores en un parque eólico de Palencia.",
+   "tts": "Es el día a día de un técnico de aerogeneradores en un parque eólico de Palencia.",
+   "v": {
+    "t": "big",
+    "text": "TÉCNICO DE MOLINOS",
+    "small": "parque eólico de Ampudia (Palencia)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Y dentro de la góndola, en verano, se llega a 45 o 50 grados.",
+   "tts": "Y dentro de la góndola, en verano, se llega a cuarenta y cinco o cincuenta grados.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "{:.0f} °C",
+    "small": "dentro de la góndola en verano"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "A veces cargan 30 o 50 kilos, y beben unas dos botellas grandes de agua al día.",
+   "tts": "A veces cargan treinta o cincuenta kilos, y beben unas dos botellas grandes de agua al día.",
+   "v": {
+    "t": "list",
+    "title": "LO QUE NADIE VE",
+    "items": [
+     "cargas de 30-50 kg",
+     "2 botellas de agua",
+     "1 guardia al mes"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En España hay unos 3.000 técnicos de operación y mantenimiento eólico.",
+   "tts": "En España hay unos tres mil técnicos de operación y mantenimiento eólico.",
+   "v": {
+    "t": "num",
+    "val": 3,
+    "fmt": "{:.3f}",
+    "small": "técnicos de mantenimiento eólico en España"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Y cuánto cobran? En Estados Unidos, el sueldo medio es de 64.120 dólares al año.",
+   "tts": "¿Y cuánto cobran? En Estados Unidos, el sueldo medio es de sesenta y cuatro mil ciento veinte dólares al año.",
+   "v": {
+    "t": "num",
+    "val": 64.12,
+    "fmt": "{:.3f} $",
+    "small": "sueldo medio anual en Estados Unidos"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y allí es de los empleos que más crecen: un 30 % hasta 2035.",
+   "tts": "Y allí es de los empleos que más crecen. Un treinta por ciento hasta dos mil treinta y cinco.",
+   "v": {
+    "t": "num",
+    "val": 30,
+    "fmt": "+{:.0f} %",
+    "small": "más empleos de 2025 a 2035 en EE. UU."
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Subirías cada día a cien metros por ese sueldo?",
+   "tts": "¿Subirías cada día a cien metros por ese sueldo?",
+   "v": {
+    "t": "queue",
+    "text": "¿SUBIRÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y mira arriba cuando veas un molino.",
+   "tts": "Suscríbete... y mira arriba cuando veas un molino.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Técnicos de aerogeneradores: trabajan a unos 100 metros de altura, con hasta 50 grados dentro de la góndola en verano. En EE. UU. el sueldo medio es de 64.120 dólares al año. Trabajos raros y cuánto se gana de verdad.\n¿Subirías cada día a cien metros? Te leo en comentarios.",
+ "fuentes": [
+  "Energías Renovables (31/03/2021): técnico de mantenimiento del parque eólico de Ampudia (Palencia); unos 100 m hasta la góndola; de 45 a 50 °C dentro de la góndola en verano; cargas de 30 a 50 kilos; dos botellas grandes de agua al día; una guardia al mes; unos 3.000 técnicos de operación y mantenimiento en España según la Asociación Empresarial Eólica",
+  "U.S. Bureau of Labor Statistics, Occupational Outlook Handbook: sueldo medio (mediana) de 64.120 $ al año en mayo de 2025; empleo previsto +30 % de 2025 a 2035"
+ ],
+ "etiquetas": [
+  "técnico de aerogeneradores",
+  "energía eólica",
+  "trabajos raros",
+  "cuánto se gana",
+  "sueldo",
+  "trabajar en altura"
+ ]
+}
