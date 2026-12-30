@@ -1,0 +1,157 @@
+{
+ "formato": "short",
+ "titulo": "El pelo largo vale 600 veces más que el corto #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Un kilo de pelo largo puede valer más de 600 veces que uno de pelo corto.",
+   "tts": "Un kilo de pelo largo puede valer más de seiscientas veces que uno de pelo corto.",
+   "v": {
+    "t": "num",
+    "val": 600,
+    "fmt": "x{:.0f}",
+    "small": "pelo largo frente a pelo corto"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Lo dicen las subastas del templo de Tirumala, en la India, que vende el pelo de sus fieles.",
+   "v": {
+    "t": "big",
+    "text": "TIRUMALA, INDIA",
+    "small": "el templo que subasta pelo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2014, el pelo de más de 79 centímetros se pagó a 23.650 rupias el kilo.",
+   "tts": "En dos mil catorce, el pelo de más de setenta y nueve centímetros se pagó a veintitrés mil seiscientas cincuenta rupias el kilo.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y el de menos de 13 centímetros, apenas 37 rupias.",
+   "tts": "Y el de menos de trece centímetros, apenas treinta y siete rupias.",
+   "v": {
+    "t": "table",
+    "title": "PRECIO DEL KILO (2014)",
+    "rows": [
+     [
+      "Más de 79 cm",
+      "23.650 rupias"
+     ],
+     [
+      "Menos de 13 cm",
+      "37 rupias"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Por eso el más caro es el pelo eslavo: en Nueva York vale de cinco a diez veces más que el indio.",
+   "tts": "Por eso el más caro es el pelo eslavo. En Nueva York vale de cinco a diez veces más que el indio.",
+   "v": {
+    "t": "big",
+    "text": "x5 A x10",
+    "small": "el pelo eslavo frente al indio"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En Ucrania, una coleta se vende por entre 20 y 97 dólares.",
+   "tts": "En Ucrania, una coleta se vende por entre veinte y noventa y siete dólares.",
+   "v": {
+    "t": "compare",
+    "title": "UNA MELENA",
+    "a": [
+     "LA COLETA",
+     "20-97 $",
+     "en Ucrania"
+    ],
+    "b": [
+     "EXTENSIONES",
+     "1.000 $",
+     "en Nueva York"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en Nueva York, unas extensiones de ese pelo cuestan desde 1.000 dólares.",
+   "tts": "Y en Nueva York, unas extensiones de ese pelo cuestan desde mil dólares.",
+   "v": {
+    "t": "compare",
+    "title": "UNA MELENA",
+    "a": [
+     "LA COLETA",
+     "20-97 $",
+     "en Ucrania"
+    ],
+    "b": [
+     "EXTENSIONES",
+     "1.000 $",
+     "en Nueva York"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Cuánto crees que valdría tu melena?",
+   "v": {
+    "t": "queue",
+    "text": "¿Y LA TUYA?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y antes de cortarte el pelo, mira cuánto mide.",
+   "tts": "Suscríbete... y antes de cortarte el pelo, mira cuánto mide.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "El mercado del pelo natural: cuánto vale el pelo largo frente al corto, cuánto pagan por una coleta y cuánto cuestan las extensiones. Trabajos raros, negocios raros y cuánto se gana de verdad.\n¿Cuánto crees que vale tu melena? Te leo en comentarios.",
+ "fuentes": [
+  "Tirumala Tirupati Devasthanams, news.tirumala.org (30/01/2014): subasta de pelo, más de 31 pulgadas a 23.650 rupias/kg y menos de 5 pulgadas a 37 rupias/kg",
+  "WTOP / AP (noviembre de 2016): coleta en Ucrania por unos 20–97 $; pelo eslavo de 5 a 10 veces más caro que el indio o el chino en Nueva York; extensiones desde 1.000 $"
+ ],
+ "etiquetas": [
+  "vender pelo",
+  "pelo natural",
+  "extensiones",
+  "Tirupati",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

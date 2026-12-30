@@ -1,0 +1,145 @@
+{
+ "formato": "short",
+ "titulo": "80.000 flores para 400 gramos de azafrán #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hacen falta unas 80.000 flores para sacar algo más de 400 gramos de azafrán.",
+   "tts": "Hacen falta unas ochenta mil flores para sacar algo más de cuatrocientos gramos de azafrán.",
+   "v": {
+    "t": "num",
+    "val": 80,
+    "fmt": "{:.0f}.000",
+    "small": "flores para unos 400 gramos"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Cada flor se coge a mano y se pela una a una, en unas dos semanas de finales de octubre.",
+   "v": {
+    "t": "big",
+    "text": "FLOR A FLOR",
+    "small": "a mano, a finales de octubre"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Por eso el azafrán de La Mancha con denominación de origen se vende a unos 13 euros el gramo.",
+   "tts": "Por eso el azafrán de La Mancha con denominación de origen se vende a unos trece euros el gramo.",
+   "v": {
+    "t": "num",
+    "val": 13,
+    "fmt": "{:.0f} €",
+    "small": "el gramo, con denominación de origen"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero la cosecha se hunde: en 2018, la denominación de origen sacó casi 904 kilos.",
+   "tts": "Pero la cosecha se hunde. En dos mil dieciocho, la denominación de origen sacó casi novecientos cuatro kilos.",
+   "v": {
+    "t": "compare",
+    "title": "AZAFRÁN DE LA MANCHA",
+    "a": [
+     "2018",
+     "904 kg",
+     "de cosecha"
+    ],
+    "b": [
+     "2026",
+     "unos 280 kg",
+     "estimación"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Para este año se calculan unos 280 kilos. Menos de un tercio.",
+   "tts": "Para este año se calculan unos doscientos ochenta kilos... menos de un tercio.",
+   "v": {
+    "t": "compare",
+    "title": "AZAFRÁN DE LA MANCHA",
+    "a": [
+     "2018",
+     "904 kg",
+     "de cosecha"
+    ],
+    "b": [
+     "2026",
+     "unos 280 kg",
+     "estimación"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y la tierra no aguanta: tras unos cuatro años dando flor, necesita de diez a doce años de descanso.",
+   "tts": "Y la tierra no aguanta. Tras unos cuatro años dando flor, necesita de diez a doce años de descanso.",
+   "v": {
+    "t": "list",
+    "title": "EL CAMPO",
+    "items": [
+     "4 años de flor",
+     "10-12 de descanso"
+    ],
+    "n": 2,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Mientras, según algunas fuentes, casi el 90 % del azafrán del mundo sale de Irán.",
+   "tts": "Mientras, según algunas fuentes, casi el noventa por ciento del azafrán del mundo sale de Irán.",
+   "v": {
+    "t": "num",
+    "val": 90,
+    "fmt": "{:.0f} %",
+    "small": "del azafrán del mundo, de Irán"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías 13 euros por un solo gramo?",
+   "tts": "¿Tú pagarías trece euros por un solo gramo?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO PAGARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y la próxima vez que hagas paella, piensa en las flores.",
+   "tts": "Suscríbete... y la próxima vez que hagas paella, piensa en las flores.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Azafrán de La Mancha: cuántas flores hacen falta, cuánto cuesta el gramo y por qué la cosecha se ha hundido. El oro rojo, un negocio del campo y cuánto se gana de verdad.\n¿Pagarías 13 euros por un gramo de azafrán? Te leo en comentarios.",
+ "fuentes": [
+  "Vinetur (07/12/2026): unas 80.000 flores para algo más de 400 g; recolección y monda a mano en unas dos semanas de finales de octubre; unos 13 € el gramo con DO; tras unos 4 años de producción, la tierra necesita 10–12 años de descanso",
+  "Xataka (06/12/2026), con datos de la DOP Azafrán de La Mancha y El País: 903,7 kg en 2018, unos 280 kg estimados en 2026; algunas fuentes atribuyen a Irán casi el 90 % del azafrán del mercado mundial"
+ ],
+ "etiquetas": [
+  "azafrán",
+  "azafrán de La Mancha",
+  "oro rojo",
+  "agricultura",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

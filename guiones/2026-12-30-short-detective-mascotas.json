@@ -1,0 +1,134 @@
+{
+ "formato": "short",
+ "titulo": "Cobran hasta 4.100 $ por encontrar a tu mascota #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "¿Pagarías más de 4.000 dólares por encontrar a tu gato? En China ya hay quien lo cobra.",
+   "tts": "¿Pagarías más de cuatro mil dólares por encontrar a tu gato? En China ya hay quien lo cobra.",
+   "v": {
+    "t": "num",
+    "val": 4.148,
+    "fmt": "{:.3f} $",
+    "small": "30.000 yuanes, la tarifa más alta"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Los detectives de mascotas cobran allí entre 3.000 y 30.000 yuanes, según lo difícil que sea.",
+   "tts": "Los detectives de mascotas cobran allí entre tres mil y treinta mil yuanes, según lo difícil que sea.",
+   "v": {
+    "t": "compare",
+    "title": "TARIFAS EN CHINA",
+    "a": [
+     "MÍNIMO",
+     "415 $",
+     "3.000 yuanes"
+    ],
+    "b": [
+     "MÁXIMO",
+     "4.148 $",
+     "30.000 yuanes"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En Pekín, un equipo de 18 personas, con veteranos del ejército, dice haber rescatado unos 5.000 animales.",
+   "tts": "En Pekín, un equipo de dieciocho personas, con veteranos del ejército, dice haber rescatado unos cinco mil animales.",
+   "v": {
+    "t": "big",
+    "text": "5.000 RESCATES",
+    "small": "un equipo de 18 en Pekín"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Usan gafas de visión nocturna, drones y detectores de calor.",
+   "v": {
+    "t": "list",
+    "title": "SU EQUIPO",
+    "items": [
+     "Visión nocturna",
+     "Drones",
+     "Detectores de calor"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Su caso más difícil: un gato atrapado dentro del pilar de un puente. Tardaron 14 horas.",
+   "tts": "Su caso más difícil: un gato atrapado dentro del pilar de un puente. Tardaron catorce horas.",
+   "v": {
+    "t": "big",
+    "text": "14 HORAS",
+    "small": "para sacar un gato de un pilar"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En Estados Unidos, un detective con perro rastreador cobra 350 dólares por búsqueda.",
+   "tts": "En Estados Unidos, un detective con perro rastreador cobra trescientos cincuenta dólares por búsqueda.",
+   "v": {
+    "t": "num",
+    "val": 350,
+    "fmt": "{:.0f} $",
+    "small": "por búsqueda, con perro rastreador"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y él mismo reconoce que solo encuentra una de cada cuatro mascotas.",
+   "v": {
+    "t": "num",
+    "val": 25,
+    "fmt": "{:.0f} %",
+    "small": "de mascotas encontradas"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Tú pagarías a un detective por buscar a tu mascota?",
+   "v": {
+    "t": "queue",
+    "text": "¿LE PAGARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y si se te escapa el gato, ya sabes quién cobra por buscarlo.",
+   "tts": "Suscríbete... y si se te escapa el gato, ya sabes quién cobra por buscarlo.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Detectives de mascotas perdidas: cuánto cobran por encontrar un perro o un gato en China y en Estados Unidos, y cuántas veces lo consiguen. Trabajos raros y cuánto se gana de verdad.\n¿Pagarías a un detective por buscar a tu mascota? Te leo en comentarios.",
+ "fuentes": [
+  "EFE, vía ABC Color (12/07/2023), con datos de China Youth Daily: detectives de mascotas en China cobran de 3.000 a 30.000 yuanes (unos 415–4.148 $); equipo Lan Ling de Pekín, 18 personas, unos 5.000 animales rescatados, gafas de visión nocturna, drones y detectores de calor; gato en un pilar rescatado tras 14 horas",
+  "HeraldNet (18/05/2024): el detective de mascotas James Branson cobra 350 $ con consulta y perro de búsqueda; éxito de alrededor del 25 %"
+ ],
+ "etiquetas": [
+  "detective de mascotas",
+  "mascotas perdidas",
+  "perro perdido",
+  "gato perdido",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

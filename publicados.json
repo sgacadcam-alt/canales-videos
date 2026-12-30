@@ -211,7 +211,8 @@
   "herramienta": "buffer",
   "enlace": "buffer posts IG 6b211cbd996b3ffcc03a0f17, TikTok 6b211cbe7e5f754cd63c776f",
   "shorts": 0,
-  "youtube": "2026-12-29T07:28+01:00 buffer 6b323b5ef9cc51f51ecf0927 (hueco SHORT k=28; segundo con más visualizaciones: 29 en Instagram + TikTok)"
+  "youtube": null,
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-29T07:28+01:00 buffer 6b323b5ef9cc51f51ecf0927) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube."
  },
  {
   "fecha": "2026-12-16",
@@ -284,7 +285,8 @@
   "herramienta": "buffer",
   "enlace": "buffer posts IG 6b23c0f0c4a09de3c85b8b02, TikTok 6b23c0f7b516047b460828b6",
   "shorts": 0,
-  "youtube": "2026-12-29T19:29+01:00 buffer 6b338b1528d8733306010c0e (hueco SHORT k=29; el Short sin YouTube con más visualizaciones: 23 en Instagram + TikTok)"
+  "youtube": null,
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-29T19:29+01:00 buffer 6b338b1528d8733306010c0e) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube."
  },
  {
   "fecha": "2026-12-17",
@@ -618,7 +620,8 @@
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-25-short-zapatillas.mp4",
   "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
   "shorts": 0,
-  "youtube": "2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae (hueco SHORT k=26; el Short sin YouTube con más visualizaciones: 39 en Instagram + TikTok)"
+  "youtube": null,
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube."
  },
  {
   "fecha": "2026-12-24",
