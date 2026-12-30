@@ -621,7 +621,7 @@
   "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
   "shorts": 0,
   "youtube": null,
-  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube."
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'."
  },
  {
   "fecha": "2026-12-24",
@@ -904,8 +904,53 @@
   "publicacion": null,
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-29-mercado-pelo-natural.mp4",
-  "shorts": 1,
+  "shorts": 2,
   "youtube": null,
   "nota": "Sin programar: Buffer rechazó el hueco LARGO k=30 (2026-12-30T07:30+01:00) con 'Automatic publishing to YouTube is not available on the Free plan right now'. Los Shorts de YouTube del 29/12 (07:28 y 19:29) también fallaron por límite diario. shorts=1 porque ya existe el Short independiente del templo de Tirupati (2026-12-20). Miniatura: espera/2026-12-29-mercado-pelo-natural.jpg. Descripción completa lista en el guion (descripcion + capítulos + fuentes)."
+ },
+ {
+  "fecha": "2026-12-30",
+  "tipo": "short",
+  "titulo": "El pelo largo vale 600 veces más que el corto #shorts",
+  "tema": "El mercado del pelo natural: cuánto pagan por tu melena (Short 2 del largo: el dato más llamativo)",
+  "archivo": "espera/2026-12-30-short-pelo-largo.mp4",
+  "guion": "guiones/2026-12-30-short-pelo-largo.json",
+  "asset": "6b34e475c0386f9d132eda09",
+  "publicacion": "2026-12-31T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-30-short-pelo-largo.mp4",
+  "buffer_posts": "IG 6b34e491066df54c827124be, TikTok 6b34e4922d966fc1e38ecdf4",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-30",
+  "tipo": "short",
+  "titulo": "Cobran hasta 4.100 $ por encontrar a tu mascota #shorts",
+  "tema": "Detectives de mascotas perdidas (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-30-short-detective-mascotas.mp4",
+  "guion": "guiones/2026-12-30-short-detective-mascotas.json",
+  "asset": "6b34e476c0386f9d132eda0d",
+  "publicacion": "2026-12-31T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-30-short-detective-mascotas.mp4",
+  "buffer_posts": "IG 6b34e49298eccc947ca7caef, TikTok 6b34e4932d966fc1e38ece08",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-30",
+  "tipo": "short",
+  "titulo": "80.000 flores para 400 gramos de azafrán #shorts",
+  "tema": "Recolectores de azafrán en La Mancha: el oro rojo (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-30-short-azafran.mp4",
+  "guion": "guiones/2026-12-30-short-azafran.json",
+  "asset": "6b34e47718d990040cb3d104",
+  "publicacion": "2026-12-31T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-30-short-azafran.mp4",
+  "buffer_posts": "IG 6b34e4931ce30ac4b7d7a1ca, TikTok 6b34e49d897ea29066728961",
+  "shorts": 0,
+  "youtube": null
  }
 ]
