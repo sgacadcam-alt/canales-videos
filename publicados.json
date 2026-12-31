@@ -621,7 +621,7 @@
   "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
   "shorts": 0,
   "youtube": null,
-  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'."
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'. El 31/12 se volvió a intentar en el hueco SHORT k=33 (19:33) y Buffer lo rechazó con el mismo error."
  },
  {
   "fecha": "2026-12-24",
@@ -904,7 +904,7 @@
   "publicacion": null,
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-29-mercado-pelo-natural.mp4",
-  "shorts": 2,
+  "shorts": 3,
   "youtube": null,
   "nota": "Sin programar: Buffer rechazó el hueco LARGO k=30 (2026-12-30T07:30+01:00) con 'Automatic publishing to YouTube is not available on the Free plan right now'. Los Shorts de YouTube del 29/12 (07:28 y 19:29) también fallaron por límite diario. shorts=1 porque ya existe el Short independiente del templo de Tirupati (2026-12-20). Miniatura: espera/2026-12-29-mercado-pelo-natural.jpg. Descripción completa lista en el guion (descripcion + capítulos + fuentes)."
  },
@@ -950,6 +950,51 @@
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-30-short-azafran.mp4",
   "buffer_posts": "IG 6b34e4931ce30ac4b7d7a1ca, TikTok 6b34e49d897ea29066728961",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-31",
+  "tipo": "short",
+  "titulo": "Robaron 1.000 kilos de pelo de un tren en marcha #shorts",
+  "tema": "El mercado del pelo natural: cuánto pagan por tu melena (Short 3 del largo: lo que nadie cuenta)",
+  "archivo": "espera/2026-12-31-short-pelo-robado.mp4",
+  "guion": "guiones/2026-12-31-short-pelo-robado.json",
+  "asset": "6b3638f09f76bf9ccc556b65",
+  "publicacion": "2027-01-01T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-31-short-pelo-robado.mp4",
+  "buffer_posts": "IG 6b3639092d966fc1e3245f69, TikTok 6b36390a0ddb17bb3e60e9a7",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-31",
+  "tipo": "short",
+  "titulo": "Un extra de serie cobra 59 € por 8 horas en España #shorts",
+  "tema": "Figurantes de cine y series: cuánto cobra un extra (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-31-short-figurantes.mp4",
+  "guion": "guiones/2026-12-31-short-figurantes.json",
+  "asset": "6b3638f1a48f01aa3e230c8a",
+  "publicacion": "2027-01-01T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-31-short-figurantes.mp4",
+  "buffer_posts": "IG 6b36390a897ea2906605d98c, TikTok 6b36390b2d966fc1e3245f6b",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2026-12-31",
+  "tipo": "short",
+  "titulo": "200.000 yuanes al año por cuidar pandas… y la realidad #shorts",
+  "tema": "Cuidadores de pandas en China (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2026-12-31-short-pandas.mp4",
+  "guion": "guiones/2026-12-31-short-pandas.json",
+  "asset": "6b3638f2b7bc0dfc31071f43",
+  "publicacion": "2027-01-01T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-31-short-pandas.mp4",
+  "buffer_posts": "IG 6b36390b2d966fc1e3245f6f, TikTok 6b36390c066df54c82062af7",
   "shorts": 0,
   "youtube": null
  }

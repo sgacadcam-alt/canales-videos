@@ -31,7 +31,7 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Detectives de mascotas perdidas
 - Figurantes de cine y series: cuánto cobra un extra
 - Recolectores de azafrán en La Mancha: el oro rojo
-- Afinadores de pianos: un oficio que se apaga
+- Afinadores de pianos: un oficio que se apaga (nota 31/12: en una búsqueda breve no salieron precios ni cifras de fuentes fiables, solo webs de afinadores; necesita más investigación)
 - Cuidadores de pandas en China
 - Gruistas: cuánto gana quien maneja una grúa torre
 - Piñoneros en Castilla: trepar pinos para coger piñas
