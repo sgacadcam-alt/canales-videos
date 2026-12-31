@@ -1,0 +1,153 @@
+{
+ "formato": "short",
+ "titulo": "Un extra de serie cobra 59 € por 8 horas en España #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Pasar el día de fondo en una serie española se paga, como mínimo, a 59 euros.",
+   "tts": "Pasar el día de fondo en una serie española se paga, como mínimo, a cincuenta y nueve euros.",
+   "v": {
+    "t": "num",
+    "val": 59,
+    "fmt": "{:.0f} €",
+    "small": "por una jornada de 8 horas"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Lo marca el convenio de figurantes, que se firmó por primera vez en 2016.",
+   "tts": "Lo marca el convenio de figurantes, que se firmó por primera vez en dos mil dieciséis.",
+   "v": {
+    "t": "queue",
+    "text": "FIGURANTES"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Antes del primer convenio, en enero de 2016, esa misma jornada se pagaba a 27 euros.",
+   "tts": "Antes del primer convenio, en enero de dos mil dieciséis, esa misma jornada se pagaba a veintisiete euros.",
+   "v": {
+    "t": "compare",
+    "title": "UN DÍA DE EXTRA",
+    "a": [
+     "ENERO 2016",
+     "27 €",
+     "sin convenio"
+    ],
+    "b": [
+     "DESDE 2024",
+     "59 €",
+     "con convenio"
+    ],
+    "show": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Desde 2024, el mínimo es de 59 euros, más del doble.",
+   "tts": "Desde dos mil veinticuatro, el mínimo es de cincuenta y nueve euros... más del doble.",
+   "v": {
+    "t": "compare",
+    "title": "UN DÍA DE EXTRA",
+    "a": [
+     "ENERO 2016",
+     "27 €",
+     "sin convenio"
+    ],
+    "b": [
+     "DESDE 2024",
+     "59 €",
+     "con convenio"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Si en el rodaje no hay comida, te suman 14,33 euros, y lo mismo por cada hora extra.",
+   "tts": "Si en el rodaje no hay comida, te suman catorce euros con treinta y tres... y lo mismo por cada hora extra.",
+   "v": {
+    "t": "table",
+    "title": "TARIFAS MÍNIMAS",
+    "rows": [
+     [
+      "Jornada (8 h)",
+      "59 €"
+     ],
+     [
+      "Sin comida",
+      "+14,33 €"
+     ],
+     [
+      "Hora extra",
+      "+14,33 €"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero no es un sueldo: en 2017, la mayoría trabajaba de uno a cinco días al mes.",
+   "tts": "Pero no es un sueldo: en dos mil diecisiete, la mayoría trabajaba de uno a cinco días al mes.",
+   "v": {
+    "t": "big",
+    "text": "1 A 5 DÍAS AL MES",
+    "small": "lo habitual para un figurante"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En Hollywood, un extra con sindicato cobra 231 dólares por ocho horas.",
+   "tts": "En Jólivud, un extra con sindicato cobra doscientos treinta y un dólares por ocho horas.",
+   "v": {
+    "t": "num",
+    "val": 231,
+    "fmt": "{:.0f} $",
+    "small": "un extra en Hollywood (2026)"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te pasarías un día entero de fondo en una serie por ese dinero?",
+   "v": {
+    "t": "big",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y la próxima vez, fíjate en la gente del fondo.",
+   "tts": "Suscríbete... y la próxima vez, fíjate en la gente del fondo.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cuánto cobra un figurante o extra de cine y series en España: la tarifa del convenio, las horas extra y cuántos días se trabaja. Trabajos raros y cuánto se gana de verdad.\n¿Te pasarías un día de fondo en una serie por 59 €? Te leo en comentarios.",
+ "fuentes": [
+  "Convenio colectivo de productores de obras audiovisuales y figurantes, revisión salarial (BOE 28/06/2023): jornada de 8 h a 59 € en 2024; hora extra y manutención a 14,33 €",
+  "Vozpópuli (16/03/2017): primer convenio firmado en mayo de 2016; antes, en enero de 2016, la jornada se pagaba a 27 €; la mayoría trabaja de 1 a 5 días al mes",
+  "Everyset / SAG-AFTRA (2026): extra (background actor) a 231 $ por 8 horas desde el 1 de julio de 2026"
+ ],
+ "etiquetas": [
+  "figurante",
+  "extra de cine",
+  "cuánto cobra un extra",
+  "series",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

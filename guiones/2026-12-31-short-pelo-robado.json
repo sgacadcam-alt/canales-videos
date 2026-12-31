@@ -1,0 +1,111 @@
+{
+ "formato": "short",
+ "titulo": "Robaron 1.000 kilos de pelo de un tren en marcha #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En 2021, en la India, robaron mil kilos de pelo de un tren en marcha.",
+   "tts": "En dos mil veintiuno, en la India... robaron mil kilos de pelo de un tren en marcha.",
+   "v": {
+    "t": "num",
+    "val": 1,
+    "fmt": "{:.0f}.000 kg",
+    "small": "de pelo robado de un tren"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Valían unos 5 millones de rupias, y 150 personas tardaron más de un año en reunirlos.",
+   "tts": "Valían unos cinco millones de rupias... y ciento cincuenta personas tardaron más de un año en reunirlos.",
+   "v": {
+    "t": "big",
+    "text": "5 MILLONES DE RUPIAS",
+    "small": "un año de trabajo de 150 personas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "¿Por qué robar pelo? Porque unas extensiones de pelo natural cuestan en Nueva York desde 1.000 dólares.",
+   "tts": "¿Por qué robar pelo? Porque unas extensiones de pelo natural cuestan en Nueva York desde mil dólares.",
+   "v": {
+    "t": "num",
+    "val": 1,
+    "fmt": "{:.0f}.000 $",
+    "small": "extensiones de pelo natural en Nueva York"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "También hay contrabando: mucho pelo sale a escondidas hacia Myanmar y China.",
+   "tts": "También hay contrabando: mucho pelo sale a escondidas hacia Mianmar y China.",
+   "v": {
+    "t": "big",
+    "text": "CONTRABANDO",
+    "small": "pelo indio hacia Myanmar y China"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Tanto que en 2025 la India prohibió exportar pelo en bruto por menos de 65 dólares el kilo.",
+   "tts": "Tanto que en dos mil veinticinco la India prohibió exportar pelo en bruto por menos de sesenta y cinco dólares el kilo.",
+   "v": {
+    "t": "num",
+    "val": 65,
+    "fmt": "{:.0f} $/kg",
+    "small": "precio mínimo para exportar (2025)"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en Maracaibo, Venezuela, unas ladronas llamadas pirañas cortaban melenas en plena calle.",
+   "v": {
+    "t": "big",
+    "text": "LAS PIRAÑAS",
+    "small": "cortaban melenas en Maracaibo"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Sabías que había ladrones de pelo?",
+   "v": {
+    "t": "queue",
+    "text": "¿LO SABÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y la próxima vez, vigila tu coleta en el tren.",
+   "tts": "Suscríbete... y la próxima vez, vigila tu coleta en el tren.",
+   "v": {
+    "t": "end",
+    "small": "negocios raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "El lado oscuro del mercado del pelo natural: robos de pelo, contrabando y ladronas que cortan melenas en la calle. Trabajos raros, negocios raros y cuánto se mueve de verdad.\n¿Sabías que había ladrones de pelo? Te leo en comentarios.",
+ "fuentes": [
+  "Vice (29/07/2021): robo de unos 1.000 kg de pelo de un tren en marcha en la India, valorados en 5 millones de rupias, reunidos durante más de un año por unas 150 personas",
+  "WTOP / AP (noviembre de 2016): extensiones de pelo eslavo en Nueva York desde 1.000 $",
+  "South China Morning Post (2023) y Deccan Herald (10/02/2025): contrabando de pelo hacia Myanmar y China; la India prohíbe exportar pelo en bruto por debajo de 65 $ el kilo",
+  "SBS / CNN (agosto de 2013): las «pirañas» cortaban el pelo a mujeres en Maracaibo (Venezuela)"
+ ],
+ "etiquetas": [
+  "robo de pelo",
+  "pelo natural",
+  "extensiones",
+  "contrabando",
+  "trabajos raros",
+  "negocios raros"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "formato": "short",
+ "titulo": "200.000 yuanes al año por cuidar pandas… y la realidad #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En 2014, un centro chino ofrecía 200.000 yuanes al año por cuidar crías de panda.",
+   "tts": "En dos mil catorce, un centro chino ofrecía doscientos mil yuanes al año por cuidar crías de panda.",
+   "v": {
+    "t": "num",
+    "val": 200,
+    "fmt": "{:.0f}.000",
+    "small": "yuanes al año (unos 32.500 $)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Con comida, alojamiento y un todoterreno durante un año.",
+   "v": {
+    "t": "list",
+    "title": "Y ADEMÁS…",
+    "items": [
+     "Comida",
+     "Alojamiento",
+     "Un todoterreno"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Llegaron más de 100.000 solicitudes, y la web se colapsó.",
+   "tts": "Llegaron más de cien mil solicitudes... y la web se colapsó.",
+   "v": {
+    "t": "big",
+    "text": "+100.000 SOLICITUDES",
+    "small": "en Sichuan, China"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero el día a día es menos tierno: un panda adulto come unos 25 kilos de bambú al día.",
+   "tts": "Pero el día a día es menos tierno: un panda adulto come unos veinticinco kilos de bambú al día.",
+   "v": {
+    "t": "num",
+    "val": 25,
+    "fmt": "{:.0f} kg",
+    "small": "de bambú al día por panda"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y el cuidador revisa sus excrementos, partiendo uno por la mitad para ver si el panda está sano.",
+   "v": {
+    "t": "big",
+    "text": "REVISAR EXCREMENTOS",
+    "small": "así vigilan su salud"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2023, un cuidador de Jiangsu cobraba unos 5.000 yuanes al mes, seis días a la semana.",
+   "tts": "En dos mil veintitrés, un cuidador de Jiangsú cobraba unos cinco mil yuanes al mes, seis días a la semana.",
+   "v": {
+    "t": "compare",
+    "title": "CUIDAR PANDAS",
+    "a": [
+     "EL ANUNCIO 2014",
+     "200.000",
+     "yuanes al año"
+    ],
+    "b": [
+     "UN CUIDADOR 2023",
+     "5.000",
+     "yuanes al mes"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Aun así, aquel parque recibía hasta 280 currículums al día.",
+   "tts": "Aun así, aquel parque recibía hasta doscientos ochenta currículums al día.",
+   "v": {
+    "t": "num",
+    "val": 280,
+    "fmt": "{:.0f}",
+    "small": "currículums al día"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Dejarías tu trabajo por cuidar pandas con ese sueldo?",
+   "v": {
+    "t": "queue",
+    "text": "¿Y TÚ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y antes de mandar el currículum, lee bien el anuncio.",
+   "tts": "Suscríbete... y antes de mandar el currículum, lee bien el anuncio.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cuidador de pandas en China: cuánto se gana de verdad, el famoso anuncio de 200.000 yuanes y el día a día con 25 kilos de bambú. Trabajos raros y cuánto se gana.\n¿Dejarías tu trabajo por cuidar pandas? Te leo en comentarios.",
+ "fuentes": [
+  "RTÉ / Xinhua (18/05/2014): el Centro de Protección e Investigación del Panda Gigante (Sichuan) ofrece 200.000 yuanes al año, con comida, alojamiento y un todoterreno; más de 100.000 solicitudes; la web se colapsó",
+  "PayScale (2015): el puesto equivale a unos 32.500 $ al año y dura 365 días",
+  "People's Daily Online (11/04/2023): en Liyang (Jiangsu) un panda adulto come unos 25 kg de bambú al día; el cuidador revisa y parte excrementos; unos 5.000 yuanes al mes, seis días a la semana; hasta 280 currículums al día"
+ ],
+ "etiquetas": [
+  "cuidador de pandas",
+  "pandas",
+  "China",
+  "trabajos raros",
+  "cuánto se gana",
+  "trabajo soñado"
+ ]
+}
