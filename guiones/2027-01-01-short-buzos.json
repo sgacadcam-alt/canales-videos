@@ -1,0 +1,156 @@
+{
+ "formato": "short",
+ "titulo": "Cobran hasta 1.400 $ al día por vivir bajo presión #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hay buzos que cobran hasta 1.400 dólares al día… y pasan semanas sin volver a la superficie.",
+   "tts": "Hay buzos que cobran hasta mil cuatrocientos dólares al día... y pasan semanas sin volver a la superficie.",
+   "v": {
+    "t": "num",
+    "val": 1.4,
+    "fmt": "{:.3f} $",
+    "small": "al día, un buzo de saturación"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Son buzos de saturación: trabajan en el fondo del mar, a veces a más de 300 metros.",
+   "tts": "Son buzos de saturación: trabajan en el fondo del mar, a veces a más de trescientos metros.",
+   "v": {
+    "t": "big",
+    "text": "BUZOS DE SATURACIÓN",
+    "small": "a más de 300 metros"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Entre inmersión e inmersión viven encerrados en una cámara a presión, del tamaño de un tubo.",
+   "v": {
+    "t": "big",
+    "text": "6 M DE LARGO, 2 DE ANCHO",
+    "small": "su casa durante semanas"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un trabajo puede durar hasta seis semanas sin salir de ahí.",
+   "tts": "Un trabajo puede durar hasta seis semanas sin salir de ahí.",
+   "v": {
+    "t": "table",
+    "title": "LA VIDA EN SATURACIÓN",
+    "rows": [
+     [
+      "Trabajo",
+      "hasta 6 semanas"
+     ],
+     [
+      "Gas",
+      "helio y oxígeno"
+     ],
+     [
+      "Comida",
+      "hasta 6.000 kcal"
+     ]
+    ],
+    "n": 1
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Respiran una mezcla de helio y oxígeno, y pueden comer hasta 6.000 calorías al día.",
+   "tts": "Respiran una mezcla de helio y oxígeno... y pueden comer hasta seis mil calorías al día.",
+   "v": {
+    "t": "table",
+    "title": "LA VIDA EN SATURACIÓN",
+    "rows": [
+     [
+      "Trabajo",
+      "hasta 6 semanas"
+     ],
+     [
+      "Gas",
+      "helio y oxígeno"
+     ],
+     [
+      "Comida",
+      "hasta 6.000 kcal"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y para volver, la regla es un día de descompresión por cada 30 metros de profundidad.",
+   "tts": "Y para volver, la regla es un día de descompresión por cada treinta metros de profundidad.",
+   "v": {
+    "t": "compare",
+    "title": "SUBIR A LA SUPERFICIE",
+    "a": [
+     "LA REGLA",
+     "1 día",
+     "por cada 30 m"
+    ],
+    "b": [
+     "DESDE 210 M",
+     "11 días",
+     "de descompresión"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un informe de 1998 calculó que los buzos comerciales mueren 40 veces más que la media.",
+   "tts": "Un informe de mil novecientos noventa y ocho calculó que los buzos comerciales mueren cuarenta veces más que la media.",
+   "v": {
+    "t": "num",
+    "val": 40,
+    "fmt": "x{:.0f}",
+    "small": "riesgo de muerte frente a la media"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Vivirías seis semanas encerrado bajo el mar por ese sueldo?",
+   "v": {
+    "t": "big",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… porque ahí abajo hay gente cobrando 1.400 dólares al día.",
+   "tts": "Suscríbete... porque ahí abajo hay gente cobrando mil cuatrocientos dólares al día.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cuánto gana un buzo de saturación: hasta 1.400 $ al día por vivir semanas en una cámara a presión y trabajar a cientos de metros bajo el mar. Trabajos raros y cuánto se gana de verdad.\n¿Vivirías seis semanas encerrado por ese sueldo? Te leo en comentarios.",
+ "fuentes": [
+  "Atlas Obscura (2018): sueldos de hasta 1.400 $ al día; trabajos de hasta unas seis semanas; cámara de 20 x 7 pies (unos 6 x 2 m); heliox; hasta 6.000 calorías al día; regla de 24 h de descompresión por cada 100 pies (unos 30 m); 700 pies (unos 210 m) = 11 días; trabajos a 1.000 pies (unos 300 m) o más",
+  "CDC (1998), citado por Atlas Obscura: mortalidad de los buzos comerciales 40 veces la media de otras profesiones"
+ ],
+ "etiquetas": [
+  "buzo de saturación",
+  "buzos",
+  "cuánto gana un buzo",
+  "trabajos peligrosos",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}

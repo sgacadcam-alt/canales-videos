@@ -1,0 +1,144 @@
+{
+ "formato": "short",
+ "titulo": "Les pagan 2.500 rupias por cazar una cobra viva #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En la India, por cazar una cobra viva pagan 2.500 rupias.",
+   "tts": "En la India, por cazar una cobra viva pagan dos mil quinientas rupias.",
+   "v": {
+    "t": "num",
+    "val": 2.5,
+    "fmt": "{:.3f}",
+    "small": "rupias por una cobra viva"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Lo cobran los irula, una tribu del sur de la India que caza serpientes a mano.",
+   "tts": "Lo cobran los irula, una tribu del sur de la India que caza serpientes a mano.",
+   "v": {
+    "t": "big",
+    "text": "LOS IRULA",
+    "small": "cazadores de serpientes en Tamil Nadu"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Una víbora pequeña se paga a 300 rupias; una cobra, a 2.500.",
+   "tts": "Una víbora pequeña se paga a trescientas rupias... una cobra, a dos mil quinientas.",
+   "v": {
+    "t": "compare",
+    "title": "LO QUE PAGAN (2016)",
+    "a": [
+     "VÍBORA",
+     "300",
+     "rupias"
+    ],
+    "b": [
+     "COBRA",
+     "2.500",
+     "rupias"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "No las matan: su cooperativa les saca el veneno cuatro veces en tres semanas.",
+   "tts": "No las matan: su cooperativa les saca el veneno cuatro veces en tres semanas.",
+   "v": {
+    "t": "list",
+    "title": "EL PROCESO",
+    "items": [
+     "Cazar la serpiente",
+     "4 extracciones",
+     "21 días como máximo",
+     "Vuelve a su zona"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Después, la marcan y la sueltan en la misma zona donde la encontraron.",
+   "v": {
+    "t": "list",
+    "title": "EL PROCESO",
+    "items": [
+     "Cazar la serpiente",
+     "4 extracciones",
+     "21 días como máximo",
+     "Vuelve a su zona"
+    ],
+    "n": 4,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Son unos 350 socios, y entre todos capturan hasta 13.000 serpientes al año.",
+   "tts": "Son unos trescientos cincuenta socios, y entre todos capturan hasta trece mil serpientes al año.",
+   "v": {
+    "t": "num",
+    "val": 13,
+    "fmt": "{:.0f}.000",
+    "small": "serpientes al año"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Con ese veneno se fabrica el antídoto en un país donde mueren unas 58.000 personas al año por mordeduras.",
+   "tts": "Con ese veneno se fabrica el antídoto, en un país donde mueren unas cincuenta y ocho mil personas al año por mordeduras.",
+   "v": {
+    "t": "big",
+    "text": "58.000 MUERTES AL AÑO",
+    "small": "por mordedura de serpiente en la India"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Cogerías una cobra con las manos por 2.500 rupias?",
+   "tts": "¿Cogerías una cobra con las manos por dos mil quinientas rupias?",
+   "v": {
+    "t": "queue",
+    "text": "¿Y TÚ?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y recuerda el precio: en la India, una cobra viva vale 2.500 rupias.",
+   "tts": "Suscríbete... y recuerda el precio: en la India, una cobra viva vale dos mil quinientas rupias.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cazadores de serpientes irula en la India: cuánto les pagan por una cobra o una víbora y cómo su cooperativa saca el veneno para fabricar antídotos. Trabajos raros y cuánto se gana de verdad.\n¿Cogerías una cobra con las manos por ese dinero? Te leo en comentarios.",
+ "fuentes": [
+  "AFP, publicado en Phys.org (2016): 300 rupias por una víbora de escamas de sierra y 2.500 por una cobra",
+  "Undark (2023): unos 350 socios con licencia; hasta 13.000 serpientes al año; 21 días como máximo y 4 extracciones; unas 58.000 muertes al año por mordedura en la India (Million Death Study)",
+  "Irula Snake Catchers' Industrial Cooperative Society (Wikipedia): fundada en 1978; las serpientes se marcan y se sueltan en la misma zona"
+ ],
+ "etiquetas": [
+  "cazadores de serpientes",
+  "irula",
+  "veneno de serpiente",
+  "India",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}
