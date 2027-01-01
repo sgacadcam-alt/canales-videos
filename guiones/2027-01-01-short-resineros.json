@@ -1,0 +1,149 @@
+{
+ "formato": "short",
+ "titulo": "De 150 resineros a 4: el oficio que vuelve #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En los años 60, un pueblo de Segovia tenía 150 resineros. En los 90 quedaban cuatro.",
+   "tts": "En los años sesenta, un pueblo de Segovia tenía ciento cincuenta resineros. En los noventa quedaban cuatro.",
+   "v": {
+    "t": "compare",
+    "title": "NAVAS DE ORO",
+    "a": [
+     "AÑOS 60",
+     "150",
+     "resineros"
+    ],
+    "b": [
+     "AÑOS 90",
+     "4",
+     "resineros"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Un resinero hace heridas en el tronco del pino y recoge la resina que sale.",
+   "v": {
+    "t": "big",
+    "text": "SANGRAR PINOS",
+    "small": "el oficio del resinero"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Con el método actual, un pino puede dar más de cinco kilos de resina al año.",
+   "tts": "Con el método actual, un pino puede dar más de cinco kilos de resina al año.",
+   "v": {
+    "t": "num",
+    "val": 5,
+    "fmt": "+{:.0f} kg",
+    "small": "de resina por pino al año"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y el oficio ha vuelto: España pasó de 1.700 toneladas en 2006 a 12.200 en 2018.",
+   "tts": "Y el oficio ha vuelto: España pasó de mil setecientas toneladas en dos mil seis a doce mil doscientas en dos mil dieciocho.",
+   "v": {
+    "t": "compare",
+    "title": "RESINA EN ESPAÑA",
+    "a": [
+     "2006",
+     "1.700 t",
+     "al año"
+    ],
+    "b": [
+     "2018",
+     "12.200 t",
+     "al año"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Hoy lo viven alrededor de mil familias, sobre todo en Segovia.",
+   "tts": "Hoy lo viven alrededor de mil familias, sobre todo en Segovia.",
+   "v": {
+    "t": "queue",
+    "text": "UNAS 1.000 FAMILIAS"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La pega: se deja de trabajar en noviembre y no se cobra hasta junio o julio.",
+   "tts": "La pega: se deja de trabajar en noviembre... y no se cobra hasta junio o julio.",
+   "v": {
+    "t": "big",
+    "text": "6 MESES SIN INGRESOS",
+    "small": "de noviembre a junio"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y compiten con China, que produce la mitad de la resina del mundo.",
+   "v": {
+    "t": "table",
+    "title": "RESINA EN EL MUNDO",
+    "rows": [
+     [
+      "China",
+      "~50 %"
+     ],
+     [
+      "Brasil",
+      "~25 %"
+     ],
+     [
+      "España",
+      "1-2 %"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te irías al pinar a vivir de la resina?",
+   "v": {
+    "t": "big",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y piensa en aquel pueblo que pasó de 150 resineros a cuatro.",
+   "tts": "Suscríbete... y piensa en aquel pueblo que pasó de ciento cincuenta resineros a cuatro.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Resineros en España: el oficio de sacar resina de los pinos, cuánto da un pino, cuántas familias viven de ello y qué pegas tiene. Trabajos raros y cuánto se gana de verdad.\n¿Te irías al pinar a vivir de la resina? Te leo en comentarios.",
+ "fuentes": [
+  "El Salto (2020): Navas de Oro (Segovia) pasó de unos 150 resineros en los 60 a 4 en los 90; más de 5 kg por pino al año con el método de rayón; unas mil familias; parón de noviembre a junio-julio; producción de 1.700 t (2006) y 12.200 t (2018, MAPA)",
+  "Fundación General CSIC, informe de vigilancia tecnológica del sector resinero (2025): China ~50 %, Brasil ~25 % y España 1-2 % de la producción mundial"
+ ],
+ "etiquetas": [
+  "resineros",
+  "resina",
+  "oficios perdidos",
+  "Segovia",
+  "trabajos raros",
+  "cuánto se gana"
+ ]
+}
