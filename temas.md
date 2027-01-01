@@ -33,7 +33,7 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Recolectores de azafrán en La Mancha: el oro rojo
 - Afinadores de pianos: un oficio que se apaga (nota 31/12: en una búsqueda breve no salieron precios ni cifras de fuentes fiables, solo webs de afinadores; necesita más investigación)
 - Cuidadores de pandas en China
-- Gruistas: cuánto gana quien maneja una grúa torre
+- Gruistas: cuánto gana quien maneja una grúa torre (nota 01/01: en una búsqueda breve solo salieron webs de empleo y una noticia de 2021 sin cifras de sueldo; necesita buscar en las tablas de los convenios provinciales de la construcción)
 - Piñoneros en Castilla: trepar pinos para coger piñas
 - Resineros: el oficio que vuelve a los pinares
 - Cazadores de serpientes irula en la India: veneno para antídotos

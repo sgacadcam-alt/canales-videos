@@ -621,7 +621,7 @@
   "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
   "shorts": 0,
   "youtube": null,
-  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'. El 31/12 se volvió a intentar en el hueco SHORT k=33 (19:33) y Buffer lo rechazó con el mismo error."
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'. El 31/12 se volvió a intentar en el hueco SHORT k=33 (19:33) y Buffer lo rechazó con el mismo error. 01/01: elegido para el hueco SHORT k=36 (2027-01-02T07:36+01:00) por ser el Short sin YouTube con más visualizaciones en Instagram + TikTok; Buffer lo rechazó: 'Automatic publishing to YouTube is not available on the Free plan right now'."
  },
  {
   "fecha": "2026-12-24",
@@ -995,6 +995,51 @@
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2026-12-31-short-pandas.mp4",
   "buffer_posts": "IG 6b36390b2d966fc1e3245f6f, TikTok 6b36390c066df54c82062af7",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-01",
+  "tipo": "short",
+  "titulo": "Cobran hasta 1.400 $ al día por vivir bajo presión #shorts",
+  "tema": "Buzos de saturación: semanas a presión en el fondo del mar (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-01-short-buzos.mp4",
+  "guion": "guiones/2027-01-01-short-buzos.json",
+  "asset": "6b37859e4d8747557a1b8875",
+  "publicacion": "2027-01-02T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-01-short-buzos.mp4",
+  "buffer_posts": "IG 6b3785b085d68a419c255727, TikTok 6b3785b07dc5efb2732b1abf",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-01",
+  "tipo": "short",
+  "titulo": "Les pagan 2.500 rupias por cazar una cobra viva #shorts",
+  "tema": "Cazadores de serpientes irula en la India: veneno para antídotos (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-01-short-irula.mp4",
+  "guion": "guiones/2027-01-01-short-irula.json",
+  "asset": "6b37859f00d17fdba37eac39",
+  "publicacion": "2027-01-02T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-01-short-irula.mp4",
+  "buffer_posts": "IG 6b3785b04ded4d9c91e3b994, TikTok 6b3785b14ded4d9c91e3b9a5",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-01",
+  "tipo": "short",
+  "titulo": "De 150 resineros a 4: el oficio que vuelve #shorts",
+  "tema": "Resineros: el oficio que vuelve a los pinares (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-01-short-resineros.mp4",
+  "guion": "guiones/2027-01-01-short-resineros.json",
+  "asset": "6b3787e63334fdbea48da7b7",
+  "publicacion": "2027-01-02T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-01-short-resineros.mp4",
+  "buffer_posts": "IG 6b3787f0bb0f54f22d60cb60, TikTok 6b3787f1392b2fb2d3a4889e",
   "shorts": 0,
   "youtube": null
  }
