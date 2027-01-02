@@ -1,0 +1,158 @@
+{
+ "formato": "short",
+ "titulo": "Cobran 60.000 $ al año por mirar pollitos #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hay quien empieza cobrando 60.000 dólares al año… por mirar pollitos.",
+   "tts": "Hay quien empieza cobrando sesenta mil dólares al año... por mirar pollitos.",
+   "v": {
+    "t": "num",
+    "val": 60,
+    "fmt": "{:.0f}.000 $",
+    "small": "al año para empezar (EE. UU.)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Son sexadores: miran a cada pollito recién nacido y dicen si es macho o hembra.",
+   "v": {
+    "t": "big",
+    "text": "SEXADORES DE POLLITOS"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "¿Por qué importa? Porque solo las hembras pondrán huevos.",
+   "v": {
+    "t": "big",
+    "text": "SOLO ELLAS PONEN HUEVOS"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un experto revisa unos mil pollitos por hora: uno cada tres segundos.",
+   "tts": "Un experto revisa unos mil pollitos por hora: uno cada tres segundos.",
+   "v": {
+    "t": "num",
+    "val": 1,
+    "fmt": "{:.3f}",
+    "small": "pollitos por hora"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y acierta el 98 % de las veces. Un novato falla la mitad.",
+   "tts": "Y acierta el noventa y ocho por ciento de las veces. Un novato falla la mitad.",
+   "v": {
+    "t": "compare",
+    "title": "¿ACIERTAN?",
+    "a": [
+     "EXPERTO",
+     "98 %",
+     "de aciertos"
+    ],
+    "b": [
+     "NOVATO",
+     "50 %",
+     "de fallos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "La técnica se enseñó en Japón en los años veinte, en cursos de dos años.",
+   "tts": "La técnica se enseñó en Japón en los años veinte, en cursos de dos años.",
+   "v": {
+    "t": "table",
+    "title": "LA TÉCNICA",
+    "rows": [
+     [
+      "Origen",
+      "Japón, años 20"
+     ],
+     [
+      "Curso",
+      "2 años"
+     ],
+     [
+      "En 1934",
+      "1.400 titulados"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 1934, esa escuela ya había formado a más de 1.400 sexadores.",
+   "tts": "En mil novecientos treinta y cuatro, esa escuela ya había formado a más de mil cuatrocientos sexadores.",
+   "v": {
+    "t": "table",
+    "title": "LA TÉCNICA",
+    "rows": [
+     [
+      "Origen",
+      "Japón, años 20"
+     ],
+     [
+      "Curso",
+      "2 años"
+     ],
+     [
+      "En 1934",
+      "1.400 titulados"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Acertarías 98 de cada 100 a ese ritmo?",
+   "tts": "¿Acertarías noventa y ocho de cada cien a ese ritmo?",
+   "v": {
+    "t": "big",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… porque hay quien cobra 60.000 dólares por mirar pollitos.",
+   "tts": "Suscríbete... porque hay quien cobra sesenta mil dólares por mirar pollitos.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Sexadores de pollitos: cuánto gana quien distingue machos de hembras recién nacidos (desde 60.000 $ al año en EE. UU.), a qué velocidad trabaja y de dónde salió la técnica. Trabajos raros y cuánto se gana de verdad.\n¿Acertarías 98 de cada 100? Te leo en comentarios.",
+ "fuentes": [
+  "Pacific Standard (2017): sueldos desde 60.000 $ al año; unos 1.000 pollitos por hora (uno cada 3 s) con un 98 % de acierto; un novato falla la mitad; escuela japonesa de los años 20 con cursos de 2 años y más de 1.400 titulados en 1934"
+ ],
+ "etiquetas": [
+  "sexador de pollitos",
+  "sexadores",
+  "trabajos raros",
+  "cuánto se gana",
+  "granjas",
+  "curiosidades"
+ ],
+ "hashtags": [
+  "#pollitos",
+  "#granja",
+  "#curiosidades"
+ ]
+}

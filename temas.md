@@ -44,6 +44,16 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Cavadores de gusanos en Maine: el cebo más caro
 - Sexadores de pollitos: un sueldo alto por mirar pollitos
 - Recolectores de setas en Soria: el negocio del boletus
+- Catadores de agua: sumilleres del agua y cuánto cobran
+- Buscadores de ámbar en el Báltico: recoger 'oro' en la playa
+- Recolectores de angulas: el pez más caro de España
+- Domadores de halcones en aeropuertos: cetreros contra pájaros
+- Limpiadores de escenas de crimen: cuánto cobran y qué ven
+- Pilotos de drones para espectáculos: cuánto cuesta un show de luces
+- Cazadores de pitones en Florida: cobrar por cada serpiente invasora
+- Probadores de camas de hotel y de colchones de lujo
+- Corredores de bolsa de ganado: subastadores de vacas a toda velocidad
+- Buzos de cruceros y puertos: limpiar cascos de barcos
 
 ## Hechos
 - Gente que cobra por hacer cola (piloto)

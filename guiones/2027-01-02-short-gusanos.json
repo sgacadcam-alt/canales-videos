@@ -1,0 +1,160 @@
+{
+ "formato": "short",
+ "titulo": "Ganan 50.000 $ al año cavando gusanos en el barro #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "En Maine hay quien gana más de 50.000 dólares al año… cavando gusanos en el barro.",
+   "tts": "En Maine hay quien gana más de cincuenta mil dólares al año... cavando gusanos en el barro.",
+   "v": {
+    "t": "num",
+    "val": 50,
+    "fmt": "+{:.0f}.000 $",
+    "small": "en un buen año"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Son gusanos de sangre, y se venden como cebo para la pesca.",
+   "v": {
+    "t": "big",
+    "text": "GUSANOS DE SANGRE",
+    "small": "cebo para pescar"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Se cavan a mano en las marismas, con un rastrillo, cuando baja la marea.",
+   "v": {
+    "t": "big",
+    "text": "CON LA MAREA BAJA",
+    "small": "a mano, con rastrillo"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Un cavador saca de media entre 800 y 1.500 gusanos en cada marea.",
+   "tts": "Un cavador saca de media entre ochocientos y mil quinientos gusanos en cada marea.",
+   "v": {
+    "t": "compare",
+    "title": "GUSANOS POR MAREA",
+    "a": [
+     "POCO",
+     "800",
+     "gusanos"
+    ],
+    "b": [
+     "MUCHO",
+     "1.500",
+     "gusanos"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "En 2010 pagaban 24 centavos por gusano; en 2017, casi 16 dólares la libra.",
+   "tts": "En dos mil diez pagaban veinticuatro centavos por gusano... en dos mil diecisiete, casi dieciséis dólares la libra.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE LES PAGAN",
+    "rows": [
+     [
+      "2010",
+      "0,24 $/gusano"
+     ],
+     [
+      "2017",
+      "~16 $/libra"
+     ],
+     [
+      "2021",
+      "19,24 $/libra"
+     ]
+    ],
+    "n": 2
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Y en 2021 el precio en el muelle ya pasaba de 19 dólares la libra.",
+   "tts": "Y en dos mil veintiuno el precio en el muelle ya pasaba de diecinueve dólares la libra.",
+   "v": {
+    "t": "table",
+    "title": "LO QUE LES PAGAN",
+    "rows": [
+     [
+      "2010",
+      "0,24 $/gusano"
+     ],
+     [
+      "2017",
+      "~16 $/libra"
+     ],
+     [
+      "2021",
+      "19,24 $/libra"
+     ]
+    ],
+    "n": 3
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Pero ojo: muerden, y a algunas personas su mordisco les da alergia.",
+   "v": {
+    "t": "big",
+    "text": "OJO: MUERDEN",
+    "small": "y a algunos les da alergia"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Te meterías en el barro por 19 dólares la libra de gusanos?",
+   "tts": "¿Te meterías en el barro por diecinueve dólares la libra de gusanos?",
+   "v": {
+    "t": "big",
+    "text": "¿LO HARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… porque en Maine hay quien saca 50.000 dólares al año del barro.",
+   "tts": "Suscríbete... porque en Maine hay quien saca cincuenta mil dólares al año del barro.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Cavadores de gusanos en Maine: cuánto se gana sacando gusanos de sangre del barro para cebo de pesca (más de 50.000 $ en un buen año), cuántos sacan por marea y qué pegas tiene. Trabajos raros y cuánto se gana de verdad.\n¿Te meterías en el barro por ese dinero? Te leo en comentarios.",
+ "fuentes": [
+  "AP, vía Boston.com (2017): algunos cavadores a tiempo completo ganan más de 50.000 $ en un buen año; se cavan en las marismas con rastrillo; precio en el muelle cercano a 16 $ la libra; tienen dientes y muerden",
+  "Bangor Daily News (2010): 24 centavos por gusano; de 800 a 1.500 gusanos por marea; su mordisco puede dar alergia",
+  "Departamento de Recursos Marinos de Maine: 19,24 $ la libra en 2021 (dato provisional)"
+ ],
+ "etiquetas": [
+  "gusanos de sangre",
+  "cebo de pesca",
+  "Maine",
+  "trabajos raros",
+  "cuánto se gana",
+  "marisqueo"
+ ],
+ "hashtags": [
+  "#pesca",
+  "#gusanos",
+  "#maine"
+ ]
+}

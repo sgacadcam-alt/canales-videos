@@ -1,0 +1,131 @@
+{
+ "formato": "short",
+ "titulo": "Alquilan sus abejas a 209 $ la colmena #shorts",
+ "secciones": {
+  "a": {
+   "fondo": "amarillo"
+  },
+  "b": {
+   "fondo": "negro"
+  },
+  "c": {
+   "fondo": "amarillo"
+  }
+ },
+ "lineas": [
+  {
+   "s": "a",
+   "sub": "Hay quien alquila abejas: 209 dólares por colmena, por unas pocas semanas.",
+   "tts": "Hay quien alquila abejas: doscientos nueve dólares por colmena, por unas pocas semanas.",
+   "v": {
+    "t": "num",
+    "val": 209,
+    "fmt": "{:.0f} $",
+    "small": "por colmena (EE. UU., 2025)"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "El cliente: los almendros de California, que necesitan abejas para dar fruto.",
+   "v": {
+    "t": "big",
+    "text": "LOS ALMENDROS",
+    "small": "de California"
+   }
+  },
+  {
+   "s": "a",
+   "sub": "Ponen unas dos colmenas por acre, y en 2024 hicieron falta 2,7 millones.",
+   "tts": "Ponen unas dos colmenas por acre... y en dos mil veinticuatro hicieron falta dos coma siete millones.",
+   "v": {
+    "t": "num",
+    "val": 2.7,
+    "fmt": "{:.1f} M",
+    "comma": true,
+    "small": "colmenas en 2024"
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Eso es el 99 % de las colmenas que había en el país a primeros de año.",
+   "tts": "Eso es el noventa y nueve por ciento de las colmenas que había en el país a primeros de año.",
+   "v": {
+    "t": "num",
+    "val": 99,
+    "fmt": "{:.0f} %",
+    "small": "de las colmenas de EE. UU."
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Las llevan en camión desde diciembre, y la flor dura solo tres o cuatro semanas.",
+   "v": {
+    "t": "list",
+    "title": "EL VIAJE",
+    "items": [
+     "Dic.: en camión",
+     "Feb.: floración",
+     "3-4 semanas de flor"
+    ],
+    "n": 3,
+    "stagger": true
+   }
+  },
+  {
+   "s": "b",
+   "sub": "Para muchos apicultores, alquilar abejas ya deja más dinero que la miel.",
+   "v": {
+    "t": "compare",
+    "title": "¿DE QUÉ VIVEN?",
+    "a": [
+     "LA MIEL",
+     "2.º",
+     "ingreso"
+    ],
+    "b": [
+     "ALQUILAR",
+     "1.º",
+     "ingreso"
+    ],
+    "show": 2
+   }
+  },
+  {
+   "s": "c",
+   "sub": "¿Alquilarías tus abejas por 209 dólares cada colmena?",
+   "tts": "¿Alquilarías tus abejas por doscientos nueve dólares cada colmena?",
+   "v": {
+    "t": "big",
+    "text": "¿LAS ALQUILARÍAS?"
+   }
+  },
+  {
+   "s": "c",
+   "sub": "Suscríbete… y cuando comas una almendra, piensa en quién alquila abejas.",
+   "tts": "Suscríbete... y cuando comas una almendra, piensa en quién alquila abejas.",
+   "v": {
+    "t": "end",
+    "small": "trabajos raros con sus números reales"
+   }
+  }
+ ],
+ "descripcion": "Alquilar abejas: cuánto cobra un apicultor por llevar sus colmenas a los almendros de California (209 $ por colmena en 2025) y por qué casi todas las abejas de EE. UU. viajan allí cada febrero. Trabajos raros y cuánto se gana de verdad.\n¿Alquilarías tus abejas por ese dinero? Te leo en comentarios.",
+ "fuentes": [
+  "USDA NASS, vía RFD-TV (2026): 209 $ por colmena para polinizar almendros en 2025; unas 2 colmenas por acre",
+  "farmdoc daily, Universidad de Illinois (2025): 2,7 millones de colmenas en 2024, el 99 % de las que había en EE. UU. el 1 de enero; traslado de diciembre a febrero; floración de 3-4 semanas; principal fuente de ingresos de los apicultores comerciales",
+  "USDA ERS Amber Waves (2018): los ingresos por polinización superan ya a los de la miel"
+ ],
+ "etiquetas": [
+  "alquilar abejas",
+  "apicultores",
+  "almendras",
+  "polinización",
+  "trabajos raros",
+  "cuánto se gana"
+ ],
+ "hashtags": [
+  "#abejas",
+  "#apicultura",
+  "#almendras"
+ ]
+}
