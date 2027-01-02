@@ -621,7 +621,7 @@
   "buffer_posts": "IG 6b2cfa6ba67e7d5caa88c7a2, TikTok 6b2cfa6ca67e7d5caa88c7ab",
   "shorts": 0,
   "youtube": null,
-  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'. El 31/12 se volvió a intentar en el hueco SHORT k=33 (19:33) y Buffer lo rechazó con el mismo error. 01/01: elegido para el hueco SHORT k=36 (2027-01-02T07:36+01:00) por ser el Short sin YouTube con más visualizaciones en Instagram + TikTok; Buffer lo rechazó: 'Automatic publishing to YouTube is not available on the Free plan right now'."
+  "nota": "Corregido el 30/12: el post de YouTube (2026-12-28T07:26+01:00 buffer 6b30e980d030968943753cae) falló en Buffer (límite diario de YouTube) y nunca se publicó; vuelve a estar sin YouTube. El 30/12 se intentó en el hueco SHORT k=31 (19:31) y Buffer lo rechazó al crear: 'Automatic publishing to YouTube is not available on the Free plan right now'. El 31/12 se volvió a intentar en el hueco SHORT k=33 (19:33) y Buffer lo rechazó con el mismo error. 01/01: elegido para el hueco SHORT k=36 (2027-01-02T07:36+01:00) por ser el Short sin YouTube con más visualizaciones en Instagram + TikTok; Buffer lo rechazó: 'Automatic publishing to YouTube is not available on the Free plan right now'. 02/01: elegido otra vez para el hueco SHORT k=37 (2027-01-02T19:37+01:00) por ser el Short sin YouTube con más visualizaciones (39 en Instagram + TikTok); Buffer lo rechazó con el mismo error. El hueco k=38 (2027-01-03T07:38+01:00) no se intentó: mismo motivo."
  },
  {
   "fecha": "2026-12-24",
@@ -1040,6 +1040,51 @@
   "herramienta": "buffer",
   "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-01-short-resineros.mp4",
   "buffer_posts": "IG 6b3787f0bb0f54f22d60cb60, TikTok 6b3787f1392b2fb2d3a4889e",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-02",
+  "tipo": "short",
+  "titulo": "Alquilan sus abejas a 209 $ la colmena #shorts",
+  "tema": "Alquilar colmenas: las abejas que polinizan los almendros de California (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-02-short-colmenas.mp4",
+  "guion": "guiones/2027-01-02-short-colmenas.json",
+  "asset": "6b38d7c3be60e2654bc5ff0b",
+  "publicacion": "2027-01-03T09:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-02-short-colmenas.mp4",
+  "buffer_posts": "IG 6b38d7de85d68a419cbb1f6a, TikTok 6b38d7df6f411e80c7007223",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-02",
+  "tipo": "short",
+  "titulo": "Cobran 60.000 $ al año por mirar pollitos #shorts",
+  "tema": "Sexadores de pollitos: un sueldo alto por mirar pollitos (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-02-short-sexadores.mp4",
+  "guion": "guiones/2027-01-02-short-sexadores.json",
+  "asset": "6b38d7c44d8747557a1dbad0",
+  "publicacion": "2027-01-03T14:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-02-short-sexadores.mp4",
+  "buffer_posts": "IG 6b38d7df85d68a419cbb1f6c, TikTok 6b38d7e0392b2fb2d3396062",
+  "shorts": 0,
+  "youtube": null
+ },
+ {
+  "fecha": "2027-01-02",
+  "tipo": "short",
+  "titulo": "Ganan 50.000 $ al año cavando gusanos en el barro #shorts",
+  "tema": "Cavadores de gusanos en Maine: el cebo más caro (Short independiente, tema sigue pendiente)",
+  "archivo": "espera/2027-01-02-short-gusanos.mp4",
+  "guion": "guiones/2027-01-02-short-gusanos.json",
+  "asset": "6b38d7c5a48f01aa3e274974",
+  "publicacion": "2027-01-03T21:00 Instagram + TikTok",
+  "herramienta": "buffer",
+  "enlace": "https://raw.githubusercontent.com/sgacadcam-alt/canales-videos/main/espera/2027-01-02-short-gusanos.mp4",
+  "buffer_posts": "IG 6b38d7e05871fb99d5f09783, TikTok 6b38d7e15491fab350aa9909",
   "shorts": 0,
   "youtube": null
  }

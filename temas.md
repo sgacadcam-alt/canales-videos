@@ -51,7 +51,7 @@ Samuel puede añadir, quitar o reordenar temas aquí cuando quiera.
 - Limpiadores de escenas de crimen: cuánto cobran y qué ven
 - Pilotos de drones para espectáculos: cuánto cuesta un show de luces
 - Cazadores de pitones en Florida: cobrar por cada serpiente invasora
-- Probadores de camas de hotel y de colchones de lujo
+- Subastadores de pescado en las lonjas gallegas
 - Corredores de bolsa de ganado: subastadores de vacas a toda velocidad
 - Buzos de cruceros y puertos: limpiar cascos de barcos
 
